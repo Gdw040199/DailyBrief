@@ -1,0 +1,75 @@
+{
+  "hero_headline": "GPT-6 可做蛋白质设计，西班牙大选翻盘",
+  "daily_overview": "技术侧，OpenAI 称 GPT-6 凭推理与代码能力完成蛋白质结构与序列设计，并在五个靶点看到结合证据，模型能力继续向科学发现外溢；线性注意力稳定性、跨平台智能体基准等论文集中出现，GitHub 上让软件「Agent 原生」的 CLI-Anything 与两小时训练小模型的项目走热。数据侧，编程数据交易被曝按独占与否定价，语料正成为稀缺资产。时政侧，西班牙大选桑切斯败选、极右翼可能入阁，以色列批准国际稳定部队试点进入加沙，胡塞武装称袭击沙特能源设施与吉达港。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 称 GPT-6 具备内生的蛋白质设计能力",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI News",
+      "summary": "OpenAI 表示，GPT-6 依靠推理与代码能力设计蛋白质结构与序列，实验室测试在五个靶点上观察到结合证据。",
+      "importance": 9
+    },
+    {
+      "title": "编程数据市场膨胀，实验室按独占与否付费",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "source": "Latent Space",
+      "summary": "Latent Space 两篇报道聚焦训练数据交易：G2i 创始人称实验室为独占数据支付溢价、接受共享数据可获折扣，小型试点订单会逐步放大。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "论文剖析 GDN-2 循环状态失稳并提出稳定化方案",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "source": "HuggingFace Trending Papers",
+      "summary": "线性注意力以线性复杂度与固定大小循环状态建模长序列；GDN-2 引入通道级独立擦写控制提升表达力，却易出现状态失稳。论文分析成因并给出稳定化方法。",
+      "importance": 7
+    },
+    {
+      "title": "港大开源 CLI-Anything，让软件原生支持智能体",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "GitHub Trending",
+      "summary": "港大数据智能实验室的项目通过 CLI-Hub 把命令行工具封装成智能体可直接调用的接口，目标是让本地与第三方软件具备 Agent 原生能力，便于搭建自动化工作流。",
+      "importance": 7
+    },
+    {
+      "title": "minimind：两小时从零训练 64M 小模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "GitHub Trending",
+      "summary": "面向入门者的极简训练项目，覆盖数据准备、预训练到指令微调全流程，号称两小时跑通 64M 参数语言模型，用于低成本理解大模型训练原理并动手复现。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "西班牙大选桑切斯败选，极右翼或首次入阁",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+      "source": "NYT World",
+      "summary": "西班牙首相桑切斯在周日大选中败给保守派，极右翼呼声党可能在数十年间首次进入政府；此次选举被视为近年争议最大的一次。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "以色列批准国际稳定部队试点进入加沙",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "以色列内阁批准美国支持的国际稳定部队首批人员试点进入加沙地带，以方称目的在于解除哈马斯武装。",
+      "importance": 8
+    },
+    {
+      "title": "胡塞武装称袭击沙特天然气设施与吉达港",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "胡塞武装称对沙特天然气设施与吉达港发动袭击；同日沙特领导的联军表示已打击胡塞控制的也门拉斯伊萨港。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "模型能力正从语言延伸到蛋白质设计与视觉推理，而数据供给与安全约束开始成为更硬的边界。",
+  "keywords": [
+    "GPT-6",
+    "蛋白质设计",
+    "训练数据市场",
+    "GDN-2",
+    "CLI-Anything",
+    "西班牙大选",
+    "加沙",
+    "开源智能体"
+  ]
+}
