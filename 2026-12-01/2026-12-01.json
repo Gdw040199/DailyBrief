@@ -1,0 +1,74 @@
+{
+  "hero_headline": "金正恩访华晤习近平，AI 安全与密码学双线推进",
+  "daily_overview": "12 月 1 日，技术焦点集中在 AI 能力边界与治理框架：Anthropic 公布一类密码学新突破，或影响抗量子加密算法设计；DeepMind 用 agent 结合形式化验证改进聚变与化学领域的量子算法；OpenAI 则提出共享 AI 安全标准的起点方案。开源侧，CLI-Anything 力推软件成为 agent 原生接口，论文 Semantic Forcing 着手改善流式交互视频的叙事连贯性。时政面，金正恩访华会晤习近平；爱沙尼亚关闭对俄陆路边境六个月，基辅遇袭致 4 死；美方发布《中国商务警示》，中国外交部批其抹黑。",
+  "tech_briefs": [
+    {
+      "title": "Anthropic 披露密码学进展，或影响抗量子加密",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Tech Review AI",
+      "summary": "Anthropic 公开发表一类密码学的新突破，可能对用于抵御量子计算机攻击的加密算法设计产生影响。此前数日，业界一直在猜测该公司所称的「重磅」成果究竟为何。",
+      "importance": 8
+    },
+    {
+      "title": "DeepMind 用 agent 与形式化验证改进量子算法",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 介绍以 agent 团队配合形式化验证来改进量子算法，重点面向聚变与化学计算场景，试图用可验证的搜索流程加快量子线路设计并保证结果正确性。",
+      "importance": 7
+    },
+    {
+      "title": "OpenAI 提出共享 AI 安全标准起点方案",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI News",
+      "summary": "OpenAI 提出一套共享 AI 安全标准的起点性方案，目标是随着模型能力不断增强，确保人类始终对 AI 保持控制权，为跨机构的安全规范提供可讨论的框架。",
+      "importance": 7
+    },
+    {
+      "title": "CLI-Anything 让软件成为 agent 原生接口",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "GitHub Trending",
+      "summary": "该项目通过统一 CLI 层，让 AI agent 直接操作各类软件工具，并配套 CLI-Hub 站点，目标是「让所有软件成为 agent 原生」，便于开发者把本地或第三方工具串成自动化工作流。",
+      "importance": 6
+    },
+    {
+      "title": "论文提出 Semantic Forcing，改善流式交互视频叙事",
+      "url": "https://huggingface.co/papers/2611.41909",
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对因果视频扩散模型在流式交互生成中转场不合理、事件内动作重复的问题，该论文在生成过程中显式展开语义演化，为语义状态迁移提供监督信号，使多段文本指令驱动的视频更连贯。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "金正恩访华会晤习近平，为今年第二次会面",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "朝鲜最高领导人金正恩对北京进行国事访问并与习近平会晤。这是两人今年第二次会面，此前习近平于 6 月访问平壤。",
+      "importance": 9
+    },
+    {
+      "title": "爱沙尼亚关闭对俄陆路边境，基辅遇袭致 4 死",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "source": "The Guardian",
+      "summary": "爱沙尼亚关闭与俄罗斯的陆路边境，为期六个月，克里姆林宫称将采取「政治与外交措施」。此前基辅遭无人机夜袭致 4 人死亡，俄军以弹道导弹与巡航导弹袭击乌克兰多座城市。",
+      "importance": 8
+    },
+    {
+      "title": "美发布《中国商务警示》，中国外交部批其抹黑",
+      "url": "https://www.dw.com/zh/美警示中國營商環境惡化-中國：反對「抹黑」/a-80103706?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "美国国务院、国土安全部与贸易代表署 11 月 30 日罕见联合发布《中国商务警示》，称中国商业环境「显著恶化」并警示美国企业。中国外交部 12 月 1 日回应，批评美方抹黑。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "技术侧的制度与基础研究同日推进，值得持续跟踪；地缘上边境关闭与商务警示并行，企业需同步评估合规与供应链风险。",
+  "keywords": [
+    "金正恩访华",
+    "俄乌冲突",
+    "AI 安全标准",
+    "抗量子密码",
+    "量子算法",
+    "智能体工具",
+    "营商环境"
+  ]
+}
