@@ -1,0 +1,75 @@
+{
+  "hero_headline": "亚马逊开放权重模型 Ergo 登场，黄仁勋赴国会受质询",
+  "daily_overview": "技术侧，开放权重竞争升温：亚马逊发布总参数 1.1 万亿、激活 550 亿的 Ergo，被称美国开放权重新标杆；OpenAI 与 AWS 扩大合作推动企业 AI 落地生产；DeepMind 的 CellGemma 用细胞响应预测加速癌症研究，Gemini 4 让 Google 重回前沿。工程侧，agent harness 与技能框架成为新战场。时政侧，黄仁勋就涉华间谍关联接受约 12 小时闭门质询；中国被指测试反卫星动能武器，美方称太空已成作战领域；全球均温连续近两周高出工业化前 2°C。",
+  "tech_briefs": [
+    {
+      "title": "亚马逊推出 Ergo：1.1 万亿参数开放权重模型",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "source": "Latent Space",
+      "summary": "Latent Space 报道，亚马逊发布开放权重模型 Ergo，总参数 1.1 万亿、激活参数 550 亿，被称为美国开放权重模型的新领先者，并称其评测表现超过 Thinky。",
+      "importance": 9
+    },
+    {
+      "title": "OpenAI 与 AWS 扩大合作，推动企业 AI 落地",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI News",
+      "summary": "OpenAI 与 AWS 在 re:Invent 大会上宣布扩大合作，方向包括帮助企业强化网络防御，以及把 AI 应用从试验阶段推进到生产环境。",
+      "importance": 8
+    },
+    {
+      "title": "DeepMind 详解 Gemini 4 的真实工程能力",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "source": "Latent Space",
+      "summary": "在 AI Engineer CODE 活动上，DeepMind 的 Melvin Johnson 与 Omar Sanseviero 介绍 Gemini 4 如何学会完成真实工程任务，并进行了演示。",
+      "importance": 8
+    },
+    {
+      "title": "DeepMind 发布 CellGemma，预测细胞响应",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 发布 CellGemma 模型，用于预测细胞对外部刺激的响应，目标是加速癌症相关研究进展。",
+      "importance": 7
+    },
+    {
+      "title": "superpowers：为编码代理固化研发流程",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "summary": "GitHub 热榜项目：把需求拆解、计划、实现、验证固化为可复用技能，让 Claude Code 等编码代理按工程规范协作，便于接入日常研发流程。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "黄仁勋闭门质询 12 小时，议员质疑不够坦白",
+      "url": "https://www.dw.com/zh/黃仁勳赴國會閉門訊問-美議員質疑不夠坦白/a-80112985?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "黄仁勋就与黄乐的关系接受约 12 小时闭门讯问，称不认为对方是「中国间谍」，并否认提供敏感信息；部分议员质疑其不够坦白，特朗普则称他「很诚实」。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "中国被指测试反卫星武器，美方表关切",
+      "url": "https://www.dw.com/zh/太空成新戰場？中國測試反衛星武器引美警戒/a-80112986?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "路透社引述知情人士称，中国近几周在低地球轨道测试可攻击他国卫星的动能武器；美国国防部证实知悉并称太空已是作战领域，中国使馆称不知情、反对太空军备竞赛。",
+      "importance": 8
+    },
+    {
+      "title": "全球均温连续近两周高出工业化前 2°C",
+      "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+      "source": "NYT World",
+      "summary": "据《纽约时报》报道，全球平均气温已连续近两周比工业化前水平高出 2 摄氏度以上，这一持续时长为现代记录中所未见。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "开放权重与闭源前沿的差距在缩小，同一天黄仁勋的听证又提醒：算力与芯片仍是地缘政治的高压线。",
+  "keywords": [
+    "亚马逊 Ergo",
+    "OpenAI 与 AWS",
+    "Gemini 4",
+    "CellGemma",
+    "AI agent 框架",
+    "黄仁勋听证",
+    "反卫星武器",
+    "升温 2°C"
+  ]
+}
