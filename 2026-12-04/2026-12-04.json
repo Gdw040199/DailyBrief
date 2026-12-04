@@ -1,0 +1,74 @@
+{
+  "hero_headline": "端侧模型与后量子密码并进，芯片出口听证升温",
+  "daily_overview": "技术与资本同日升温：Qwen 4 把前沿智能压向终端设备，首尔世界模型 2 用 agent 自行选择观测视角完成整城仿真；Cognition 与 Baseten 估值分别达 780 亿与 300 亿美元，热钱继续涌向 agent 与推理基础设施。安全侧，美国国安局与多家前沿实验室、云厂商联合提示尽快迁移后量子密码；开源社区则把技能包与命令行接口做成 agent 可复用的工程资产。时政方面，黄仁勋在参议院听证承认芯片可能经渠道流入中国，澳大利亚法院认定两大超市价格误导，叙利亚海军司令在沙特训练事故中身亡。AI 落地、监管与供应链风险正挤在同一张桌面上。",
+  "tech_briefs": [
+    {
+      "title": "国安局与多家厂商警告加快后量子密码迁移",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "source": "Latent Space",
+      "summary": "2026年12月2日消息，Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文等就迁移至后量子密码发布紧急加密建议，美国国安局与前沿实验室、超大规模云厂商同步提升警戒级别。",
+      "importance": 9
+    },
+    {
+      "title": "Qwen 4 发布：主打端侧本地智能",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face 博客发布 Qwen 4，主打在终端设备本地运行的前沿智能能力，强调端侧部署而非云端调用；公开摘要未披露参数规模与具体评测数据。",
+      "importance": 8
+    },
+    {
+      "title": "AI 融资升温：Cognition 估值达 780 亿美元",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space",
+      "summary": "2026年12月3日消息，开发 Devin 的 Cognition 估值达 780 亿美元，推理服务商 Baseten 估值 300 亿美元，两家合计募资超 60 亿美元，资本继续押注编码 agent 与推理基础设施。",
+      "importance": 8
+    },
+    {
+      "title": "首尔世界模型 2：agent 自主选视角仿真整城",
+      "url": "https://huggingface.co/papers/2612.05086",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出城市级 agentic 仿真框架：给定真实城市的假设场景，如洪水宜俯瞰、倒树宜地面视角，模型自行判断场景含义并选择观测位置与高度，实现从地面到天空的整城模拟，而不止于渲染画面。",
+      "importance": 7
+    },
+    {
+      "title": "CLI-Anything：让软件成为 Agent 原生",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "GitHub Trending",
+      "summary": "港大团队开源 CLI-Anything，把各类软件与服务封装成命令行接口，agent 通过 CLI 直接调用、无需逐个编写集成；配套 CLI-Hub 汇集可用条目，目标是让所有软件「Agent 原生」。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "黄仁勋出席参议院听证，承认芯片或经渠道流入中国",
+      "url": "https://www.dw.com/zh/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "辉达执行长黄仁勋3日出席美国参议院公开听证会，面对两党议员严厉质询。他承认部分搭载辉达芯片的电脑可能被走私至中国，但否认直接向可能转运受管制产品的客户出售，听证会同时涉及其个人丑闻。",
+      "importance": 8
+    },
+    {
+      "title": "澳洲法院认定两大超市价格误导消费者",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "澳大利亚法院认定 Coles 与 Woolworths 在定价上违法误导消费者，两家连锁长期因涉嫌价格欺诈与反竞争行为受审查；评论指出货架上的可疑营销手法仍在延续。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚海军司令在沙特训练事故中身亡",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "source": "NYT World",
+      "summary": "叙利亚海军司令及另外三人在沙特阿拉伯一次训练演习中身亡。叙方正考虑是否派兵协助沙特在也门与胡塞武装作战。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "同一天里，端侧模型、后量子密码与芯片出口听证并置：技术路线与地缘合规的耦合，比估值数字更值得追踪。",
+  "keywords": [
+    "端侧模型",
+    "后量子密码",
+    "AI 融资",
+    "世界模型",
+    "Agent 技能框架",
+    "芯片出口",
+    "价格误导"
+  ]
+}
