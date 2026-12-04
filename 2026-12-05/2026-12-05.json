@@ -1,0 +1,75 @@
+{
+  "hero_headline": "Qwen 4 转向端侧，博尔顿获刑六月",
+  "daily_overview": "技术侧，端侧智能成为主线：Qwen 4 主打在设备本地运行前沿能力，AllenAI 的 Molmo 3 为开放视觉语言模型引入三维理解与定位；资本端智能体热度不减，Devin 母公司 Cognition 估值达 780 亿美元，其推理服务商 Baseten 达 300 亿美元。开放生态上，thesysdev 发布生成式 UI 开放标准 openui；OpenAI 以免平台费、使用量五折向加州州级与地方机构开放 ChatGPT Enterprise。时政侧，博尔顿因不当处理机密材料被判六个月监禁；哈瓦那上空出现呼吁推翻古巴政府的传单；俄罗斯萨罗夫核中心事故致五人死亡，官方称辐射未外泄。",
+  "tech_briefs": [
+    {
+      "title": "Qwen 4 发布：前沿智能下放到端侧",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face 上线 Qwen 4，主打可在设备端本地运行的前沿智能能力，强调脱离云端推理的使用场景；同期行业简报亦将 Qwen 4 列为当日要闻。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "Cognition 估值达 780 亿美元，智能体融资潮延续",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space",
+      "summary": "Devin 母公司 Cognition 估值升至 780 亿美元，其推理服务商之一 Baseten 达 300 亿美元，相关融资合计超 60 亿美元，显示智能体赛道资本热度仍在攀升。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "Molmo 3：开放视觉语言模型引入三维理解",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "summary": "AllenAI 发布开放视觉语言模型 Molmo 3，新增三维空间理解与定位（grounding）能力，使模型不只识别物体，还能在三维场景中给出可引用的位置，利于机器人与具身智能任务。",
+      "importance": 7
+    },
+    {
+      "title": "openui 提出生成式 UI 开放标准",
+      "url": "https://github.com/thesysdev/openui",
+      "source": "GitHub Trending",
+      "summary": "thesysdev 的 openui 试图为生成式 UI 建立开放标准：让大模型输出的界面组件遵循统一规范、可被不同前端与框架渲染，解决 AI 生成界面难以移植和互操作的工程痛点。",
+      "importance": 6
+    },
+    {
+      "title": "OpenAI 向加州公共部门开放 ChatGPT Enterprise",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "summary": "符合条件的加州州级与地方机构可申请 ChatGPT Enterprise，免收每用户月度平台费，并按五折计价使用量，机构需提交报价申请。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "博尔顿因不当处理机密材料被判六个月监禁",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "特朗普前国家安全顾问博尔顿因将记录高层简报与会议内容的日记分享给家人，被判处六个月监禁，其此前已认罪。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "哈瓦那上空散发传单，古巴指为挑衅",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "source": "NYT World",
+      "summary": "小型飞机在古巴首都哈瓦那上空投放传单，要求自由选举与言论自由，古巴总统迪亚斯-卡内尔谴责其为反政府挑衅；飞行员还宣传将空投物资援助民众。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "俄罗斯萨罗夫核中心事故致五人死亡",
+      "url": "https://www.dw.com/zh/俄罗斯一家核中心发生严重事故-核辐射没有外泄/a-80143887?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "俄罗斯下诺夫哥罗德州保密行政区萨罗夫的联邦核中心发生事故并引发火灾，五名工作人员死亡，官方表示核辐射未外泄。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "端侧模型与智能体估值同步升温，治理、安全与合规议题却仍停留在讨论阶段，热闹之外的冷静观察更值得留意。",
+  "keywords": [
+    "Qwen 4",
+    "Molmo 3",
+    "Cognition",
+    "生成式 UI",
+    "博尔顿案",
+    "古巴局势",
+    "俄罗斯核事故",
+    "端侧 AI"
+  ]
+}
