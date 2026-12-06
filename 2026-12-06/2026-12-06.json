@@ -1,0 +1,74 @@
+{
+  "hero_headline": "Qwen 4 转向端侧，OpenAI 与 Anthropic 联合警示加密弱点",
+  "daily_overview": "12 月 5 日，AI 竞争重心从参数规模转向落地形态：Qwen 4 主打设备端运行，Anthropic 被曝以 15 亿美元押注 AI 服务交付。安全侧，OpenAI 与 Anthropic 罕见联合发声，指部分现行在线加密存在弱点，呼吁加快部署 NIST 后量子标准。开源社区关注 Infisical 对密钥、证书与 AI Agent 凭证的统一管理，以及具身智能体后训练的新方法。时政方面，巴基斯坦 Reko Diq 矿业项目遇袭致 8 人死亡、数十人被扣；英国军情六处警告多地冲突交织难解；黎巴嫩抗议冲突致 80 余名安全人员受伤。",
+  "tech_briefs": [
+    {
+      "title": "Qwen 4 发布：主打设备端前沿智能",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face 博客发布通义千问 Qwen 4，主打在设备端直接运行的前沿智能能力，未披露参数与评测细节；同期多家 AI 简报亦将其列为头条。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "OpenAI 与 Anthropic 联合警示在线加密弱点",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "summary": "两家公司发布联合声明，称研究发现部分现行在线加密技术存在弱点，支持加快采用 NIST 后量子加密标准，并强调该标准本身不受上述弱点影响。",
+      "importance": 8
+    },
+    {
+      "title": "开源平台 Infisical 统一管理密钥与 Agent 凭证",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "summary": "开源密钥与凭据管理平台，集中管理 secrets、证书、访问权限及 AI Agent 使用的凭证，支持动态密钥、自动轮换与审计日志，可替代散落的 .env 文件与自建 Vault，面向研发与安全团队。",
+      "importance": 7
+    },
+    {
+      "title": "Anthropic 以 15 亿美元押注 AI 服务业务",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "source": "Latent Space",
+      "summary": "播客对话 Ode 团队，讨论 Anthropic 规模 15 亿美元的 AI 服务布局：代码成本下降后如何挑选项目、维持小团队运作，以及服务如何定价。",
+      "importance": 6
+    },
+    {
+      "title": "论文提出证据锚定的具身智能体后训练方法",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文让具身智能体在变化环境中主动调用感知与空间工具、融合多工具输出，并依据执行反馈调整行为，把视觉问题转化为可执行动作序列，以提升具身任务执行可靠性。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "巴基斯坦俾路支省矿业项目遇袭致 8 人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "俾路支省 Reko Diq 矿业项目遭武装分子袭击，造成 8 人死亡，其中 3 名为外国人，另有数十人被扣为人质，该项目由加拿大公司持股一半。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "军情六处：全球冲突相互交织更难终结",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "source": "NYT World",
+      "summary": "英国军情六处负责人警告多地冲突正相互交织、使冲突更难结束，称未来「可能面临艰难时期」，并点名俄罗斯与伊朗是当前最紧迫的和平威胁。",
+      "importance": 7
+    },
+    {
+      "title": "黎巴嫩亲真主党抗议冲突致 80 余人受伤",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "黎巴嫩亲真主党抗议活动中爆发冲突，一枚手榴弹致安全人员受伤，据报共有 80 余名黎巴嫩士兵和安全人员在冲突中受伤。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "加密安全与模型落地同日推进：一边是后量子标准提速，一边是端侧与服务化竞速，治理节奏与工程节奏的差距正在拉大。",
+  "keywords": [
+    "Qwen 4",
+    "后量子加密",
+    "AI Agent",
+    "Infisical",
+    "端侧模型",
+    "巴基斯坦袭击",
+    "军情六处"
+  ]
+}
