@@ -1,0 +1,75 @@
+{
+  "hero_headline": "AI巨头联合警示密码学弱点 后量子迁移提速",
+  "daily_overview": "12月7日，AI安全治理与地缘政治相互交织。OpenAI与Anthropic联合警告部分线上密码学方法存在弱点，呼吁加快采用NIST后量子标准；OpenAI首席科学家公开担忧军备竞赛，主张设定研发「停止点」。技术侧，MiniMax提出硬件高效的稀疏注意力方案，Qwen 4主打端侧智能，开源项目Strata让消费级硬件一键本地跑大模型，边缘与本地部署成为共同方向。时政方面，英伟达因黄仁勋风波推迟财报、股价续跌，被指壮大华盛顿对华鹰派；胡塞武装袭击利雅得地标与沙特岛屿电厂；特朗普以预算争执威胁削减对乌援助。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI与Anthropic联合预警密码学弱点",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "summary": "两家公司称部分线上使用的密码学方法存在弱点，支持加快采用不受影响的NIST后量子标准；MIT科技评论认为此事暴露AI研究与安全界的沟通鸿沟。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "OpenAI首席科学家：必须设定AI研发停止点",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review AI",
+      "summary": "Jakub Pachocki受访时表示，最担心AI领域陷入军备竞赛，称「我们必须设定一个停止点」，对无约束的开发节奏表达忧虑。",
+      "importance": 8
+    },
+    {
+      "title": "MiniMax提出硬件高效稀疏注意力方案",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文指出，稀疏注意力只降低理论FLOPs，并不自动带来端到端加速，实际效率取决于矩阵单元算术强度、特殊函数吞吐与调度；MiniMax Sparse Attention 2 面向前沿规模长上下文给出硬件高效实现。",
+      "importance": 7
+    },
+    {
+      "title": "Qwen 4发布：主打端侧设备本地智能",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face博客上线Qwen 4介绍，主打在终端设备上直接运行的前沿智能能力；TLDR AI亦将其列为当日焦点，具体参数与基准未在摘要中披露。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "开源项目Strata：消费级硬件一键跑大模型",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "GitHub Trending",
+      "summary": "Strata是跨平台推理引擎，支持Intel、AMD、Nvidia与Apple芯片，Windows、Linux、macOS一键安装，让没有高端显卡的用户也能在本地部署大语言模型。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "英伟达股价续跌 财报因黄仁勋风波推迟",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "英伟达称财务报告内部控制存在「重大缺陷」，因黄仁勋婚外情风波推迟申报，股价进一步下跌；德语媒体分析认为，该丑闻令华盛顿对华鹰派声势增强。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "胡塞武装袭击利雅得地标与沙特岛屿电厂",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "source": "The Guardian",
+      "summary": "也门胡塞武装周日袭击沙特首都利雅得标志性建筑费萨利亚塔，以及红海法拉桑岛一座发电厂，随后系列袭击造成九人死亡。",
+      "importance": 8
+    },
+    {
+      "title": "特朗普以预算争执威胁削减对乌援助",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "因与民主党在预算问题上僵持，特朗普威胁削减对乌克兰援助并调整军事部署；民主党表示将在谈判中寻求扣留伊朗战争经费。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "同一天里，AI公司既在警告密码学风险，也在讨论研发刹车；技术能力与治理节奏的错位，仍是值得持续跟踪的线索。",
+  "keywords": [
+    "后量子密码",
+    "AI治理",
+    "稀疏注意力",
+    "端侧AI",
+    "英伟达",
+    "胡塞武装",
+    "美国预算",
+    "本地推理"
+  ]
+}
