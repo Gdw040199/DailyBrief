@@ -1,0 +1,74 @@
+{
+  "hero_headline": "艾森科特组建以色列新政府，Qwen 4 押注端侧",
+  "daily_overview": "技术侧，Qwen 4 主打端侧智能，与 GitHub 上 Strata 等本地推理引擎形成呼应，大模型向个人设备下沉的路径更清晰；OpenAI 与 Anthropic 罕见联名，呼吁加快迁移到 NIST 后量子加密标准，MiniMax 则从硬件效率重做稀疏注意力。时政侧，以色列前军方总参谋长艾森科特宣布组建执政联盟，将取代内塔尼亚胡出任总理，美方称此为调整双边关系的契机；日本最大 IPO 因网络攻击推迟，韩国 LG 电池工厂、南非港口同期受扰，攻击面与 AI 风险叠加。",
+  "tech_briefs": [
+    {
+      "title": "Qwen 4 发布：主打端侧运行的先进模型",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face 上线 Qwen 4，宣称可在设备端直接运行先进智能能力，延续开源路线；多家技术简报同期将其列为本周重点模型，端侧部署是主要卖点。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "OpenAI 与 Anthropic 联名呼吁加快后量子加密迁移",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "summary": "两家公司联合指出，部分在线使用的加密技术存在弱点，支持加快采用未受影响的 NIST 后量子标准，并敦促业界尽早完成迁移。",
+      "importance": 8
+    },
+    {
+      "title": "MiniMax 提出硬件高效的稀疏注意力方案",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "summary": "论文指出稀疏注意力虽降低理论 FLOPs，却未必带来实际加速；该工作改从矩阵单元算术强度、特殊函数硬件吞吐与任务调度出发重新设计，在前沿规模模型上实现高效长上下文建模。",
+      "source": "HuggingFace Trending Papers",
+      "importance": 7
+    },
+    {
+      "title": "Strata：面向消费级硬件的本地大模型推理引擎",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "GitHub Trending",
+      "summary": "开源推理引擎，支持 Intel、AMD、Nvidia 与 Apple 全平台硬件，Windows、Linux、macOS 均可一键安装，省去手动配置算力后端，方便在个人电脑上运行大模型。",
+      "importance": 6
+    },
+    {
+      "title": "OpenAI 向加州公共部门开放 ChatGPT Enterprise 优惠",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "summary": "加州符合条件的州与地方政府机构可获 ChatGPT Enterprise，免收每用户月度平台费，使用费五折，属于其扩大公共部门 AI 准入的一步。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "艾森科特组建执政联盟，将出任以色列总理",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6065583/gadi-eisenkot-to-become-israels-next-prime-minister",
+      "source": "NPR World",
+      "summary": "以色列前军方总参谋长艾森科特称已组建执政联盟，准备寻求议会批准，将出任第 15 任总理；美参院多数党领袖舒默称这为美以关系「重新调整」提供机会。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "多国接连遭网络攻击，日本最大 IPO 推迟上市",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "日本 2026 年最大 IPO——WHI Holdings 因数据泄露推迟在东京证交所上市；同期韩国 LG 电池工厂、南非港口亦遭网络威胁，另有报道称中情局等美机构被入侵。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "德国外长时隔一年访华，聚焦稀土与俄乌议题",
+      "url": "https://www.dw.com/zh/德外长时隔一年再访华：老问题-新挑战？/a-80152778?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "德国外长瓦德富尔时隔一年再次访华，稀土供应与俄乌战争成为核心议题，欧盟同时在酝酿应对中欧贸易失衡的新工具，此访能取得多大进展受关注。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "网络安全事件密集出现，AI 既是攻击工具也是防御议题；技术侧更值得留意的是模型向端侧与硬件效率下沉。",
+  "keywords": [
+    "Qwen 4",
+    "后量子加密",
+    "稀疏注意力",
+    "本地推理",
+    "以色列政局",
+    "网络攻击",
+    "中德关系"
+  ]
+}
