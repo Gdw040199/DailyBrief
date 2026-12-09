@@ -1,0 +1,74 @@
+{
+  "hero_headline": "编码智能体接入真实浏览器，欧盟酝酿对华贸易反制",
+  "daily_overview": "技术侧，Chrome DevTools 的调试能力被封装为 MCP 服务，编码智能体由此可在真实浏览器中验证前端改动；OpenAI 披露用 Codex 协调关键漏洞响应，全双工语音则出现「主播—制片人」架构与开源项目 AmphionLive 两条路径，Niantic Spatial 的 Vega 把照片与传感器数据快速转成三维地图。时政侧，欧盟准备推出应对对华贸易战的「杀手锏」机制，德国选择党首次拿下州长职位，波兰总理图斯克在北京就俄罗斯威胁与乌克兰问题展开斡旋。",
+  "tech_briefs": [
+    {
+      "title": "Chrome DevTools 被封装为 MCP 服务，供编码智能体调用",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending",
+      "summary": "该项目把 Chrome DevTools 的调试能力封装成 MCP 服务，Claude Code、Cursor 等编码智能体可借此检查页面、抓取网络请求、读取控制台与性能数据，从而在真实浏览器中调试并验证前端改动。",
+      "importance": 8
+    },
+    {
+      "title": "OpenAI 用 Codex 协调关键漏洞响应流程",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI News",
+      "summary": "OpenAI 介绍其利用 Codex 协调关键漏洞响应：跨多个软件产品评估风险，并在补丁发布前测试防御措施，以加快协同处置速度。",
+      "importance": 7
+    },
+    {
+      "title": "OpenAI 首席科学家称必须为 AI 发展设立停止点",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review AI",
+      "summary": "OpenAI 首席科学家 Jakub Pachocki 接受采访时表示，最担心 AI 领域陷入军备竞赛，认为不受约束的发展风险正在上升，主张「我们必须设立一个停止点」。",
+      "importance": 8
+    },
+    {
+      "title": "全双工语音交互：开源框架与主播式架构并行推进",
+      "url": "https://huggingface.co/papers/2612.13684",
+      "source": "HuggingFace Trending Papers",
+      "summary": "AmphionLive 开源全双工语音智能体，同时开放数据、模型与运行框架，以常驻快速语音前端加异步后端智能体兼顾即时对话与复杂任务；同期另一篇论文提出「主播—制片人」架构，让模型 1 秒内开口、后台异步推理与核查后再给结论。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "Niantic Spatial 发布三维世界建模模型 Vega",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review AI",
+      "summary": "从《Pokémon Go》开发商 Niantic 分拆出的 Niantic Spatial 发布 AI 模型 Vega，可将照片与传感器数据快速转换为真实世界的精确三维地图，速度远快于以往方案。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "欧盟拟推出对华贸易「杀手锏」机制",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "欧盟准备推出用于应对对华贸易战的「杀手锏」机制，包括更快速的进口禁令与新的供应链规则，目标是降低对中国供应链的依赖。",
+      "importance": 8
+    },
+    {
+      "title": "德国选择党首次拿下州长职位，西格蒙德宣誓就职",
+      "url": "https://www.dw.com/zh/德国首位afd州长：西格蒙德宣誓就职/a-80170976?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "德国选择党（AfD）的西格蒙德当选萨安州州长并宣誓就职，成为该党首位州长；第二轮投票获 44 票，比本党议员票数多 5 票。该州 AfD 已被宪法保护局定性为确认的右翼极端主义。",
+      "importance": 8
+    },
+    {
+      "title": "波兰总理图斯克访华，称俄罗斯威胁全欧洲",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "source": "NYT World",
+      "summary": "波兰总理图斯克在北京会见中国高层官员，称俄罗斯对全欧洲构成威胁，希望推动北京调整在乌克兰战争及贸易问题上的立场。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "智能体工具链正从演示走向工程化落地；同日欧洲的贸易工具与政坛变动提醒，技术叙事之外的地缘变量同样需要持续追踪。",
+  "keywords": [
+    "Chrome DevTools MCP",
+    "编码智能体",
+    "全双工语音",
+    "漏洞响应",
+    "欧盟对华贸易",
+    "德国选择党",
+    "三维重建"
+  ]
+}
