@@ -1,0 +1,74 @@
+{
+  "hero_headline": "谷歌发布 Nano Banana 3，AI 治理与能耗议题同日升温",
+  "daily_overview": "今日技术焦点集中在能力与治理两方面：谷歌发布图像模型 Nano Banana 3，主打编辑可控性；开源社区出现把模型权重分散到显存、内存与 SSD 的推理引擎，继续降低本地部署门槛。OpenAI 一边与 Moonshot 合作加强 ChatGPT 的暴力风险干预，一边公布单次查询的水电与排放测算。时政方面，以色列议会将就艾森科特领导的少数派政府进行信任投票；澳大利亚至少 15 家企业报告数据泄露；德国选择党在萨克森-安哈尔特州胜选，极右翼首次拿下州长职位。",
+  "tech_briefs": [
+    {
+      "title": "谷歌发布 Nano Banana 3，转向精确编辑控制",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "DeepMind Blog",
+      "summary": "谷歌 DeepMind 推出图像生成模型 Nano Banana 3，重点提升编辑环节的精确可控性，而非单纯追求出图效果。多家科技媒体将其列为当日焦点，并讨论其对专业修图工具的影响（多家报道）。",
+      "importance": 8
+    },
+    {
+      "title": "OpenAI 公布单次 AI 查询的水电与排放测算",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布研究，估算回答 ChatGPT 与 Codex 单次查询所消耗的能源、水资源以及产生的排放，并说明测算方法与适用边界，为 AI 环境成本讨论提供量化参考。",
+      "importance": 7
+    },
+    {
+      "title": "OpenAI 与 Moonshot 合作加强 ChatGPT 暴力风险干预",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "summary": "OpenAI 称与 Moonshot 合作强化 ChatGPT 安全防护，在对话中向用户给出提示警告，并对高风险情形临时暂停账户，目标是提前介入、预防与暴力相关的伤害。",
+      "importance": 7
+    },
+    {
+      "title": "开源推理引擎 magnitude：把大模型拆到显存、内存与 SSD",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending",
+      "summary": "该项目是一个开源推理引擎，通过把模型权重分散存放于 GPU 显存、内存和 SSD，让大模型能在普通 Mac 与 PC 上运行；兼容 Apple Silicon、NVIDIA、AMD、Intel 及纯 CPU。它针对的是显存不足这一本地部署的核心瓶颈，适合想在个人设备上跑模型的开发者。",
+      "importance": 7
+    },
+    {
+      "title": "MIT 科技评论核查「AI 2027」末日预测进展",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review AI",
+      "summary": "非营利机构 AI Futures Project 于 2025 年 4 月发布报告「AI 2027」，由前 OpenAI 研究员 Daniel Kokotajlo 主笔，逐阶段预测 AI 发展乃至 2030 年前的极端情景。MIT 科技评论对照现实进展，核查其预测是否兑现。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "以色列议会将表决艾森科特政府，内塔尼亚胡或下台",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "以色列议会预计就艾森科特领导的少数派政府举行信任投票，只需简单多数即可通过，从而结束内塔尼亚胡作为该国任职最久总理的任期。少数派政府的稳定性仍待观察（多家报道）。",
+      "importance": 9
+    },
+    {
+      "title": "澳大利亚连环网络攻击，至少 15 家企业报告数据泄露",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian",
+      "summary": "五金零售商 Bunnings 成为最新受害企业，Woolworths 网购服务中断进入第三天并面临集体诉讼威胁。澳网络安全部长伯克称企业须做到「安全优先于服务」，并警告网络攻击进入新阶段。",
+      "importance": 8
+    },
+    {
+      "title": "德国选择党在萨安州胜选，极右翼首获州长职位",
+      "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+      "source": "The Guardian",
+      "summary": "德国选择党在萨克森-安哈尔特州胜选，乌尔里希·西格蒙德成为德国二战后首位极右翼州长。报道认为这暴露出德国对极右翼防线的脆弱，也反映欧洲民粹主义整体抬头。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "模型能力与安全治理同日推进，AI 环境成本首次被逐次量化；欧洲与中东的政局变动仍需持续跟踪。",
+  "keywords": [
+    "Nano Banana 3",
+    "AI 能耗",
+    "本地推理",
+    "AI 安全",
+    "以色列政局",
+    "德国选择党",
+    "数据泄露"
+  ]
+}
