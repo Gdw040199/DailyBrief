@@ -1,0 +1,74 @@
+{
+  "hero_headline": "OpenAI 发布新旗舰，塞尔维亚爆炸数百人伤",
+  "daily_overview": "12月11日至12日，技术主线是模型能力与安全工具同步推进：OpenAI 发布旗舰模型 GPT-6.3 Astra，宣称每任务成本降至约三分之一，并原生支持音频与视频；Mozilla 用 GPT-6 Cyber 在三周内报出146个 Firefox 漏洞，编码 agent 的上下文压缩与安全审计技能包也在开源社区走热。时政方面，塞尔维亚一家炸药厂发生爆炸，造成数百人受伤；六国边境控制系统被曝遭入侵，多位政要的证件信息外泄；俄乌双方对特朗普斡旋的圣诞与新年停火释放积极信号，习近平与特朗普预计在 G20 期间举行今年第四次会晤。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "OpenAI 推出新旗舰 GPT-6.3 Astra，主攻高难度任务；据 Latent Space 报道，其每任务成本约降三分之二，原生支持音视频，并新增 3D 渲染与持久运行模式。（多家报道）",
+      "importance": 10
+    },
+    {
+      "title": "Mozilla 用 GPT-6 Cyber 查出146个火狐漏洞",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "summary": "Mozilla 称使用 GPT-6 Cyber 测试约三周，报告146个 Firefox 漏洞，浏览器工程师逐项评估，并在修复推送给用户前完成审核。",
+      "importance": 8
+    },
+    {
+      "title": "开源插件为编码 agent 压缩上下文占用",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "summary": "本地免费插件，把工具调用的大段输出先存入沙箱，再经 SQLite FTS5 检索按需取回，宣称可减少 99% 上下文字节；兼容 Claude Code、Codex、Gemini 等，针对长命令输出挤占上下文窗口的问题。",
+      "importance": 7
+    },
+    {
+      "title": "Cloudflare 开源多阶段代码安全审计技能包",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending",
+      "summary": "面向编码 agent 的技能包，把安全审计拆成多个阶段，输出机器可读且经独立验证的发现项，用于减少模型凭空臆造漏洞，可挂载于 Claude Code 等 agent 对代码库做可复核检查。",
+      "importance": 7
+    },
+    {
+      "title": "Qwen-SVG 以纯代码统一视觉、语言与音频生成",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv Papers",
+      "summary": "该论文把图像与音频压缩为离散 code，并与文本语义对齐，由单一模型完成多模态联合建模与生成，思路是让视觉与声学信号具备类似语言的可编辑结构，从而简化跨模态表示。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "塞尔维亚炸药厂爆炸致数百人受伤",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "source": "The Guardian",
+      "summary": "塞尔维亚贝尔格莱德附近一家炸药厂发生强烈爆炸，数百人受伤，周边民宅与工业区受损，当局确认有人死亡但未公布数字，消防员正阻止火势蔓延。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "六国边境控制系统被入侵，政要证件外泄",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "source": "NYT World",
+      "summary": "一名研究人员称入侵六个国家的边境控制系统，获取马克龙、莫迪、哈里王子、比尔·盖茨等人的旅行证件信息，事件涉及边境数据安全与生物信息管理。",
+      "importance": 8
+    },
+    {
+      "title": "习近平与特朗普预计在 G20 期间第四次会晤",
+      "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "二十国集团峰会下周在佛罗里达州特朗普多拉高尔夫俱乐部举行，习近平与特朗普预计峰会期间举行今年第四次会晤；受邀的普京将再次缺席。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "模型推理成本下降与安全审计工具化同周推进，值得留意的是能力迭代已快于评测与监管的跟进节奏。",
+  "keywords": [
+    "GPT-6.3 Astra",
+    "AI 安全审计",
+    "编码 agent",
+    "塞尔维亚爆炸",
+    "G20 习特会",
+    "边境数据泄露",
+    "俄乌停火"
+  ]
+}
