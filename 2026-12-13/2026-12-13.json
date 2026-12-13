@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 发布新旗舰模型 GPT-6.3 Astra",
+  "daily_overview": "技术侧，OpenAI 在 11 周年发布旗舰模型 GPT-6.3 Astra，公司官方与合作媒体称其单任务成本降至三分之一，新增原生音视频与持久模式；Mozilla 借 GPT-6 Cyber 在三周内从 Firefox 中查出 146 个漏洞，显示模型能力正被安全工程直接吸收；DeepMind 发布毫秒级缓解电网拥塞的 CANOS 工具。开源侧，Zed 团队的 Rust GPU UI 框架 gpui 关注度上升。时政侧，塞尔维亚贝尔格莱德附近炸药厂爆炸致至少 11 死、逾千人伤；加拿大与印度达成覆盖 95% 商品的关税安排；美国 84 城为遇害厨师梁杰举行集会。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，定位为处理最困难工作的主力模型。合作媒体称其单任务成本降至三分之一，支持原生音频与视频，3D 渲染表现突出并具备持久模式。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "Mozilla 三周查出 146 个 Firefox 漏洞",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "summary": "Mozilla 使用 GPT-6 Cyber 进行约三周测试，在 Firefox 中发现 146 个漏洞；浏览器工程师逐项评估，并在审核修复后才向用户推送。",
+      "importance": 7
+    },
+    {
+      "title": "DeepMind 发布毫秒级电网拥塞缓解工具",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 推出 CANOS-PST 与 CANOS-Switch，帮助电网运营者在毫秒级时间内缓解电网拥塞，面向新能源接入后调度压力上升的场景。",
+      "importance": 6
+    },
+    {
+      "title": "Zed 开源 Rust GPU 加速 UI 框架 gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "source": "GitHub Trending",
+      "summary": "Zed 团队开源的 Rust GPU 加速 UI 框架，同时支持 immediate 与 retained 两种模式，兼顾声明式写法与状态复用性能，适合构建编辑器、IDE 等富交互桌面界面。",
+      "importance": 6
+    },
+    {
+      "title": "Qwen-SVG：以纯代码表示统一多模态生成",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv Papers",
+      "summary": "该论文把图像、视频、音频统一压缩为离散 code，用单一自回归语言模型完成跨模态理解与生成，绕开连续特征压缩造成的模态鸿沟，为统一多模态模型提供纯代码路线。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "塞尔维亚炸药厂爆炸致至少 11 死",
+      "url": "https://www.dw.com/zh/塞尔维亚炸药厂爆炸-至少11死-逾1600人伤/a-80209004?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "贝尔格莱德西南约 30 公里的巴里奇镇一家炸药厂凌晨发生连环爆炸，至少 11 人死亡、1600 余人受伤，死者含一名消防员，14 名中国公民留院；当局宣布紧急状态并疏散全镇。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "加拿大与印度达成覆盖 95% 商品贸易协定",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "source": "NYT World",
+      "summary": "加拿大总理卡尼宣布与印度达成「历史性」贸易协定，将削减或取消双方 95% 贸易商品的关税。",
+      "importance": 7
+    },
+    {
+      "title": "全美 84 城集会悼念遇害厨师梁杰",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "遇害厨师梁杰家属呼吁团结。周六美国至少 84 个城市举行逾百场集会，要求为其死亡追责并改善公共安全；相关舆论亦牵动中美互动。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "editor_note": "模型迭代的同时，这类能力正被安全审计、电网调度等具体场景吸收；单任务成本下降比参数规模更值得关注。",
+  "keywords": [
+    "GPT-6.3 Astra",
+    "AI 安全审计",
+    "DeepMind",
+    "电网拥塞",
+    "Rust UI 框架",
+    "塞尔维亚爆炸",
+    "加印贸易协定",
+    "梁杰案"
+  ]
+}
