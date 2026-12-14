@@ -1,0 +1,74 @@
+{
+  "hero_headline": "OpenAI 发布 GPT-6.3 Astra，甘肃地震致 60 余人遇难",
+  "daily_overview": "技术侧，OpenAI 发布新旗舰 GPT-6.3 Astra，主打高难任务，单任务成本大幅下降并原生支持音视频；工程与安全工具继续走热，Mozilla 借 GPT-6 Cyber 在约三周内找出 146 个 Firefox 漏洞，Cloudflare 与社区项目则分别从审计流程和上下文压缩两端改造编码 Agent。研究层面，Lento 1.0 尝试以紧凑开源模型让通用机器人操作走出实时性困境。时政侧，甘肃 5.8 级地震已致 60 余人遇难，救援持续推进；稀土供应紧张抬升中美会晤的议价权重；悉尼纪念邦迪海滩袭击一周年，反犹主义调查的落实成为焦点。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 发布新旗舰 GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，官方定位为处理最高难度任务的主力模型；有报道称其单任务成本下降约三分之二，原生支持音频与视频，并具备持久运行模式。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "Mozilla 借 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "summary": "Mozilla 使用 GPT-6 Cyber 进行约三周测试，共发现 146 个 Firefox 漏洞；相关发现由火狐浏览器工程师评估，修复经审查后才会推送给用户。",
+      "importance": 8
+    },
+    {
+      "title": "Cloudflare 开源多阶段安全审计 Agent 技能",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending",
+      "summary": "Cloudflare 开源的编码 Agent 技能包，把安全审计拆成多个阶段执行，输出可机器读取并经独立复核的漏洞结论，目的是压低漏报与模型幻觉造成的误判，可在本地或 CI 中按固定流程运行。",
+      "importance": 7
+    },
+    {
+      "title": "context-mode：压缩编码 Agent 上下文的本地插件",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "summary": "本地免费插件，把工具输出挡在编码 Agent 的上下文窗口之外：沙箱执行配合 SQLite FTS5 全文检索，只回传命中片段，上下文体积最多减少 99%，兼容 Claude Code、Codex、Gemini 等客户端。",
+      "importance": 6
+    },
+    {
+      "title": "Lento 1.0：实时通用机器人操作智能体",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "source": "HuggingFace Trending Papers",
+      "summary": "闭源大 VLM 驱动的机器人 Agent 泛化性好，却因远程 API、冗长思维链与膨胀的视觉历史难以实时控制。Lento 1.0 提出「最小完备接口」并搭配紧凑开源 VLM，实现实时的通用机器人操作。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "甘肃发生 5.8 级地震，死亡人数逾 60",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "中国西北部甘肃省发生 5.8 级地震，死亡人数已超过 60 人，救援工作仍在进行。",
+      "importance": 9
+    },
+    {
+      "title": "邦迪海滩袭击一周年，悉尼举行纪念活动",
+      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+      "source": "The Guardian",
+      "summary": "悉尼举行邦迪海滩袭击一周年纪念活动，该事件共致 16 人遇难。新南威尔士州州长明斯称「不能回到常态」，联邦部长马尔斯承诺迅速落实反犹主义皇家委员会的调查结论。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "稀土短缺抬升中美会晤博弈筹码",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "source": "NYT World",
+      "summary": "稀土供应紧张令特朗普与习近平会晤的议题权重上升；部分金属价格已涨至中国价格的 100 倍以上，供应中断可能波及英伟达先进芯片的生产。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "AI 能力与工程化工具同日推进，而地震与稀土议题提醒：技术节奏之外，公共安全与供应链仍是硬约束。",
+  "keywords": [
+    "GPT-6.3 Astra",
+    "甘肃地震",
+    "稀土供应",
+    "编码 Agent",
+    "安全审计",
+    "机器人智能体",
+    "邦迪海滩"
+  ]
+}
