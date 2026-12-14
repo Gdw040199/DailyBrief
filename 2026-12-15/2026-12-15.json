@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 推出 GPT-6.3 Astra 与 Mac 操控工具",
+  "daily_overview": "OpenAI 在 11 周年时发布 GPT-6.3 Astra，单任务成本降至约三分之一，原生支持音视频；同日推出可实时操控 Mac 的 Skydive，把 agent 推向桌面执行。开源插件 context-mode 用 SQLite 检索把工具输出移出上下文窗口，可省约 99% 字节；Lento 1.0 让开源 VLM 实现机器人实时控制。时政上，特朗普在迈阿密主持 G20，乌克兰分歧显现；摩洛哥任命首任驻以色列大使；亚马孙领袖拉奥尼逝世。",
+  "tech_briefs": [
+    {
+      "title": "GPT-6.3 Astra 发布：成本降至约三分之一",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "source": "Latent Space",
+      "summary": "OpenAI 在成立 11 周年之际发布 GPT-6.3 Astra，称其推理更强、单任务成本降至约三分之一，原生支持音视频，3D 渲染表现突出，并具备持久模式。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "OpenAI 推出 Skydive，ChatGPT 可实时操作 Mac",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布 Skydive，允许 ChatGPT 实时查看并操作用户的 Mac 桌面，用户可用文字或语音下达指令，并在其执行过程中随时介入引导。",
+      "importance": 8
+    },
+    {
+      "title": "药企付费使用医生 AI 克隆，克隆经济引发讨论",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review AI",
+      "summary": "制药业每年向医生支付数十亿美元用于市场调研，一批初创公司押注更便宜的方式：付费访问医生的 AI 克隆，医生每小时可获约 500 美元；MIT 科技评论就此探讨真人克隆兴起带来的问题。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "context-mode 插件削减 agent 上下文占用",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "summary": "本地运行的插件把工具输出挡在编码 agent 上下文窗口之外，配合沙箱与 SQLite FTS5 全文检索，可减少约 99% 占用字节，兼容 Claude Code、Codex、OpenCode、Gemini 等，适合长会话开发。",
+      "importance": 7
+    },
+    {
+      "title": "Lento 1.0：用最小完备接口实现实时机器人 agent",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "source": "HuggingFace Trending Papers",
+      "summary": "机器人操作 agent 多依赖闭源大模型，受远程 API 与冗长推理拖累难以实时控制；Lento 1.0 提出最小完备接口，用紧凑开源 VLM 实现实时、通用的机器人操控。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "G20 峰会在迈阿密举行，乌克兰问题分歧显现",
+      "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "source": "NYT World",
+      "summary": "特朗普在迈阿密附近高尔夫度假村主持为期两天的 G20 峰会，普京讲话显示各国在乌克兰战争问题上存在分歧；特朗普将会晤中国领导人习近平，并与越南签署贸易协议。",
+      "importance": 8
+    },
+    {
+      "title": "摩洛哥任命首任驻以色列大使",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "摩洛哥国王穆罕默德六世任命津娜布·本塔希拉为首任驻以色列大使，并表示希望有摩洛哥犹太血统的以色列新总理艾森科特能改善以色列与阿拉伯世界的关系。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "亚马孙原住民领袖拉奥尼逝世，享年 94 岁",
+      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+      "source": "NYT World",
+      "summary": "亚马孙原住民领袖拉奥尼·梅图克蒂雷逝世，享年 94 岁；他出生于卡亚波人与西方社会尚未常态接触的年代，数十年推动保护原住民土地与文化。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "editor_note": "同一天里，模型能力、成本与桌面操控工具同时推进，agent 正从回答问题转向动手执行，值得留意的是配套的权限与审计机制仍待补齐。",
+  "keywords": [
+    "GPT-6.3 Astra",
+    "OpenAI Skydive",
+    "编码智能体",
+    "上下文压缩",
+    "机器人智能体",
+    "AI 克隆经济",
+    "G20 峰会",
+    "摩洛哥以色列关系"
+  ]
+}

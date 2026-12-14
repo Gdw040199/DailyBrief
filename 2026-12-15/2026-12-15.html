@@ -1,0 +1,1654 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日简报 · 2026-12-15</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== MiMo Figma exact clone ===== */
+  @keyframes mimoScrollLeft { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes mimoScrollRight { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0a0a;
+    color: #f0f0f0;
+    font-family: Inter, 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+  main#content {
+    max-width: 860px; margin: 0 auto;
+    padding: 6rem 2rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    scroll-margin-top: 4.5rem;
+  }
+  .content-label { margin-bottom: 2.5rem; }
+
+  /* ===== Nav — fixed blur ===== */
+  .top-nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 2rem;
+    background: rgba(10,10,10,0.88);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  .nav-logo {
+    font-weight: 800; font-size: 1.35rem; color: #fff;
+    letter-spacing: 0.06em;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .nav-links { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+  .nav-link {
+    color: rgba(255,255,255,0.55); font-size: 0.875rem; font-weight: 400;
+    text-decoration: none; transition: color 0.2s;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .nav-link:hover { color: rgba(255,255,255,0.9); }
+  .nav-group { position: relative; }
+  .nav-flyout {
+    position: absolute; top: calc(100% + 0.6rem); left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    min-width: 13.5rem;
+    padding: 0.35rem 0;
+    background: rgba(14,14,14,0.96);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 2px;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+    pointer-events: none;
+  }
+  .nav-group:hover .nav-flyout,
+  .nav-group:focus-within .nav-flyout {
+    opacity: 1; visibility: visible;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: auto;
+  }
+  .nav-flyout-link {
+    display: flex; align-items: center; gap: 0.65rem;
+    width: 100%; padding: 0.55rem 1rem;
+    background: none; border: none; cursor: pointer;
+    text-align: left; font-family: Inter, 'Noto Sans SC', sans-serif;
+    color: rgba(255,255,255,0.55); font-size: 0.78rem;
+    transition: background 0.15s, color 0.15s;
+  }
+  .nav-flyout-link:hover {
+    background: rgba(255,255,255,0.04);
+    color: rgba(255,255,255,0.92);
+  }
+  .nav-flyout-num {
+    color: rgba(255,255,255,0.18);
+    font-size: 0.62rem; font-weight: 700;
+    letter-spacing: 0.1em; flex-shrink: 0;
+    font-family: Inter, sans-serif;
+  }
+  .nav-flyout-name { flex: 1; }
+  .nav-flyout-count {
+    color: rgba(255,255,255,0.22);
+    font-size: 0.62rem; flex-shrink: 0;
+    font-family: Inter, sans-serif;
+  }
+  @media (max-width: 600px) {
+    .top-nav { padding: 0.75rem 1.25rem; }
+    .nav-links { gap: 1rem; }
+    .nav-link { font-size: 0.78rem; }
+  }
+
+  /* ===== Hero — 100vh + animated text pattern ===== */
+  .hero-section {
+    position: relative; height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; background: #0a0a0a;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; justify-content: center;
+    overflow: hidden; pointer-events: none; user-select: none;
+  }
+  .pattern-row {
+    white-space: nowrap;
+    color: #fff; opacity: 0.042;
+    font-size: 2.6rem; font-weight: 800;
+    letter-spacing: 0.55em; line-height: 3.6rem;
+    font-family: Inter, sans-serif;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pattern-row { animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+  .pattern-text { padding: 0 1.5rem; }
+  .hero-content {
+    position: relative; z-index: 2; text-align: center;
+    animation: fadeIn 0.8s ease-out; padding: 0 2rem;
+  }
+  .hero-title {
+    color: #fff; font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700; letter-spacing: -0.02em;
+    line-height: 1.15; margin-bottom: 1rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .hero-subtitle {
+    color: rgba(255,255,255,0.38);
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    font-weight: 400;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    margin-bottom: 0.5rem;
+  }
+  .hero-subtitle-en {
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    font-family: Inter, sans-serif;
+  }
+  .hero-subtitle-zh {
+    letter-spacing: 0.08em;
+    color: rgba(255,255,255,0.28);
+    font-size: 0.9rem;
+  }
+  .hero-date {
+    color: rgba(255,255,255,0.25);
+    font-size: 0.85rem; letter-spacing: 0.08em;
+    font-family: Inter, sans-serif;
+  }
+  .scroll-indicator {
+    position: absolute; left: 50%; bottom: 4rem;
+    transform: translateX(-50%);
+    width: 1px; height: 3rem;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.4), transparent);
+  }
+
+  /* ===== About — MiMo About section ===== */
+  .about-section {
+    padding: 6rem 2rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+  .about-inner { max-width: 768px; margin: 0 auto; }
+  .about-text {
+    color: rgba(255,255,255,0.72);
+    font-size: 1.08rem; line-height: 1.9;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    font-weight: 300; margin: 0;
+  }
+
+  /* ===== arXiv directions — MiMo Products grid ===== */
+  .arxiv-section {
+    padding: 6rem 2rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+  .arxiv-inner { max-width: 960px; margin: 0 auto; }
+  .arxiv-grid {
+    display: grid; grid-template-columns: 1fr;
+    gap: 1px; background: rgba(255,255,255,0.05);
+  }
+  @media (min-width: 768px) {
+    .arxiv-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  .arxiv-card {
+    position: relative;
+    display: flex; flex-direction: column; align-items: flex-start;
+    text-align: left;
+    background: #0a0a0a;
+    padding: 2.25rem;
+    border: none; cursor: pointer;
+    font-family: inherit;
+    transition: background 0.3s;
+  }
+  .arxiv-card:hover { background: #161616; }
+  .arxiv-card:hover .arxiv-arrow { transform: translateX(4px); }
+  .arxiv-card:hover .arxiv-cta { color: rgba(255,255,255,0.85); }
+  .arxiv-num {
+    color: rgba(255,255,255,0.12);
+    font-size: 0.7rem; letter-spacing: 0.15em;
+    font-weight: 700; margin-bottom: 2.5rem;
+    font-family: Inter, sans-serif;
+  }
+  .arxiv-name {
+    color: #fff; font-size: 1.15rem; font-weight: 600;
+    letter-spacing: -0.01em; line-height: 1.3;
+    margin: 0 0 0.75rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .arxiv-tagline {
+    color: rgba(255,255,255,0.45);
+    font-size: 0.875rem; line-height: 1.65;
+    margin: 0 0 1.5rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    font-weight: 400;
+  }
+  .arxiv-count {
+    color: rgba(255,255,255,0.22);
+    font-size: 0.68rem; letter-spacing: 0.06em;
+    margin-bottom: 2rem;
+    font-family: Inter, sans-serif;
+  }
+  .arxiv-cta {
+    margin-top: auto;
+    color: rgba(255,255,255,0.38);
+    font-size: 0.875rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    transition: color 0.2s;
+  }
+  .arxiv-arrow {
+    display: inline-block;
+    transition: transform 0.2s;
+  }
+  .source-content[id] { scroll-margin-top: 5rem; }
+
+  /* ===== Lab watch — MiMo Blog rows ===== */
+  .lab-watch-section {
+    padding: 6rem 2rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+  .lab-watch-inner { max-width: 860px; margin: 0 auto; }
+  .lab-watch-summary {
+    color: rgba(255,255,255,0.35);
+    font-size: 0.85rem;
+    margin: -2.5rem 0 2rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .lab-watch-list { display: flex; flex-direction: column; }
+  .lab-row {
+    display: flex; align-items: baseline; gap: 1.25rem;
+    padding: 1.2rem 0;
+    border-top: 1px solid rgba(255,255,255,0.055);
+    text-decoration: none; color: inherit;
+    transition: padding-left 0.2s, background 0.2s;
+  }
+  .lab-row:last-child { border-bottom: 1px solid rgba(255,255,255,0.055); }
+  .lab-row:hover { padding-left: 0.75rem; }
+  .lab-row-updated:hover .lab-name { color: rgba(255,255,255,0.95); }
+  .lab-row-updated .lab-name { color: rgba(255,255,255,0.82); }
+  .lab-row-updated .lab-badge {
+    background: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.85);
+    border-color: rgba(255,255,255,0.15);
+  }
+  .lab-row-quiet .lab-name { color: rgba(255,255,255,0.42); }
+  .lab-row-quiet .lab-detail { color: rgba(255,255,255,0.22); }
+  .lab-row-error .lab-detail { color: rgba(255,255,255,0.45); }
+  .lab-num {
+    color: rgba(255,255,255,0.14);
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.1em; flex-shrink: 0;
+    font-family: Inter, sans-serif;
+  }
+  .lab-name {
+    font-size: 0.93rem; line-height: 1.45;
+    flex-shrink: 0; min-width: 11rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    transition: color 0.2s;
+  }
+  .lab-detail {
+    flex: 1; font-size: 0.82rem; line-height: 1.5;
+    color: rgba(255,255,255,0.48);
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .lab-badge {
+    font-size: 0.58rem; padding: 0.12rem 0.45rem;
+    border-radius: 2px; font-weight: 600;
+    border: 1px solid rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.3);
+    flex-shrink: 0; font-family: Inter, sans-serif;
+    letter-spacing: 0.04em;
+  }
+  .lab-arrow {
+    color: rgba(255,255,255,0.15); font-size: 1rem;
+    flex-shrink: 0; transition: color 0.2s, transform 0.2s;
+  }
+  .lab-row:hover .lab-arrow { color: rgba(255,255,255,0.55); transform: translateX(4px); }
+  @media (max-width: 640px) {
+    .lab-row { flex-wrap: wrap; gap: 0.4rem 1rem; }
+    .lab-name { min-width: 0; flex: 1 1 100%; }
+    .lab-detail { flex: 1 1 100%; order: 3; }
+  }
+
+  /* ===== Section labels — MiMo uppercase style ===== */
+  .section-label {
+    color: rgba(255,255,255,0.25);
+    font-size: 0.7rem; letter-spacing: 0.2em;
+    text-transform: uppercase; font-weight: 500;
+    font-family: Inter, sans-serif;
+    margin-bottom: 3.5rem;
+  }
+
+  /* ===== Primary tabs ===== */
+  .tabs {
+    display: flex; gap: 0;
+    margin: 0 0 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.055);
+  }
+  .tab {
+    background: none; border: none;
+    padding: 1rem 1.8rem;
+    font-size: 0.8rem; font-weight: 500;
+    color: rgba(255,255,255,0.35);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px; font-family: Inter, 'Noto Sans SC', sans-serif;
+    transition: all 0.2s;
+    letter-spacing: 0.1em; text-transform: uppercase;
+  }
+  .tab:hover { color: rgba(255,255,255,0.6); }
+  .tab.active { color: rgba(255,255,255,0.9); border-bottom-color: #fff; }
+  .tab .count { font-size: 0.6rem; color: rgba(255,255,255,0.2); margin-left: 0.5rem; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* ===== Sub-tabs ===== */
+  .sub-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.5rem; }
+  .sub-tab {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 0.5rem 1.1rem; border-radius: 2px;
+    font-size: 0.75rem; font-weight: 500;
+    color: rgba(255,255,255,0.45);
+    cursor: pointer; font-family: Inter, 'Noto Sans SC', sans-serif;
+    transition: all 0.2s; letter-spacing: 0.03em;
+  }
+  .sub-tab:hover { border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.7); background: rgba(255,255,255,0.03); }
+  .sub-tab.active { background: #fff; color: #0a0a0a; border-color: #fff; }
+  .sub-tab .count { font-size: 0.55rem; opacity: 0.5; margin-left: 0.4rem; }
+  .sub-content { display: none; }
+  .sub-content.active { display: block; }
+
+  /* ===== Source tabs — text-only L3 filters ===== */
+  .source-tabs {
+    display: flex; flex-wrap: wrap; gap: 0.4rem;
+    margin: 0 0 2rem; padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.055);
+  }
+  .source-tab {
+    background: none; border: none;
+    padding: 0.3rem 0.6rem; border-radius: 2px;
+    font-size: 0.7rem; color: rgba(255,255,255,0.35);
+    cursor: pointer; font-family: Inter, 'Noto Sans SC', sans-serif;
+    transition: all 0.2s;
+    border-bottom: 1px solid transparent;
+  }
+  .source-tab:hover { color: rgba(255,255,255,0.65); }
+  .source-tab.active {
+    color: rgba(255,255,255,0.9);
+    border-bottom-color: rgba(255,255,255,0.35);
+    background: none;
+  }
+  .source-tab .count { font-size: 0.55rem; opacity: 0.5; margin-left: 0.3rem; }
+  .source-content { display: none; }
+  .source-content.active { display: block; }
+
+  /* ===== Article rows — MiMo blog row style ===== */
+  .article {
+    padding: 1.3rem 0;
+    border-top: 1px solid rgba(255,255,255,0.055);
+    transition: all 0.2s;
+  }
+  .article:first-child { border-top: none; }
+  .article:hover { padding-left: 1rem; }
+  .article:hover .article-title a { color: rgba(255,255,255,0.95); }
+  .article-title {
+    font-size: 0.95rem; margin: 0 0 0.35rem;
+    font-weight: 500; line-height: 1.5;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .article-title a { color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s; }
+  .article-title a:hover { color: rgba(255,255,255,0.95); }
+  .article-authors {
+    color: rgba(255,255,255,0.22);
+    font-size: 0.7rem; margin: 0 0 0.35rem;
+    font-family: Inter, sans-serif;
+  }
+  .article-code { margin: 0 0 0.35rem; }
+  .code-link {
+    display: inline-block; background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.45);
+    font-size: 0.68rem; font-weight: 500;
+    padding: 0.12rem 0.55rem; border-radius: 2px;
+    text-decoration: none; transition: all 0.2s;
+    font-family: Inter, sans-serif;
+  }
+  .code-link:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.8); }
+  .article-meta { color: rgba(255,255,255,0.18); font-size: 0.68rem; margin: 0 0 0.35rem; }
+  .article-stats { color: rgba(255,255,255,0.18); font-size: 0.72rem; margin: 0 0 0.5rem; }
+  .article-excerpt {
+    margin: 0; color: rgba(255,255,255,0.48);
+    font-size: 0.85rem; line-height: 1.75;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    font-weight: 400;
+  }
+  .article-summary {
+    margin: 0.8rem 0 0; padding: 0.9rem 1.2rem;
+    background: rgba(255,255,255,0.03);
+    border-left: 2px solid rgba(255,255,255,0.12);
+    border-radius: 0 2px 2px 0;
+    font-size: 0.82rem; line-height: 1.75;
+    color: rgba(255,255,255,0.5);
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    font-weight: 300;
+  }
+  .summary-label {
+    display: inline-block; font-size: 0.55rem;
+    color: rgba(255,255,255,0.3);
+    margin-right: 0.5rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.15em;
+    font-family: Inter, sans-serif;
+  }
+
+  .empty {
+    color: rgba(255,255,255,0.2);
+    text-align: center; padding: 5rem 0;
+    font-size: 0.85rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+
+  /* ===== Footer — MiMo style ===== */
+  .mimo-footer {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 1rem;
+    padding: 2.5rem 2rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    max-width: 860px; margin: 0 auto;
+  }
+  .footer-logo {
+    font-weight: 800; font-size: 1.25rem; color: #fff;
+    letter-spacing: 0.06em;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+  }
+  .footer-right {
+    display: flex; flex-direction: column; align-items: flex-end;
+    gap: 0.35rem; text-align: right;
+  }
+  .footer-disclaimer {
+    color: rgba(255,255,255,0.22);
+    font-size: 0.68rem;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    letter-spacing: 0.02em; max-width: 28rem;
+  }
+  .footer-copy {
+    color: rgba(255,255,255,0.2);
+    font-size: 0.72rem; font-family: Inter, sans-serif;
+    letter-spacing: 0.04em;
+  }
+
+  /* ===== Conference Deadlines — MiMo Careers style ===== */
+  .deadlines-section {
+    padding: 6rem 2rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    max-width: 860px; margin: 0 auto;
+  }
+  .deadline-row {
+    display: flex; align-items: baseline; gap: 1.5rem;
+    padding: 1.3rem 0;
+    border-top: 1px solid rgba(255,255,255,0.055);
+    transition: all 0.2s;
+    text-decoration: none; color: inherit;
+  }
+  .deadline-row:last-of-type { border-bottom: 1px solid rgba(255,255,255,0.055); }
+  .deadline-row:hover { padding-left: 1rem; }
+  .deadline-row:hover .deadline-arrow { color: rgba(255,255,255,0.6); transform: translateX(4px); }
+  .deadline-num {
+    color: rgba(255,255,255,0.14);
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.1em; flex-shrink: 0;
+    font-family: Inter, sans-serif;
+  }
+  .deadline-info { flex: 1; }
+  .deadline-name {
+    color: rgba(255,255,255,0.62);
+    font-size: 0.93rem; line-height: 1.5;
+    font-family: Inter, 'Noto Sans SC', sans-serif;
+    font-weight: 400; transition: color 0.2s;
+  }
+  .deadline-row:hover .deadline-name { color: rgba(255,255,255,0.92); }
+  .deadline-meta {
+    color: rgba(255,255,255,0.18);
+    font-size: 0.72rem; flex-shrink: 0;
+    font-family: Inter, sans-serif; letter-spacing: 0.04em;
+  }
+  .deadline-badge {
+    font-size: 0.6rem; padding: 0.1rem 0.4rem;
+    border-radius: 2px; font-weight: 600;
+    font-family: Inter, sans-serif;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .deadline-badge.soon { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.78); }
+  .deadline-badge.upcoming { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.55); }
+  .deadline-badge.later { background: rgba(255,255,255,0.03); color: rgba(255,255,255,0.35); }
+  .deadline-arrow {
+    color: rgba(255,255,255,0.15); font-size: 1rem;
+    flex-shrink: 0; transition: color 0.2s, transform 0.2s;
+  }
+  .tab:focus-visible, .sub-tab:focus-visible, .source-tab:focus-visible,
+  .nav-link:focus-visible, .deadline-row:focus-visible,
+  .arxiv-card:focus-visible, .nav-flyout-link:focus-visible,
+  .lab-row:focus-visible {
+    outline: 2px solid rgba(255,255,255,0.4);
+    outline-offset: 2px;
+  }
+</style>
+</head>
+<body>
+<!-- Fixed nav -->
+<nav class="top-nav">
+  <span class="nav-logo">DailyBrief</span>
+  <div class="nav-links">
+    <div class="nav-group">
+  <a class="nav-link nav-link-parent" href="#content" data-nav-tab="tech">技术动态</a>
+  <div class="nav-flyout" role="menu"><button type="button" class="nav-flyout-link" data-arxiv-dir="motion" role="menuitem"><span class="nav-flyout-num">01</span><span class="nav-flyout-name">Human Motion</span><span class="nav-flyout-count">9</span></button><button type="button" class="nav-flyout-link" data-arxiv-dir="video" role="menuitem"><span class="nav-flyout-num">02</span><span class="nav-flyout-name">Video Models</span><span class="nav-flyout-count">10</span></button><button type="button" class="nav-flyout-link" data-arxiv-dir="world-model" role="menuitem"><span class="nav-flyout-num">03</span><span class="nav-flyout-name">World Models</span><span class="nav-flyout-count">10</span></button></div>
+</div>
+    <a class="nav-link" href="#content" data-nav-tab="politics">时政观察</a>
+    <a class="nav-link nav-link-archive" href="../archive.html">历史归档</a>
+  </div>
+</nav>
+
+<!-- Hero — 100vh with animated text pattern -->
+<div class="hero-section">
+  <div class="hero-pattern" aria-hidden="true">
+    <div class="pattern-row" style="animation:mimoScrollLeft 22.0s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 23.8s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 25.6s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 27.4s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 29.2s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 31.0s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 32.8s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 34.6s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 36.4s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 38.2s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 40.0s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 41.8s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 43.6s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 45.4s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 47.2s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 49.0s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 50.8s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 52.6s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 54.4s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 56.2s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 58.0s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 59.8s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollLeft 61.6s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div><div class="pattern-row" style="animation:mimoScrollRight 63.4s linear infinite"><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="pattern-text">D A I L Y&nbsp;&nbsp;&nbsp;&nbsp;B R I E F&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
+  </div>
+  <div class="hero-content">
+    <h1 class="hero-title">OpenAI 推出 GPT-6.3 Astra 与 Mac 操控工具</h1>
+    <p class="hero-subtitle hero-subtitle-zh">2026-12-15</p>
+    
+  </div>
+  <div class="scroll-indicator"></div>
+</div>
+
+<section class="about-section" id="about">
+  <div class="about-inner">
+    <div class="section-label">今日总览</div>
+    <p class="about-text">OpenAI 在 11 周年时发布 GPT-6.3 Astra，单任务成本降至约三分之一，原生支持音视频；同日推出可实时操控 Mac 的 Skydive，把 agent 推向桌面执行。开源插件 context-mode 用 SQLite 检索把工具输出移出上下文窗口，可省约 99% 字节；Lento 1.0 让开源 VLM 实现机器人实时控制。时政上，特朗普在迈阿密主持 G20，乌克兰分歧显现；摩洛哥任命首任驻以色列大使；亚马孙领袖拉奥尼逝世。</p>
+  </div>
+</section>
+<section class="lab-watch-section" id="lab-watch">
+  <div class="lab-watch-inner">
+    <div class="section-label">课题组动态</div>
+    <p class="lab-watch-summary">今日暂无课题组主页更新。</p>
+    <div class="lab-watch-list"><a class="lab-row lab-row-quiet" href="http://yuexinma.me/" target="_blank" rel="noopener noreferrer">
+  <span class="lab-num">01</span>
+  <span class="lab-name">Yuexin Ma · ShanghaiTech</span>
+  <span class="lab-detail">2026.10: Two papers are accepted by NeurIPS.</span>
+  <span class="lab-badge">无变化</span>
+  <span class="lab-arrow" aria-hidden="true">→</span>
+</a>
+<a class="lab-row lab-row-quiet" href="https://icoz69.github.io/" target="_blank" rel="noopener noreferrer">
+  <span class="lab-num">02</span>
+  <span class="lab-name">Chi Zhang · Westlake AGI Lab</span>
+  <span class="lab-detail">Nov 2026🚀 We released Code World Model 2.0, a real-time video world model.</span>
+  <span class="lab-badge">无变化</span>
+  <span class="lab-arrow" aria-hidden="true">→</span>
+</a>
+<a class="lab-row lab-row-quiet" href="https://wyhsirius.github.io/" target="_blank" rel="noopener noreferrer">
+  <span class="lab-num">03</span>
+  <span class="lab-name">Yaohui Wang · Shanghai AI Lab</span>
+  <span class="lab-detail">03 / 2026 1 paper AI killed the video star accepted to IJCV.</span>
+  <span class="lab-badge">无变化</span>
+  <span class="lab-arrow" aria-hidden="true">→</span>
+</a></div>
+  </div>
+</section>
+<section class="arxiv-section" id="arxiv-directions">
+  <div class="arxiv-inner">
+    <div class="section-label">研究方向</div>
+    <div class="arxiv-grid"><button type="button" class="arxiv-card" data-arxiv-dir="motion">
+  <span class="arxiv-num">01</span>
+  <h3 class="arxiv-name">Human Motion</h3>
+  <p class="arxiv-tagline">人体动作生成、理解与控制</p>
+  <span class="arxiv-count">9 篇</span>
+  <span class="arxiv-cta">浏览论文 <span class="arxiv-arrow">→</span></span>
+</button>
+<button type="button" class="arxiv-card" data-arxiv-dir="video">
+  <span class="arxiv-num">02</span>
+  <h3 class="arxiv-name">Video Models</h3>
+  <p class="arxiv-tagline">视频生成、编辑与理解</p>
+  <span class="arxiv-count">10 篇</span>
+  <span class="arxiv-cta">浏览论文 <span class="arxiv-arrow">→</span></span>
+</button>
+<button type="button" class="arxiv-card" data-arxiv-dir="world-model">
+  <span class="arxiv-num">03</span>
+  <h3 class="arxiv-name">World Models</h3>
+  <p class="arxiv-tagline">世界模型与物理仿真</p>
+  <span class="arxiv-count">10 篇</span>
+  <span class="arxiv-cta">浏览论文 <span class="arxiv-arrow">→</span></span>
+</button></div>
+  </div>
+</section>
+
+<main id="content">
+  <div class="section-label content-label">内容</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="tech">技术动态<span class="count">82</span></button>
+    <button class="tab" data-tab="politics">时政观察<span class="count">15</span></button>
+  </nav>
+
+  <section class="panel active" data-panel="tech">
+    <nav class="sub-tabs"><button class="sub-tab active" data-sub="github-trending" data-cat="tech">GitHub Trending<span class="count">13</span></button><button class="sub-tab" data-sub="arxiv-papers" data-cat="tech">arXiv 论文<span class="count">34</span></button><button class="sub-tab" data-sub="trending-papers" data-cat="tech">热门论文<span class="count">20</span></button><button class="sub-tab" data-sub="ai-news" data-cat="tech">AI 媒体<span class="count">15</span></button></nav>
+<div class="sub-contents"><div class="sub-content active" data-sub-content="github-trending" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="github-trending" data-sub="github-trending" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes</a></h3>
+  
+  
+  <p class="article-stats">TypeScript · ★ 104,031 · 🍴 9,912 · 📈 1,923 stars today</p>
+  
+  <p class="article-excerpt">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> HeyGen 开源 AI 视频编辑器，既能剪辑自己的素材，也能用 Claude Code、Codex 或免费 Studio 应用生成和改写视频；用 HTML 描述画面并渲染成 MP4。适合内容创作者与开发者快速制作视频。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a></h3>
+  
+  
+  <p class="article-stats">JavaScript · ★ 40,278 · 🍴 2,722 · 📈 1,524 stars today</p>
+  
+  <p class="article-excerpt">Free, local plugin that keeps tool output out of your coding agent&#39;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 本地运行的开源插件，把工具输出挡在编码 agent 的上下文窗口之外，配合沙箱与 SQLite FTS5 搜索，可减少约 99% 的上下文占用。兼容 Claude Code、Codex、OpenCode、Gemini 等多种 agent，适合长会话开发。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">abhinavxd/libredesk</a></h3>
+  
+  
+  <p class="article-stats">Go · ★ 4,927 · 🍴 695 · 📈 773 stars today</p>
+  
+  <p class="article-excerpt">Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 开源自托管客服工单系统，以单个二进制文件部署，提供会话、工单与多渠道支持，定位为 Intercom、Zendesk、Chatwoot 的轻量替代。适合希望自建客服、控制数据与成本的中小团队。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon-rust/horizon</a></h3>
+  
+  
+  <p class="article-stats">Rust · ★ 12,840 · 🍴 2,508 · 📈 131 stars today</p>
+  
+  <p class="article-excerpt">Minecraft 26.3 rewritten in Rust.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 用 Rust 重写 Minecraft 26.3 的项目，探索以内存安全、高性能的实现复刻游戏逻辑。适合关注 Rust 游戏开发、想研究大型项目重写案例的开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">openai/skills</a></h3>
+  
+  
+  <p class="article-stats">Python · ★ 29,832 · 🍴 2,227 · 📈 185 stars today</p>
+  
+  <p class="article-excerpt">Skills Catalog for Codex</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> OpenAI 为 Codex 维护的技能目录，收集可复用的 skills，让编码 agent 按任务调用现成能力。适合使用 Codex 的开发者查找、参考或扩展技能配置。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a></h3>
+  
+  
+  <p class="article-stats">Python · ★ 79,984 · 🍴 12,454 · 📈 500 stars today</p>
+  
+  <p class="article-excerpt">Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 汇总多种 AI 编码 harness 的使用方案，让 Claude Code、Codex、Antigravity、OpenCode 等十余款工具可免费调用，宣称提供 1.3B+ 免费 token，支持终端、IDE、手机与浏览器。适合想低成本试用的开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">twobirdsfly/Hentai-Park</a></h3>
+  
+  
+  <p class="article-stats">TypeScript · ★ 14,871 · 🍴 1,807 · 📈 3,388 stars today</p>
+  
+  <p class="article-excerpt">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 跨平台成人内容聚合客户端，涵盖图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、在线阅读与播放、订阅追更、离线下载和隐私保护。面向成年用户使用。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">AlexsJones/llmfit</a></h3>
+  
+  
+  <p class="article-stats">Rust · ★ 40,727 · 🍴 2,930 · 📈 553 stars today</p>
+  
+  <p class="article-excerpt">Hundreds of models &amp; providers. One command to find what runs on your hardware.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 聚合数百个模型与提供商的选型工具，一条命令即可判断哪些 LLM 能在当前硬件上运行。适合本地部署模型的开发者与爱好者，在下载前快速筛选适配的模型和量化方案。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon</a></h3>
+  
+  
+  <p class="article-stats">TypeScript · ★ 54,039 · 🍴 6,632 · 📈 672 stars today</p>
+  
+  <p class="article-excerpt">Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 面向 Web 应用与 API 的 AI 渗透测试工具：分析源代码、识别攻击向量，并执行真实 exploit 验证漏洞，帮助团队在上线前修复安全问题。适合安全团队与需要安全自测的开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></h3>
+  
+  
+  <p class="article-stats">Python · ★ 272,268 · 🍴 62,502 · 📈 676 stars today</p>
+  
+  <p class="article-excerpt">The agent that grows with you</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> NousResearch 开源的 agent 项目 hermes-agent，定位为能随使用不断成长的智能体。目前公开信息有限，适合关注 agent 框架演进的研究者与开发者跟进。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qbittorrent/qBittorrent</a></h3>
+  
+  
+  <p class="article-stats">C++ · ★ 42,584 · 🍴 5,160 · 📈 110 stars today</p>
+  
+  <p class="article-excerpt">qBittorrent BitTorrent client</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 经典开源 BitTorrent 客户端，基于 Qt 实现，支持种子下载与做种、RSS 订阅、搜索插件、Web UI 与限速设置，跨 Windows、macOS 和 Linux。适合日常 BT 下载与自建下载机的用户。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai/openai-cookbook</a></h3>
+  
+  
+  <p class="article-stats">Jupyter Notebook · ★ 78,098 · 🍴 13,251 · 📈 70 stars today</p>
+  
+  <p class="article-excerpt">Examples and guides for using the OpenAI API</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> OpenAI 官方 API 示例与指南仓库，覆盖文本生成、视觉、嵌入、函数调用等常见场景，提供可直接运行的代码片段。适合刚接触 OpenAI API、需要参考最佳实践的开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">Genymobile/scrcpy</a></h3>
+  
+  
+  <p class="article-stats">C · ★ 157,759 · 🍴 14,506 · 📈 310 stars today</p>
+  
+  <p class="article-excerpt">Display and control your Android device</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Genymobile 开源的 Android 投屏与控制工具，通过 USB 或无线连接把手机画面镜像到电脑，并用键鼠操作，无需 root，延迟低。适合安卓开发调试、演示与日常电脑操作手机。</p>
+</article>
+  </div>
+    </div>
+  </div>
+<div class="sub-content" data-sub-content="arxiv-papers" data-cat="tech">
+    <nav class="source-tabs"><button class="source-tab active" data-source="arxiv-motion" data-sub="arxiv-papers" data-cat="tech">Human Motion<span class="count">9</span></button><button class="source-tab" data-source="arxiv-video" data-sub="arxiv-papers" data-cat="tech">Video Models<span class="count">10</span></button><button class="source-tab" data-source="arxiv-world-model" data-sub="arxiv-papers" data-cat="tech">World Models<span class="count">10</span></button><button class="source-tab" data-source="arxiv-cv-other" data-sub="arxiv-papers" data-cat="tech">CV Highlights<span class="count">5</span></button></nav>
+    <div class="source-contents">
+      <div class="source-content active" id="arxiv-motion" data-source-content="arxiv-motion" data-sub="arxiv-papers" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17667" target="_blank" rel="noopener noreferrer">EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work</a></h3>
+  <p class="article-authors">Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang, Kuan Fang, Hang Qiu, Xiaochen Liu, Yu Xiang</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Capturing diverse human manipulation skills in real-world environments is essential for advancing visual understanding and robot learning, yet obtaining accurate 3D motion annotations at scale remains challenging. We introduce EgoREACH, a large-scale egocentric dataset capturing workers performing their everyday jobs, combining diverse real-world manipulation activities with spatially consistent camera trajectories, 3D hand poses, and time-aligned atomic-action descriptions. To generate these annotations at scale, we develop StereoREACH, an automatic pipeline that integrates stereo geometry, camera tracking, and inertial measurements to reconstruct camera and hand motion in a shared, gravity-aligned metric coordinate frame. We validate annotation accuracy against an independent multi-camera reference and demonstrate the use of EgoREACH for downstream learning. Downstream experiments show that EgoREACH improves egocentric hand pose estimation and makes pretrained robot policies more robust to unseen distractors in simulation. EgoREACH contains 433 hours of calibrated stereo video spanning 49,967 episodes, 37 workplace types, and 8 domains. To support research on human activity understanding, robot learning, and world modeling, we release EgoREACH and StereoREACH at https://irvlutd.github.io/EgoREACH/.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 发布大规模第一人称数据集EgoREACH，记录真实工作场景中工人的操作动作、相机轨迹与3D手部姿态，为视觉理解和机器人学习提供可扩展的精确3D运动标注。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17681" target="_blank" rel="noopener noreferrer">GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction</a></h3>
+  <p class="article-authors">Tommaso Nanni, Sunghwan Hong, Marc Pollefeys</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Virtually every multi-view human reconstruction method assumes its input videos are already synchronized --- true in a genlocked studio, but not in the casual multi-view setting. We introduce GHOST, a method for multi-view human reconstruction from unsynchronized videos. GHOST estimates every body independently per view, so the input frames need not correspond to the same instant, and the temporal offsets can be recovered afterwards from the estimated poses themselves, through a geodesic distance between per-person body poses across views, with a mean error below one frame and without any hardware assumption. Only then does fusion happen, through a geodesic median, with scene geometry estimated separately and used to place the result in a shared, metric world. Every component is either a frozen off-the-shelf model or a deterministic geometric step, so GHOST generalizes across datasets without task-specific training or per-scene optimization of cameras and bodies. Aggregating in this way across views matches or exceeds heavier alternatives, including optimization-based methods, reducing PA-MPJPE on RICH from 35.0 to 25.4 mm compared to DuoMo and outperforming CHROMM on RICH world placement metrics. On Ego-Exo4D and EgoHumans, GHOST exceeds HSfM&#39;s fully optimized output on every metric and improves over CHROMM on pose accuracy, at closely comparable single-frame world placement.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对多视角人体重建普遍假设视频已同步、而日常多视角采集并不同步的问题，提出GHOST，可从不同步视频中估计身体姿态并完成时空重建。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17691" target="_blank" rel="noopener noreferrer">HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views</a></h3>
+  <p class="article-authors">Ahmad Yehia, Kun Qian, Abduallah Mohamed, Christian Claudel</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Forecasting 5 s of bimanual MANO motion from one egocentric frame and a caption supports mixed-reality assistance and robot learning. However, VLM-based forecasters condition motion on VLM features or plan tokens, leaving the target location and scene geometry implicit. Most also train end-to-end, allowing motion gradients to disturb the pretrained VLM. We address these limitations with HArMo, which steers each hand toward image-grounded goal keyposes. Step Tuning first trains a VLM Step Writer to generate hand steps. Goal-Motion Training then freezes the writer and trains two modules on its Full-Token Memory, which retains all final-layer tokens. Using this memory, the Keypose Head grounds goal keyposes in image patches, lifts them to 3D and predicts interaction states. A flow-matching Motion Decoder then moves both hands toward these goals. We further curate 417,288 bimanual manipulation windows (580 h) from EgoDex, each labeled with a hand-specific caption, hand steps, goal keyposes and interaction states. HArMo leads on all four in-domain metrics, achieving a best-of-8 MPJPE of 62.56 mm, 23% below the 15.4B-parameter Being-H0 and 28% below EMPIRE. It also generalizes zero-shot to HOT3D and HoloAssist, with 34% and 31% lower error than EMPIRE, respectively. Ablations further show that freezing the Step Writer matters most and that the Keypose Head&#39;s gain increases with how far the hands move.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出HArMo，从单张第一人称图像和文本描述预测未来5秒双手MANO关节运动，以关键姿态引导手部关节运动预测，弥补现有VLM预测器目标位置与场景几何隐式的问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18100" target="_blank" rel="noopener noreferrer">EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation</a></h3>
+  <p class="article-authors">Zhiyi Jiang, Yang-Yang Li, Lin Wang, Shijian Wang, Zhaolin Chen, Youyong Kong, Zongyuan Ge, Xuelian Cheng</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">We present EgoReal2Sim, a physics-grounded agentic framework that generates egocentric hand--object interactions with force labels from real captures and text prompts. For captured interactions, the framework reconstructs them in simulation and modifies their motions to produce novel variations. For interactions without demonstrations, it generates new motions directly from text prompts. Both pathways share a self-improving loop in which physical and visual checks guide generation, successful solutions are retained as reusable experience, and recurring failures drive revisions to shared simulation tools. To provide force supervision for both captured and simulated interactions, our labelling pipeline combines object dynamics with contact and grip priors tailored to each data source to derive hand force labels at every mesh vertex. The labels satisfy Newton--Euler consistency on 98.4% of carried frames from an unseen subject and are validated against calibrated pressure measurements. The self-improving loop raises average generation success from 21.1% to 60.2%. Finally, compared with training on pressure-pad data alone, adding simulated supervision reduces total hand force estimation error on carried frames by 21.3%.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出物理接地智能体框架EgoReal2Sim，从真实采集与文本提示生成带力标签的第一人称手-物交互，对采集交互在仿真中重建并修改运动以产生新变体。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18207" target="_blank" rel="noopener noreferrer">MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction</a></h3>
+  <p class="article-authors">Yifan Wu, Boran Wang, Zijing Yang, Yuyang Yang, Jianibieke Adalibieke, Jiaxi Jiang, Taku Komura, Zhouyingcheng Liao, Wenjia Wang</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">To enable scalable embodied AI and human-centric learning, recent methods increasingly use 3D hands recovered from Internet videos and egocentric capture devices. Since these sources span heterogeneous cameras and sensors, a unified model that can handle all of them is essential. We present MiroHand, a unified multimodal framework for world-space, metric-scale, egocentric hand reconstruction. MiroHand uses a Mixture-of-Transformers to jointly reason over RGB images, depth, camera intrinsics, and extrinsics, and predicts each hand in a ray-aligned virtual camera, handling diverse camera models under a single formulation. This design enables a single framework to utilize different sensor information available in practical deployments. Experiments show that we achieve state-of-the-art absolute metric accuracy on multiple benchmarks.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出MiroHand统一多模态模型，面向来自互联网视频和第一人称采集设备的异构相机与传感器数据，进行第一人称3D手部重建，支撑可扩展具身AI研究。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18273" target="_blank" rel="noopener noreferrer">Prior Learning for Variational Human Pose Generation</a></h3>
+  <p class="article-authors">Cuong Le, Ioannis Athanasiadis, Pavlo Melnyk, M{\aa}rten Wadenb\&quot;ack</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Human motion capture remain a challenge in computer vision due to the complexity of the human body. The body articulation propagates errors between joints and causes implausible poses when encountering occlusions or scene ambiguity. Prior work make use of a prior distribution of valid human poses to constrain the search range of the motion captures, e.g. the standard VPoser with a vanilla variational autoencoder (VAE) architecture. However, the single-modal Gaussian prior in the vanilla VAE is unsuited for the complex human pose distribution, potentially leading to a smoothing effect where the model is encouraged to generate the population-average poses during inference. On the contrary, the distribution of natural human poses is inherently multi-modal, with multiple modes correspond to different types of pose, and the prior should be modeled as such. To this end, we propose the learning of multi-modal latent prior for the VAE, specifically as Mixtures of Gaussian with learnable parameters, to better capture the complexity of the human pose prior distribution. The experiment results show clear advantages of multi-modal prior to single-modal on the large-scale human dataset AMASS, with major improvements on generative and accuracy metrics such as Recall, Precision, FID and reconstruction errors. We further demonstrate the benefit of the learned multi-modal prior on the downstream task of SMPL mesh fitting on the popular Human3.6M dataset, using the 2D human keypoints estimated from monocular view by an off-the-shelf 2D estimator. The 3D poses recovered via our model achieve the highest accuracy, with the improvement in MPJPE-PA up to 15.8% to the closest performing model.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对遮挡或场景歧义下人体姿态估计误差沿关节传播、产生不合理姿态的问题，提出学习有效人体姿态先验分布，用于变分人体姿态生成与运动捕捉。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17442" target="_blank" rel="noopener noreferrer">Recurrent facial movements and interpersonal coordination in natural conversation</a></h3>
+  <p class="article-authors">Furkan Bekmezci</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Facial movements contribute to conversation, but their recurring forms and relation to other participants&#39; behaviour remain difficult to describe without predefined categories. This study analysed 134.5 hours of English and Dutch dyadic conversation. A self-supervised temporal encoder learned representations of 86,477 facial motion events from facial geometry alone. Clustering identified 27 groups in the full sample and 24 retained listener units, covering 21% and 33% of their respective events. The full inventory was stable under participant resampling; listener membership was less stable. English and Dutch prototypes were similar within a shared clustering, although transfer to a frozen English listener inventory supported only a limited cross-linguistic comparison. In a block-balanced analysis, turn position accounted for 2.9% of the entropy of transcript-derived verbal categories beyond unit identity. The additional contribution of unit identity beyond position was 0.13% and did not reach significance. Discrete units also provided a small timing benefit in previously unseen conversations. Applying the same architecture to manual movement did not produce a comparable inventory. Treated as timed events, however, partner hand movements aligned more closely with listener facial events than the listener&#39;s own hand movements did. After matching gesture onsets on speech state, the difference in observed-to-expected ratios was 0.18, with a 95% interval of 0.10-0.27. This difference recurred in a separate sample without refitting. The findings describe recurrent facial forms whose occurrence depends on the wider conversational setting.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 分析134.5小时英语和荷兰语双人对话，用自监督时序编码器学习面部动作表征，发现反复出现的人类面部动作形式及其与对话对象行为的协调关系。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18819" target="_blank" rel="noopener noreferrer">DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids</a></h3>
+  <p class="article-authors">Gilbert Tanner, Matthias Heyrman, Mayank Mittal, Shengzhi Wang, Marco Hutter</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. For instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. We present DexAnchor, a video-to-robot system built around a relation-space retargeter that preserves these interactions across embodiments. The retargeter transfers semantic surface anchors from a parametric human model to the robot&#39;s own surface geometry. It then maps distances between anchor pairs so that contact is preserved while larger separations scale with reach. A sparse whole-trajectory optimization uses these relational targets to generate smooth motions while accounting for joint limits and self-collision. DexAnchor combines this with fused body and hand reconstruction from monocular video and a gloss-conditioned policy covering 5,348 signs, and we demonstrate execution on a physical humanoid. Compared to prior baselines, DexAnchor reaches 77% of the labeled body contacts against 50%, with contact error 41 to 60% lower in every relation class, while matching them on standard whole-body metrics. We further demonstrate the applicability of the same retargeting formulation to conversational co-speech gestures and two additional humanoid embodiments. Additional material can be found at: https://leggedrobotics.github.io/dexanchor/</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出DexAnchor，在关系空间进行人体到灵巧人形机器人的运动重定向，以身体部位间空间关系而非独立关键点跟踪动作，适用于手语等依赖相对位置的复杂动作。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.15683" target="_blank" rel="noopener noreferrer">FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions</a></h3>
+  <p class="article-authors">Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Chirag Majithia, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen</p>
+  
+  <p class="article-stats">motion</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 发布大规模4D人类-物体交互数据集FORM-HOI及无标记管线，记录人与物体随时间运动，克服现有数据集依赖标记、穿戴传感器或人工标注而规模受限的问题。</p>
+</article>
+  </div>
+<div class="source-content" id="arxiv-video" data-source-content="arxiv-video" data-sub="arxiv-papers" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17699" target="_blank" rel="noopener noreferrer">Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding</a></h3>
+  <p class="article-authors">Arjun Somayazulu, Kristen Grauman</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Vision-language models (VLMs) excel at event-level video understanding but struggle with detailed human activity, where critical evidence about body motion and human-object interactions is not explicit in sampled frames. We formulate this challenge as compositional evidence acquisition: deciding not only which perception tools to use, but what person, hand, joint, and time window to inspect. Unlike prior tool-augmented VLMs that retrieve frames or generic scene-level cues, compositional queries can return accurate yet irrelevant evidence, and even relevant evidence is ineffective unless the answer uses it. We introduce Video-GRASP, a tool-augmented reasoning model that learns compositional tool use through a novel reinforcement-learning reward measuring both improvement over tool-free answering and the answer&#39;s sensitivity to measured evidence. Across benchmarks spanning body motion, repetition counting, and hand-object interaction, Video-GRASP outperforms strong grounded-reasoning and tool-augmented baselines, establishing a unified approach to detailed human activity understanding. Project page: https://vision.cs.utexas.edu/projects/video_grasp/</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对VLM在细粒度人类活动理解中难以从采样帧获取身体运动与人-物交互关键证据的问题，Video-GRASP将任务形式化为组合式证据获取，学习决定并组合所需证据。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18040" target="_blank" rel="noopener noreferrer">Learning Stable Visual Tokens for Predictive Robot Control</a></h3>
+  <p class="article-authors">Heeseok Jung, Soo-Kyoung Sohn, Minjae Won, Kun Hoon Kim, Eun-Sol Kim</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Reliable robot control requires anticipating how a visual scene will evolve following an action. Prior work models this through video prediction in a compact visual token space. However, despite remarkable progress in video prediction, semantically consistent future prediction remains a major challenge. We argue that an important factor underlying this limitation is the instability of visual tokenization. Since existing visual tokenizers are primarily optimized for frame reconstruction, they often produce spurious changes in token assignments across time, introducing unnecessary uncertainty into temporal prediction and leading to inconsistent visual plans. To investigate this phenomenon, we analyze the geometry of the tokenizer&#39;s latent space and show that insufficient separation between latent modes is associated with unstable token assignments and degraded prediction quality. Motivated by this observation, we propose a contrastive tokenizer training objective that explicitly encourages mode separation while preserving reconstruction fidelity. We integrate the resulting tokenizer, which yields temporally stable visual tokens, into a standard autoregressive video prediction framework and evaluate it on three complementary benchmarks spanning language-conditioned video prediction, visual planning, and robot manipulation. Our method achieves state-of-the-art performance across all benchmarks and, importantly, improves downstream model-predictive control performance on robotic manipulation tasks.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对机器人控制中基于视觉token空间视频预测的未来场景语义一致性问题，提出学习稳定视觉token的方法，使模型能预测动作后的场景演化，支持预测式控制。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18182" target="_blank" rel="noopener noreferrer">H-SynerFlow: Learning Synergetic Spatio-Temporal Flows via Hypergraph Structures for Action Quality Assessment</a></h3>
+  <p class="article-authors">Shaowu Yao, Qing Lei, Hongbo Zhang, Jixiang Du, Jin Gou, Shangce Gao</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Long-term action quality assessment (AQA) evaluates the performance of long-term actions that occur in a video. Existing methods typically rely on global temporal modeling or decoupled spatio-temporal processing. However, global modeling approaches often suffer from over-smoothing of fine-grained quality-critical cues, while decoupled methods disrupt the intrinsic spatio-temporal consistency that is essential for capturing coordination dynamics. This work argues that local fine-grained spatio-temporal consistency representation is more effective than global temporal modeling for action quality assessment, since decisive quality cues often manifest in subtle, transient coordination patterns rather than holistic semantics. To this end, we propose H-SynerFlow, a unified spatio-temporal hypergraph framework that explicitly models high-order dependencies across frames and joints within a local observation window. Specifically, the Synergetic Hypergraph Stream (SHS) constructs multi-granularity hyperedges---fine-grained for capturing local rhythmic variations, and coarse-grained for stable execution patterns---to enforce joint-time consistency via semantics-driven rules. Then, a Semantic-Aligned Multi-Kernel Hypergraph Operator (SA-MKHO) mitigates the semantic gap between recognition-based features and the quality assessment target, while the Quality Perceptive Module (QPM) projects these aligned features onto a set of learnable scoring elements that indicate key quality factors. Extensive experiments on RG and Fis-V validate H-SynerFlow, and experiments on FS1000 further demonstrate the effectiveness of SHS. In particular, H-SynerFlow achieves a Spearman&#39;s correlation of 0.870 on RG, representing a 7.4% improvement over the previous best result of 0.810. Code is available at https://github.com/zzhenyao/H-SynerFlow.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出H-SynerFlow，利用超图结构学习长时动作质量评估中的协同时空流，避免全局时序建模的细粒度线索过平滑与时空解耦处理的不足。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18196" target="_blank" rel="noopener noreferrer">EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning</a></h3>
+  <p class="article-authors">Mingyue Yu, Tianyidan Xie, Yanlun Peng, Xin Huang, Jun Zhou, Peiyu Wang, Ying Tai, Zili Yi</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Long-video reasoning requires locating specific details in extensive video content, where important moments can be buried among similar recurring activities. Distinguishing and interpreting these details often depends on related context, while complex questions may require bringing together related evidence from different parts of the video. We introduce EvaMM, a multimodal memory framework for relational evidence access during memory construction and retrieval. During construction, EvaMM groups mutually supporting observations around a shared focus into an Evidence Note, and dynamically organizes related Notes into an Event spanning a coherent activity. During retrieval, a match on either a Note or an Event summary returns the corresponding Event together with all of its Notes, providing related evidence from the surrounding activity. To retrieve evidence across events, EvaMM can use relations expressed or implied by the question to link multiple Event searches or anchor a search to previously retrieved instances. EvaMM outperforms the strongest baselines across three long-video question-answering benchmarks, achieving 78.6%, 78.0%, and 80.0% accuracy on EgoLifeQA, Ego-R1 Bench, and Video-MME (Long), respectively, with gains of 8.0, 4.7, and 2.3 percentage points. EvaMM also improves inference efficiency over the compared long-video memory systems, with fewer retrieval rounds and lower input token consumption per question.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出EvaMM，面向长视频推理中的关系证据获取，构建多模态记忆以定位被相似重复活动掩盖的关键时刻，并整合相关上下文回答复杂问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18295" target="_blank" rel="noopener noreferrer">SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling</a></h3>
+  <p class="article-authors">Suyash Kumar (IIT BHU, STARS), S{\&#39;e}bastien Frey (CHU Nice, EPIONE), Ezem Sura Ekmekci (EPIONE, STARS), Duccio Lalli (EPIONE, Polito), Quentin Rudondy (CHU Nice), Pierre Berthet-Rayne (EPIONE), Herve Delingette (EPIONE), Francois Bremond (STARS), Nicholas Ayache (EPIONE)</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Out-of-body (OoB) detection identifies frames in which the laparoscopic camera exits the patient. It is a prerequisite for privacypreserving surgical video anonymisation and downstream AI tasks, yet no standardized evaluation protocol exists for the robotic domain under annotation scarcity. We address this gap with three contributions. First, a lightweight timestamp annotation protocol requiring only 15-20 minutes per video, enabling institutions to annotate robotic procedures without per-frame clinical review. Second, a controlled comparative evaluation of 17 da Vinci robotic procedures across 12 procedure types ($\approx$ 24h 26 min; 5 training, 12 test), on which OoBNet, IODA (zero-shot and supervised), and four ablated variants are all evaluated under identical training conditions. Third, GatedTextFusion-LSTM, a strong baseline that fuses SurgVLP visual embeddings with dynamically gated class-specific text prompts and models the sequence with a stateful LSTM, achieving F1 smooth = 0.9849 and AP = 0.9956 on the held-out test set, outperforming OoBNet supervised (F1 smooth = 0.9390, AP = 0.9572) and IODA supervised (F1 smooth = 0.9663, AP = 0.9883) with 24% fewer parameters compared to IODA. Notably, our model yields only 1 missed (false negative) OoB segment across the 12 test videos, and this residual error occurs at an IB$\leftrightarrow$OoB transition frame rather than mid-segment inside an out-of-body scene. A semi-supervised extension via LSTM self-training on 15 pseudo-labelled videos further improves AP to 0.9964, demonstrating that the evaluation protocol enables labelefficient research. On the gynaecological procedure, the model achieves perfect segment-level accuracy (zero FP/FN), addressing the heightened privacy sensitivity of such cases for women&#39;s health surgery.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出SurgAnon，用于机器人手术视频的体外帧检测，通过门控多提示文本融合与时序建模，在标注稀缺下为手术视频匿名化和下游任务提供标准化评估。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18304" target="_blank" rel="noopener noreferrer">StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning</a></h3>
+  <p class="article-authors">Xin Tang, Lei Ji, Xiao Liu, Yeyun Gong, Yuntao Wang, Yuanchun Shi</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Streaming video reasoning requires interpreting continuously arriving observations while maintaining access to relevant historical context under strict computation and memory constraints. Existing approaches typically rely on a single memory representation, leading to a fundamental tradeoff between efficiency and fidelity. We present StrataMem, a heterogeneous memory framework for scalable streaming video reasoning. StrataMem addresses three key questions of memory-native reasoning: when to memorize, what to memorize, and how to retrieve. First, a causal event segmentation module filters redundant frames and detects adaptive event boundaries for memory updates. Second, a heterogeneous memory abstraction module consolidates observations into complementary visual, textual, and retrieval-oriented memories. Third, a memory-native agent reasons over the constructed memory and retrieves relevant historical evidence on demand. To further strengthen memory construction and reasoning, we build StrataStream, a large-scale dataset containing dense memory-comprehension supervision and tool-use trajectory data. Extensive experiments across streaming video benchmarks show that StrataMem effectively balances efficiency and fidelity, enabling GPT-5.5 to achieve state-of-the-art performance with only 20% of full-memory context tokens per query, while Qwen3-VL-8B trained on StrataStream improves +12.9 on OVO-Bench.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出StrataMem，为流式视频推理设计异构记忆抽象，在严格计算与内存约束下兼顾持续到达观测与历史上下文访问，缓解单一记忆表示的权衡。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18363" target="_blank" rel="noopener noreferrer">Correspondence-Preserving B\&#39;ezier Splines for Editable Video Rotoscoping</a></h3>
+  <p class="article-authors">Laszlo Rikker, Yijie Guo, Yue Wang, Olivier Brochu Dufour</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Modern segmentation models produce accurate video mattes, but their rasterized outputs lack the editability of spline-based representations, limiting adoption in professional rotoscoping for visual effects. We present a two-stage matte-to-spline model that converts matte sequences into temporally coherent B\&#39;ezier splines. Stage A predicts a fixed, ordered set of contour anchors that remain stable across frames. Stage B completes them into editable B\&#39;ezier handles conditioned on the input matte and local contour geometry. On a synthetic benchmark, our method preserves contour fidelity while substantially improving temporal stability over frame-wise fitting and differentiable vector optimization baselines.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出两阶段遮罩到样条模型，将视频分割模型输出的光栅遮罩转换为时间一致的Bézier样条表示，保留可编辑性以服务专业视觉特效转描。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18421" target="_blank" rel="noopener noreferrer">ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation</a></h3>
+  <p class="article-authors">Yiming Du, Xuqin Wang, Yang Bai, Tao Wu, Zihao Zhu, Jianfei LI, Riccardo Marin, Gitta Kutyniok, David R\&quot;ugamer</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Digital restoration of archaeological artifacts is important for cultural heritage preservation. However, under multi-type degradation, reconstructing fine texture and complete 3D geometry while preserving the intact surface remains challenging. 2D inpainting often introduces cross-view 3D inconsistencies, while 3D generative models rarely restore geometry and texture jointly under text guidance. We introduce ArchaeoRestore, a text-guided framework that repairs damaged scans using video restoration and Evidence-Anchored Lifting, preserving the intact surface and adding fill only where the input mesh is incomplete. Since paired data are scarce, we build ArchaeoPairs Dataset with damaged-intact pairs, rendered videos, text descriptions, and damage masks for domain adaptation and evaluation. Benchmarking image-to-3D, direct 3D, and video-based methods across intact, damaged, and missing regions in 2D and 3D shows that ArchaeoRestore preserves the intact surface while restoring damaged regions and the missing shape with minimal invented surface.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出ArchaeoRestore，通过文本引导视频生成进行考古文物3D修复，在多类型退化下兼顾细纹理、完整几何与完好表面，避免2D修补的跨视角不一致。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18434" target="_blank" rel="noopener noreferrer">Surface-Anchored Correspondence Injection for Video Reshooting</a></h3>
+  <p class="article-authors">Boying Li, Cheng Zhang, Meng Wei, Jianfei Cai</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Video reshooting aims to change the camera trajectory of an existing video while preserving the recorded event. High-quality results depend on stable correspondence between source and target views in space, time, and appearance. Existing methods either leave this correspondence implicit or inject it indirectly through warped source renderings. We instead propose a new paradigm, in which a framework anchors source-target correspondence to observed surfaces and injects it directly into the network. First, a proposed unified camera-geometry positional encoding places local ray frames at observed surfaces, establishing token-level correspondence within attention, and reduces to its camera-only form where no surface is observed, maintaining reliable camera control under large camera motion. Second, we introduce surface-anchored noise, which transports information from the source video into the target views and, with the rendered source appearance, turns the starting state into a dense, cross-view carrier of spatial, temporal, and appearance correspondence. Injecting correspondence through both positional encoding and noise aligns the model&#39;s internal interactions with its generative starting state, enabling high-fidelity reshooting that is spatially aligned, temporally faithful, and appearance-consistent. Extensive experiments demonstrate that our method improves camera control and source-content preservation over state-of-the-art reshooting methods while maintaining strong temporal consistency across diverse and challenging camera trajectories, with only 3.8% additional parameters.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对视频重拍需保持源视频与目标视角在空间、时间和外观上的稳定对应，提出表面锚定的对应注入方法，显式注入对应关系以提升重拍质量。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18615" target="_blank" rel="noopener noreferrer">DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation</a></h3>
+  <p class="article-authors">Xiaoxi Liang, Yishan Huang, Jiasheng Zhang, Renlong Chen</p>
+  
+  <p class="article-stats">video</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Autoregressive (AR) video generation, with its streaming and interactive nature, has become a key building block for world models, game engines, and virtual companions, but suffers from severe drift as errors accumulate over long rollouts. Recently, methods based on on-policy self-distillation (OPSD) have been introduced to address this problem, as they provide denser supervision over longer windows than Forcing-based methods. However, existing OPSD-based methods either suffer from severe degradation or achieve only limited gains. In this work, we first find that the drift co-occurs with natural motion, and the resulting unpredictable content degrades the output under the regression loss of OPSD. To this end, we propose DECODE, a novel self-distillation framework that decouples the unpredictable content from the drift on both the data and the training sides. On the data side, we propose Drift Grafting, which adds the difference between the student&#39;s online rollout and the real video onto the clean history, preserving the real content while carrying the student&#39;s own drift. To further avoid the unpredictable high-frequency details superimposed by grafting, on the training side, we propose Target Projection Supervision, which makes the teacher supervise the student only in the low-frequency band. Besides, we introduce a Content-root Anchor to keep the opening clean. We conduct extensive experiments and demonstrate that DECODE surpasses current state-of-the-art self-distillation methods on VBench-Long and additional drift-sensitive metrics.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出DECODE，在长时自回归视频生成的自蒸馏中解耦不可预测内容与误差漂移，缓解在线策略自蒸馏随rollout累积造成的严重偏移。</p>
+</article>
+  </div>
+<div class="source-content" id="arxiv-world-model" data-source-content="arxiv-world-model" data-sub="arxiv-papers" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17828" target="_blank" rel="noopener noreferrer">Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting</a></h3>
+  <p class="article-authors">Mahmoud Chick Zaouali, Todd Charter, Homayoun Najjaran</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Pose-free novel view synthesis from sparse views requires both accurate camera estimation and a well-initialized scene representation, yet Structure-from-Motion (SfM) is fragile under limited correspondences. Besides, 3D Gaussian Splatting (3DGS) is highly sensitive to its initialization. Recent feed-forward models such as the Visual Geometry Grounded Transformer (VGGT) jointly predict cameras and dense geometry from unposed images in a single forward pass, making them attractive priors for sparse-view 3DGS initialization. However, directly using VGGT is not straightforward and yields noticeable degraded rendering quality in the sparse-view regime. We present a pipeline that unlocks VGGT for this setting through two complementary contributions. First, we identify a scale-invariance limitation in the 3DGS rasterizer whose fixed near-plane culling is incompatible with VGGT&#39;s non-metric predictions, and propose a scale-adaptive near-plane that restores scale-equivariance of near-plane culling. Second, we adopt the Geometry-Grounded Point Transformer (GGPT) with RoMa-v2 matches to address VGGT&#39;s residual multi-view inconsistencies, recalibrating it to prioritize rendering quality over point-cloud accuracy. We evaluate on Tanks &amp;amp; Temples (T&amp;amp;T), MVImgNet, and LLFF at 3, 6, and 12 input views, and compare rendering quality and pose accuracy against prior pose-free sparse-view baselines.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 面向稀疏视角下无位姿新视角合成，利用VGGT提升相机估计与3DGS初始化，缓解SfM在对应稀少时脆弱、3DGS对初始化敏感的问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17885" target="_blank" rel="noopener noreferrer">DashWorld: Benchmarking Visual World Modeling on Dashboards</a></h3>
+  <p class="article-authors">Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain, Adyesha Singhdeo, Lele Wang, Giuseppe Carenini</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filtering, selection, or navigation, before observing its outcome. In essence, it needs a reliable world model of the dashboard, allowing it to plan and evaluate candidate interactions without executing them. Yet whether recent vision-language models (VLMs) and instruction-based image editing (IIE) models can serve as such world models remains largely unexplored. To investigate this capability, we introduce DashWorld, a benchmark comprising 188 real-world dashboards across six categories and 12 languages. DashWorld includes five complementary tasks that require models to select, generate, or describe either the outcome of an interaction or the action behind an observed transition. Experiments on open- and closed-source VLMs and IIE models indicate that recognizing the outcome of an interaction is far easier than predicting it and establish DashWorld as a benchmark for advancing interactive dashboard understanding and visual world modeling.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出DashWorld基准，评估AI模型对交互式仪表盘的视觉世界建模能力，不仅理解当前界面，还要预测筛选等交互操作带来的视觉后果，覆盖数据分析场景。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17889" target="_blank" rel="noopener noreferrer">EdiTok: Learning to Edit 3D Scenes in Token Space</a></h3>
+  <p class="article-authors">Maria Parelli, Mohammad Asim, Michael Niemeyer, Michael Oechsle, Federico Tombari, Andreas Geiger, Jan Eric Lenssen</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Despite significant progress in 3D scene synthesis, flexibly updating 3D representations from new or edited observations remains an open challenge. We introduce EdiTok: a novel approach that moves beyond per-instance optimization or 2D frame-level editing by learning to update a compact, token-based scene representation. We train a Diffusion Transformer to learn a generative transformation of the source scene tokens conditioned on a single edited view. We achieve this through a scalable pipeline for constructing 3D source-edit scene pairs from real-world panoramas, resulting in a dataset with 10K paired editing samples. We show that this enables our model to learn diverse scene updates and generalize beyond edit types seen in training. Our method outperforms previous 3D editing approaches in edit fidelity and consistency, while its compact formulation naturally enables efficient updates across many applications, including multi-turn editing, modeling evolving real-world environments, and turning 3D layouts into realistic scenes.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出EdiTok，在紧凑的token空间中学习更新3D场景表示，摆脱逐实例优化与2D帧级编辑，支持根据新观测或编辑指令灵活修改3D场景。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17894" target="_blank" rel="noopener noreferrer">RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation</a></h3>
+  <p class="article-authors">Tung Phan-Minh, Yunhao Ba, Hongyu Xu, Eric M. Wolff, Benjamin Snyder</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">High-fidelity sensor simulation for autonomous driving relies on accurate vehicle poses to align asynchronous camera, lidar, and radar observations. Errors in the poses recorded in public driving datasets degrade reconstruction quality. We find that prior pose refinement methods recover only part of the lost quality. Motivated by this finding, we propose RigSplat, a dynamic Gaussian simulator that addresses pose errors at the rig level. RigSplat jointly refines the scene, the rig motion shared by all sensors, and the camera and lidar mountings. Across PandaSet, Argoverse 2, and nuScenes, RigSplat achieves state-of-the-art held-out camera reconstruction with competitive lidar fidelity. Our rig refinement also generalizes beyond RigSplat, improving held-out PSNR on all three datasets when integrated into SplatAD. For downstream perception, pretrained detectors that use lidar score 2.2-9.3 points higher in nuScenes detection score on RigSplat renders than on SplatAD renders, without fine-tuning. To unify camera, lidar, and radar simulation in a single reconstructed scene, we learn a radar model with the camera-lidar reconstruction and rig held fixed. The resulting radar detections achieve F1 comparable to NeuRadar on a challenging subset of nuScenes. To our knowledge, RigSplat is the first Gaussian splatting driving simulator to render camera, lidar, and radar, covering the main sensor modalities. We will release our nuScenes poses and evaluation protocol.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对自动驾驶多传感器仿真中车辆位姿误差影响相机、激光雷达和雷达异步观测对齐的问题，RigSplat联合优化场景表示与传感器装配位姿，提升重建质量。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18033" target="_blank" rel="noopener noreferrer">3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction</a></h3>
+  <p class="article-authors">Janghyun Kim, Minseong Kweon, Ukcheol Shin, Jinsun Park</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Joint RGB-thermal 3D reconstruction requires a shared representation that explains two physically distinct imaging processes. However, existing multi-modal rendering methods do not jointly constrain spatial temperature interactions and their coupling to scene geometry, resulting in incoherent temperature fields and weak geometric cues. We propose 3D-GIFs, an RGB-thermal 3D Gaussian Splatting framework built on two physics-inspired priors. First, a voxel-based Fourier heat-conduction module aggregates thermal attributes into a structured voxel field and applies a fixed finite-difference operator, allowing neighboring regions to interact before rasterization and emulating real-world heat exchange. Second, a depth-aware radiation prior, motivated by the Stefan-Boltzmann and inverse-square relations, couples thermal appearance with rendered depth. This prior is enforced through an uncertainty-aware structural loss that improves supervision in textureless thermal regions. Experiments on the ThermalGaussian and ThermoScenes benchmarks show that 3D-GIFs improves thermal reconstruction while preserving high-fidelity RGB rendering. The project page is available at https://janghyun41.github.io/3D-GIFs.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出3D-GIFs，用3D高斯红外场联合重建RGB与热红外场景，共享表示同时约束空间温度交互及其与几何的耦合，改善多模态渲染中温度场不一致的问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18122" target="_blank" rel="noopener noreferrer">Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting</a></h3>
+  <p class="article-authors">Kaimin Liao, Luchao Wang, Yaohua Tang, Jing Feng, Zhe Wang, Wei Lin</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Camera refinement is essential to Gaussian splatting, but large pose errors can misalign projected splats with image observations and weaken the photometric gradients needed for correction. We introduce ProbProj, a probabilistic projection framework for adaptive camera optimization. ProbProj represents each camera pose with a learnable distribution and propagates its covariance to projected splat centers. Marginalizing their coverage produces spatially varying, anisotropic smoothing with amplitude compensation. Jointly optimizing pose means and covariances allows this smoothing to expand under poor alignment and contract as alignment improves, without a prescribed schedule. The same model supports refinement against a fixed scene and joint camera--scene optimization. Integrations into three pipelines spanning VGGT-initialized refinement and COLMAP-free incremental reconstruction demonstrate improvements in camera accuracy and reconstruction quality. Controlled optimization trajectories illustrate adaptive uncertainty during alignment, while component ablations and camera-perturbation experiments examine its role in tracking and joint reconstruction.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出ProbProj概率投影框架用于高斯泼溅的自适应相机优化，用概率方式表示投影，以缓解大位姿误差导致的splat与图像错位及光度梯度减弱问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18211" target="_blank" rel="noopener noreferrer">ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes</a></h3>
+  <p class="article-authors">Yanheng Wen, Jing Yang, Yuehai Chen, Yuewen Liu, Badong Chen, Shaoyi Du</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Semantic occupancy prediction enables embodied agents to build 3D scene representations by integrating single-frame predictions into a streaming map. Existing ray-based Gaussian methods use rays for candidate sampling before independent regression, overlooking the relationships among candidates originating from the same pixel. For streaming mapping, dense Gaussian memory represents unknown space at high cost, while sparse variants leave primitive-free regions ambiguous between empty and unknown. We present ObsOcc, which preserves the projective structure of observations from decoding to mapping. Its Ray Decoder treats geometry-anchored ray candidates as structured Gaussian queries, allowing ray-wise interaction and query-specific multi-scale feature retrieval through self-attention and deformable cross-attention. For streaming mapping, ObsOcc voxelizes and discards frame Gaussians, then accumulates categorical predictions within an endpoint-and-path update range using a training-free Dirichlet update. A fixed voxel grid provides exact cross-frame correspondence without learned temporal refinement, and the update range separates supported empty voxels from unknown regions. ObsOcc achieves state-of-the-art performance, reaching 66.96 IoU and 61.74 mIoU on Occ-ScanNet, and 63.31 IoU and 57.12 mIoU on EmbodiedOcc-ScanNet.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出ObsOcc，面向具身场景的语义占据预测，以观测结构化的高斯占据表示建模候选间关系，替代基于射线采样后独立回归的做法，并支持流式建图。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18338" target="_blank" rel="noopener noreferrer">WorldTriage: Typed Evidence Repair for Multimodal World Models</a></h3>
+  <p class="article-authors">Yupeng Tang</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">A corrupted multimodal observation can distort a world model&#39;s belief and its predicted future. Noise, semantic conflict, delay, and staleness require different responses, and some repairs are unsupported by available evidence. We introduce WorldTriage, a belief-conditioned inference-time repair layer for frozen multimodal world models whose declared scope is local embedding noise and anchored suffix conflict. WorldTriage separates whether to intervene from how to repair. An event head uses the predictive prior and innovation to route local noise to temporal shrinkage; a set-level head localizes a conflicting suffix and routes it to a last-trusted estimator. Corrected evidence is re-filtered before rollout; low-confidence decisions and invalid anchors follow an exact identity path. Under a strictly causal feature protocol and across three independently trained EPIC-KITCHENS-100 models, WorldTriage reduces semantic-conflict rollout risk by 1.095 nats and improves future video/audio R@1 by 4.36/12.23 percentage points, with every per-model video-bootstrap interval above zero. The gains transfer to AVE, posterior-mean belief propagation, Transformer-encoder world models, off-grid suffix boundaries, and simultaneous noise and conflict, and they carry over to action anticipation. Swapping the type-specific estimators turns the conflict and joint gains negative, confirming that failure-to-repair matching is essential. WorldTriage thus repairs supported corruptions at test time while leaving unsupported cases unchanged.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出WorldTriage，一种信念条件化的推理时修复层，针对多模态世界模型观测中的噪声、语义冲突、延迟与过期等不同类型损伤，按证据类型进行修复。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18458" target="_blank" rel="noopener noreferrer">AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport</a></h3>
+  <p class="article-authors">Yinghao Li, Lingdong Shen, Jiacheng Li, Siheng Wang, Jiulu Liu, Zhengdao Li</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">3D world generation aims to create coherent, explorable 3D environments from sparse high-level inputs such as text prompts or spatial layouts, supporting applications including immersive content creation, virtual reality, and autonomous driving simulation. Recent works have scaled pretrained 3D asset generators to worlds by composing local assets or coordinating overlapping windows, reducing reliance on scene-level training data. However, multi-prompt spatial control remains challenging because existing fusion strategies do not explicitly model feature correspondences between prompts: they either assume that matching sequence positions imply semantic correspondence or blend independently computed predictions. Local decoding of overlapping regions can also cause inconsistent Gaussian parameters and boundary artifacts. To address these limitations, we propose AnchorWorld, a training-free framework for spatially controllable 3D world generation from sparse text anchors, integrating three key components: 1) Spatial token transport: We represent contextual tokens as empirical distributions and compute spatially weighted Wasserstein barycenters to establish feature-level correspondences between prompts. 2) Stage-specific world generation: We use transported conditions for sparse-structure generation and prediction blending for structured-latent generation, while overlapping windows update a shared world state. An optional module composes sketch-guided structures between the two stages. 3) Coordinated Gaussian decoding: We align local outputs by world voxel and Gaussian slot, pool raw predictions before nonlinear conversion, and redistribute opacity among overlapping copies. Experiments on diverse multi-anchor scenes demonstrate faithful regional control, coherent semantic transitions, and consistent decoding across overlapping regions.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出AnchorWorld，利用最优传输实现空间可控的3D世界生成，从文本提示或空间布局等稀疏高层输入构建连贯可探索的3D环境，扩展预训练3D资产。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.18685" target="_blank" rel="noopener noreferrer">Mosaic4D: Ray-Anchored 4D Mesh Generation</a></h3>
+  <p class="article-authors">Robin Borth, Matthias Nie{\ss}ner</p>
+  
+  <p class="article-stats">world-model</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame&#39;s image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and quality under large translations and deformations. We introduce Mosaic4D, which generates every frame in its own tight box anchored on the frame&#39;s camera rays and solves for the placement of all boxes jointly, so the geometry always projects exactly onto its pixels while the frames exchange information implicitly in latent space. By design, this per-frame conditioning avoids inconsistent feature aggregation, remains valid under deformation, and enables single-image, multi-view and dynamic generation in one unified architecture. We further propose a novel box token from which the model resolves each frame&#39;s relative scale, which moves the box along its rays and recovers the object&#39;s relative depth; at test time, a ray-anchored box optimization places a tight box around the object. Mosaic4D generates high-quality 4D meshes and sets the state of the art on ActionBench and on our new, more challenging Mosaic4DBench with large deformations. Anchored in the input camera, Mosaic4D also generates 4D scenes by decomposing a single video into its static part and moving objects.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出Mosaic4D，从视频生成高质量4D网格，通过射线锚定使每帧图像证据与生成几何精确对应，避免将整段序列放在单一规范盒中造成的分辨率与质量损失。</p>
+</article>
+  </div>
+<div class="source-content" id="arxiv-cv-other" data-source-content="arxiv-cv-other" data-sub="arxiv-papers" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17566" target="_blank" rel="noopener noreferrer">Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback</a></h3>
+  <p class="article-authors">Balint Vanek</p>
+  
+  <p class="article-stats">cv-other</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">This report accompanies an article on time-tag errors in GNSS-assisted, self-calibrating UAV photogrammetry, providing the derivations, identifiability and coverage studies, timing procedures, and supporting analyses summarised there. For an ideal block (airframe-fixed nadir camera, constant air-relative velocity and wind, level terrain, no distortion), a common time-tag error admits an exact equivalence: the principal point absorbs the airframe-fixed displacement and the wind displacement translates object space, with unchanged residuals. A least-squares split of trajectory displacements predicts both for real blocks. Offsets of -50 to +100 ms injected into fixed-wing blocks in commercial software shifted checkpoints by 83-105% of the prediction and the principal point by 96-101%. A least-squares adjustment of a synthetic block built from the trajectory, image orientations, and terrain reproduces checkpoint shifts to 0.4-1.1 cm horizontally. A two-term balance of prior weight against depth information governs whether the principal point absorbs an uncorrected offset or camera residuals expose it; camera pitch breaks this balance. Across four flights, self-calibrated time offsets differed from electrical exposure events by -5.3 to +5.1 ms at 0.12-0.16 ms formal precision (1.6-1.7 ms jackknife), as time offset, forward lever arm, and principal point are exchangeable along the airframe axis. Without a time parameter in the software, three runs shifted by -50, 0, and +50 ms estimate the common offset to 1-2 ms, and single-image tags can be checked against tie points. Corrupted camera-event records are repaired to 0.1 ms, and images without exposure feedback are time-tagged from autopilot trigger logs and the camera clock to 0.2-1.0 ms on three of four flights, yielding a 2.0 cm map translation relative to event-timed processing on the test flight.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对GNSS辅助自标定无人机摄影测量中的曝光时间标记误差，报告推导时间模糊性、不可辨识性与覆盖性研究，并提出在无曝光反馈情况下的时间估计流程及支撑分析。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17616" target="_blank" rel="noopener noreferrer">TCut: Biadjacency Transpose Graphs and Degree-Based Cluster Estimation for Unsupervised Zero-Shot Image Segmentation</a></h3>
+  <p class="article-authors">Tanmay Kulkarni, Pedro Gronda Garrigues, Marta Tintore Gazulla, Vasco Xu, Karan Ahuja, Mar Gonzalez-Franco</p>
+  
+  <p class="article-stats">cv-other</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Unsupervised zero-shot image segmentation has emerged as a compelling application of pre-trained Stable Diffusion (SD) models, whose self-attention layers encode rich spatial and semantic structure. Building on this line of work, we propose TCut, a graph-based framework with two main contributions. First, we interpret anchor-to-patch similarities, computed with the Bhattacharyya distance measure, as a bipartite graph and project it onto the image patches. The resulting biadjacency transpose (BT) graph is supported by a Hellinger-geometry bound that justifies comparing patches through shared anchors. Through a thin SVD, its normalized spectral clustering, including the Laplacian eigenvalues needed for related techniques like the eigengap heuristic and Normalized Cut, can be computed from the small anchor-by-patch matrix, which substantially reduces memory and computation relative to a dense patch graph. Second, we introduce a fully analytical estimate of the number of object groups, obtained by fitting a kernel density estimate to the degree distribution of the BT graph and counting the local minima of its gradient. Compared to the classic eigengap heuristic for pre-segmentation cluster counting, our estimation method on a BT graph recovers the number of salient object clusters for COCO-Stuff-27 images about 1.65x faster with the lowest error and highest accuracy. When applied in a spectral clustering algorithm on the same images, TCut outperforms DiffCut in mask quality but remains behind state-of-the-art methods from DiffSeg and MAN-C. We analyze the causes of this gap, tracing it to a combination of similar-size regions and fragmented backgrounds.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出TCut图框架，基于Stable Diffusion自注意力构建二分邻接转置图，并用基于度数的簇估计实现无监督零样本图像分割，利用预训练模型的空间语义结构。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17632" target="_blank" rel="noopener noreferrer">UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation</a></h3>
+  <p class="article-authors">Dennis N. Schneider, Lars Wagner, Daniel Rueckert, Dirk Wilhelm</p>
+  
+  <p class="article-stats">cv-other</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Understanding anatomical structures in surgical videos is essential for developing autonomous and semi-autonomous surgical systems. In colorectal surgery, the mobilization of the colon requires identifying and following anatomical tissue planes, which can be challenging to distinguish based on visual appearance alone. While existing surgical segmentation approaches predominantly rely on manually annotated training data for anatomical segmentation or resort to instrument segmentation, this work investigates the potential of optical flow for unsupervised soft-tissue segmentation. We propose a motion-guided segmentation pipeline that exploits pixel-wise apparent motion between consecutive laparoscopic video frames to identify tissue regions exhibiting characteristic movement and deformation patterns. The proposed approach is evaluated on two surgical centers. Results demonstrate that optical flow can help delineate anatomical boundaries, with a decrease in HD95 by 5.18 percentage points on unseen centers compared to the state of the art. These findings demonstrate the potential of motion-based unsupervised segmentation for identifying soft-tissue structures in laparoscopic videos and provide a foundation for large-scale motion-based unsupervised surgical scene understanding.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 面向结直肠手术视频中软组织平面难以凭外观区分的问题，提出UnsupTissueFlow，利用运动线索进行无监督软组织分割，帮助识别并跟踪解剖组织平面，支撑自主手术系统。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17634" target="_blank" rel="noopener noreferrer">RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition</a></h3>
+  <p class="article-authors">KaiJun He, Yaw Ofori-Addae, Emma Park, Shi Ming Chung, Alhassan S. Yasin</p>
+  
+  <p class="article-stats">cv-other</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">Word-level sign language recognition from video is a prerequisite for practical sign-to-text tools, yet it remains difficult because signs are dynamic, signer-dependent, and recorded under highly variable conditions. We investigate word-level American Sign Language (ASL) recognition from short clips of the MS-ASL dataset using two deep-learning pipelines that differ in their input representation: an appearance-based CNN-LSTM that couples a pretrained ResNet-18 frame encoder with a recurrent temporal model over raw RGB frames, and a landmark-based MediaPipe-LSTM that first extracts 21 three-dimensional keypoints per hand with the MediaPipe Hand Landmarker and then models the resulting 126-dimensional trajectories with an LSTM. Both pipelines operate on fixed-length sequences of 32 uniformly sampled frames and are evaluated first on five and then on ten ASL classes. In the five-class setting, the CNN-LSTM reached 85.71% test accuracy and the MediaPipe-LSTM 94.6%; in the ten-class setting, the CNN-LSTM reached 60.27% and the MediaPipe-LSTM 73.5% (72.5% balanced accuracy). Three CNN-LSTM ablations, attention pooling, layer normalization with partial fine-tuning, and a capacity-matched recurrent model, did not consistently improve on the baseline. In a webcam prototype, MediaPipe feature extraction required roughly 30-40 ms per frame versus 70-80 ms or more for the CNN encoder, although both systems streamed at a similar 7-8 frames per second. The results expose a trade-off between the richer visual context retained by RGB features and the compactness and interpretability of landmark features. Because the two pipelines applied different clip-level quality filters and were therefore evaluated on different test sets, the accuracy gap should be read as indicative rather than as a controlled comparison.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对词级美国手语识别中动作动态、依赖签名者且录制条件多变的问题，比较基于RGB视频与基于人体关键点的深度学习方案在短片段词级ASL识别上的表现。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://arxiv.org/abs/2612.17656" target="_blank" rel="noopener noreferrer">ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval</a></h3>
+  <p class="article-authors">Tengjia Kang, Fanghui Sun, Jilong Zhang, He Hao, Ying Ma</p>
+  
+  <p class="article-stats">cv-other</p>
+  <p class="article-meta">12/14 13:00</p>
+  <p class="article-excerpt">We describe ObjBridge, a training-free framework designed to bridge object-level language-3D models to text-to-3D scene retrieval (T3SR). Although pretrained language-3D models provide strong text-object correspondence, directly applying them to scene retrieval is nontrivial because their object-centric representations operate at a different granularity from scene-level retrieval and cannot capture holistic scene relevance alone. Existing T3SR methods mainly rely on global text-scene matching, leaving fine-grained object evidence only implicitly represented. To bridge this gap, we introduce an object-to-scene evidence lifting mechanism that transforms the strongest language-object correspondences from complementary context-preserving and target-focused query views into scene-level relevance. The resulting localized evidence is then integrated with holistic global retrieval scores over the complete gallery, enabling object-centric foundation-model knowledge to refine scene retrieval without retraining. With seven global retrievers and two text encoders, ObjBridge improves Rsum in all 56 reported settings, raising the macro average from 66.37 to 84.56. Object-level foundation-model features provide complementary evidence across the evaluated retrievers.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 提出免训练的ObjBridge框架，将物体级语言-3D模型桥接到文本到3D场景检索，缓解预训练模型以物体为中心、难以直接用于场景检索的问题。</p>
+</article>
+  </div>
+    </div>
+  </div>
+<div class="sub-content" data-sub-content="trending-papers" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="huggingface-papers" data-sub="trending-papers" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.16318" target="_blank" rel="noopener noreferrer">LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence</a></h3>
+  
+  
+  <p class="article-stats">👍 126</p>
+  <p class="article-meta">12/10 08:00</p>
+  <p class="article-excerpt">We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must in</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 开源权重 MoE 模型 LingSante-3.1-flash，总参数 560B、每 token 激活 25B，面向医疗推理与专业判断并保留通用能力，针对需要严谨推理的医疗工作流设计。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.17072" target="_blank" rel="noopener noreferrer">From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</a></h3>
+  
+  
+  <p class="article-stats">👍 65</p>
+  <p class="article-meta">12/11 08:00</p>
+  <p class="article-excerpt">Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill th</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 机器人开发者在实现与调试中积累的经验难以迁移到新机器人本体、相机或场景，通常需重新收集数据并重训模型权重。本文探讨 coding agents 能否将本地经验提炼成可迁移的机器人技能。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.18627" target="_blank" rel="noopener noreferrer">Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</a></h3>
+  
+  
+  <p class="article-stats">👍 51</p>
+  <p class="article-meta">12/11 08:00</p>
+  <p class="article-excerpt">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 机器人操作 agent 依赖大型闭源 VLM，受远程 API、冗长 CoT 代码与视觉历史膨胀拖累，难以实时控制。Lento 1.0 提出最小完备接口，用紧凑开源 VLM 实现实时通用机器人 agent。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.15490" target="_blank" rel="noopener noreferrer">StreamJIT: Duplex inference for Timely Proactive Video Interaction</a></h3>
+  
+  
+  <p class="article-stats">👍 22</p>
+  <p class="article-meta">12/09 08:00</p>
+  <p class="article-excerpt">Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 主动式流式视频交互要求系统持续执行监控请求并及时响应目标事件。现有方法把答案生成留在事件触发后的关键路径上，本文提出 StreamJIT 双工推理，使答案生成不再阻塞实时响应。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.18226" target="_blank" rel="noopener noreferrer">CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</a></h3>
+  
+  
+  <p class="article-stats">👍 19</p>
+  <p class="article-meta">12/11 08:00</p>
+  <p class="article-excerpt">World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 世界模型可帮 LLM agent 预判动作结果，但常被训练去复现真实下一观测，把容量浪费在无关细节上。CoWISE 联合训练 LLM agent 与世界模型，使其表达并利用对决策有用的世界信息。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.18943" target="_blank" rel="noopener noreferrer">Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model</a></h3>
+  
+  
+  <p class="article-stats">👍 16</p>
+  <p class="article-meta">12/11 08:00</p>
+  <p class="article-excerpt">Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-s</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 现有开源图像生成模型多在文字渲染、人像、美学等垂直领域见长，闭源模型管线不透明且计算开销大。Qwen-Image-2.1 定位为通用、快速且强的开源图像生成基础模型。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.18769" target="_blank" rel="noopener noreferrer">RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</a></h3>
+  
+  
+  <p class="article-stats">👍 15</p>
+  <p class="article-meta">12/11 08:00</p>
+  <p class="article-excerpt">Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> AI 系统能否从自身研究经验中学习、变得更强并最终加速自我改进，是该领域核心开放问题。RSI-Compass 提供可扩展框架，用于评估自主研究、自我改进与递归自我改进。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.13193" target="_blank" rel="noopener noreferrer">Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents</a></h3>
+  
+  
+  <p class="article-stats">👍 15</p>
+  <p class="article-meta">12/08 08:00</p>
+  <p class="article-excerpt">Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Robota-RSI 自动化机器人操作 agent 的递归自我改进：冻结模型权重，由 coding agents 依据执行反馈改写 harness 指令与可执行工具，并统一预训练、整合与后训练三阶段。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.09384" target="_blank" rel="noopener noreferrer">SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow</a></h3>
+  
+  
+  <p class="article-stats">👍 14</p>
+  <p class="article-meta">12/06 08:00</p>
+  <p class="article-excerpt">Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM fo</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 通用 LLM 虽擅长写代码，但半导体工程需遵循特定工业软件接口与约定且相关代码稀缺。SiliconCoder 是参数量 27B 的代码 LLM，面向半导体设计全流程做专业化编程。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.18324" target="_blank" rel="noopener noreferrer">WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models</a></h3>
+  
+  
+  <p class="article-stats">👍 14</p>
+  <p class="article-meta">12/11 08:00</p>
+  <p class="article-excerpt">Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS cap</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 大型音频语言模型能给出语义正确的回答，但声学表现力仍落后于专用 TTS。WaveRL 用强化学习在 LALM 中蒸馏表达性语音能力，以缩小与专用 TTS 模型之间差距。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.03282" target="_blank" rel="noopener noreferrer">Harnessing Intact Semantic Representation for Discrete Visual Generation</a></h3>
+  
+  
+  <p class="article-stats">👍 9</p>
+  <p class="article-meta">12/02 08:00</p>
+  <p class="article-excerpt">Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffu</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 离散扩散视觉生成与语言模型兼容且支持并行采样，但图像质量仍落后于连续扩散模型。本文提出利用完整语义表征来改进离散视觉生成，缓解语义信息丢失问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.03355" target="_blank" rel="noopener noreferrer">LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</a></h3>
+  
+  
+  <p class="article-stats">👍 8</p>
+  <p class="article-meta">12/02 08:00</p>
+  <p class="article-excerpt">While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains a</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 隐空间通信让基于 LLM 的多 agent 交换隐状态或 KV cache 而非解码文本，但其相对单模型推理与文本通信的优势并不明确。LatentCommBench 提供该方向的基准测试与诊断分析。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.12662" target="_blank" rel="noopener noreferrer">Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines</a></h3>
+  
+  
+  <p class="article-stats">👍 7</p>
+  <p class="article-meta">12/08 08:00</p>
+  <p class="article-excerpt">Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 视频生成管线的评估需同时考察视频质量与用户需求在各阶段的保留与实现。现有评估多只看最终输出、忽略细粒度需求。Vibrics 提出对生成管线做评估、诊断与精炼的框架。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.12533" target="_blank" rel="noopener noreferrer">AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization</a></h3>
+  
+  
+  <p class="article-stats">👍 6</p>
+  <p class="article-meta">12/08 08:00</p>
+  <p class="article-excerpt">Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy&#39;s ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group f</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 工具使用 agent 迁移到新 API 生态时面临演示数据稀缺，且在二元结果奖励下 GRPO 组内优势常全为零。AnyTool-Agent 结合 API 引导与以执行为依据的策略优化来应对该问题。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.14829" target="_blank" rel="noopener noreferrer">X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents</a></h3>
+  
+  
+  <p class="article-stats">👍 5</p>
+  <p class="article-meta">12/09 08:00</p>
+  <p class="article-excerpt">Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 实时语音 agent 正从纯对话转为边对话边为用户执行任务，需在长任务运行期间维持自然交流。X-Live 支持并发说话与行动，克服前后端双 agent 架构在协调上的局限。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.12443" target="_blank" rel="noopener noreferrer">ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting</a></h3>
+  
+  
+  <p class="article-stats">👍 4</p>
+  <p class="article-meta">12/08 08:00</p>
+  <p class="article-excerpt">We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluating probability quality alongside valid-output coverage. A complementary trajectory-based method disti</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> ProbTraj 面向概率预测的评测与后训练：ProbTraj-Bench 将精确定义的事件与预测截点、冻结证据和已解析结果配对，同时衡量概率质量与有效输出覆盖率，并配合基于轨迹的后训练方法。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.13771" target="_blank" rel="noopener noreferrer">Async Attention</a></h3>
+  
+  
+  <p class="article-stats">👍 4</p>
+  <p class="article-meta">12/03 08:00</p>
+  <p class="article-excerpt">Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. Dur</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 长上下文解码中，各层需等待 attention 读取不断增长的 KV cache，速度慢且显存紧张。Async Attention 将 attention 输出的使用推迟到后续步骤，使其不再位于关键路径上。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.17342" target="_blank" rel="noopener noreferrer">MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</a></h3>
+  
+  
+  <p class="article-stats">👍 4</p>
+  <p class="article-meta">12/10 08:00</p>
+  <p class="article-excerpt">Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 几何估计模型能可靠恢复相对几何，却难以准确估计度量尺度，而真实尺度数据在受控环境外难以采集。MAGE 用 agentic 方法，借助场景中的「意外标尺」完成度量几何估计。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.08451" target="_blank" rel="noopener noreferrer">EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization</a></h3>
+  
+  
+  <p class="article-stats">👍 4</p>
+  <p class="article-meta">12/05 08:00</p>
+  <p class="article-excerpt">Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 多模态 agent 依赖历史视觉观测支撑长程决策，但保留这些证据会带来持续增长的上下文、KV cache 与执行成本。EffiMem 联合优化保真度与缓存，实现高效多模态 agent 记忆。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.14114" target="_blank" rel="noopener noreferrer">Preserving Task Principles in Recursive Self-Play</a></h3>
+  
+  
+  <p class="article-stats">👍 4</p>
+  <p class="article-meta">12/09 08:00</p>
+  <p class="article-excerpt">Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid rea</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 任务生成式递归自博弈通过迭代生成任务并学习来提升语言模型，但其目标只看在演化课程上的表现，未显式约束遵守有效推理的原则。本文提出在递归自博弈中保持任务原则的方法。</p>
+</article>
+  </div>
+    </div>
+  </div>
+<div class="sub-content" data-sub-content="ai-news" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="_merged" data-sub="ai-news" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/blog/ibm-research/programmatic-inference" target="_blank" rel="noopener noreferrer">Programmatic Inference: Compiling Requests into Self-Verifying Programs</a></h3>
+  
+  
+  
+  <p class="article-meta">Hugging Face Blog · 12/15 05:49</p>
+  
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Hugging Face 博客发布文章，介绍「程序化推理」方法，即把请求编译为可自我验证的程序。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/index/norad-tracks-santa-2026" target="_blank" rel="noopener noreferrer">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/15 04:00</p>
+  <p class="article-excerpt">Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> OpenAI 与北美防空司令部（NORAD）合作推出「NORAD Tracks Santa」假日活动，在假日工作坊中提供三项活动：装扮精灵、设计自己的玩具，以及改编经典假日故事。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/" target="_blank" rel="noopener noreferrer">The AI clone economy</a></h3>
+  
+  
+  
+  <p class="article-meta">MIT Tech Review AI · 12/15 02:07</p>
+  <p class="article-excerpt">This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> MIT 科技评论文章《AI 克隆经济》讲述作者与半退休肾脏科医生 Brian Michel 的一次通话，并由此探讨用 AI 克隆真人的新兴现象。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">Meet Skydive</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/15 02:00</p>
+  <p class="article-excerpt">Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> OpenAI 推出 Skydive，可让 ChatGPT 实时查看并操作 Mac，用户可用文字或语音下达指令，并在其工作过程中随时引导。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/index/is-insurance-the-answer" target="_blank" rel="noopener noreferrer">Is insurance the answer?</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/15 02:00</p>
+  <p class="article-excerpt">Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Dean Ball 撰文探讨保险公司如何借助独立评估，为研究实验室内部前沿 AI 智能体失控的风险进行定价。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/index/preserving-human-understanding" target="_blank" rel="noopener noreferrer">Preserving human understanding in the age of superintelligence</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/14 20:00</p>
+  <p class="article-excerpt">OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> OpenAI 撰文说明其如何确保 AI 研究保持人类主导，并解释为何不会追求完全的递归式自我改进。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" target="_blank" rel="noopener noreferrer">Doctors are getting paid $500 an hour to create AI clones of themselves</a></h3>
+  
+  
+  
+  <p class="article-meta">MIT Tech Review AI · 12/14 18:00</p>
+  <p class="article-excerpt">Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 制药公司每年向医生支付数十亿美元用于市场调研，一批初创公司则押注更便宜快捷的方式：付费访问医生的 AI 克隆而非医生本人，医生每小时可获 500 美元。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex" target="_blank" rel="noopener noreferrer">At CodeRabbit, a designer turns ideas into software with Codex</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/14 08:00</p>
+  <p class="article-excerpt">From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> CodeRabbit 设计师 Isabella Wang 借助 Codex，将设计从首个拉取请求一路推进到生产环境，包括客户喜爱的动画效果。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://tldr.tech/ai/2026-12-14" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐</a></h3>
+  
+  
+  
+  <p class="article-meta">TLDR AI · 12/14 08:00</p>
+  
+  <p class="article-summary"><span class="summary-label">中文介绍</span> TLDR AI 12月14日简报涵盖 GPT-6.3 Astra、Inkling 2 Mini 基础模型以及 abc 猜想等内容。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/" target="_blank" rel="noopener noreferrer">[AINews] GPT-6.3 Astra: OpenAI&#39;s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</a></h3>
+  
+  
+  
+  <p class="article-meta">Latent Space · 12/12 12:30</p>
+  <p class="article-excerpt">December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Latent Space 报道，OpenAI 在 11 周年之际发布 GPT-6.3 Astra，称其更聪明、单任务成本降低至三分之一、原生支持音视频、3D 渲染出色，并具备持久模式。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/ainews-template-substack-style-02ee96225573512b/" target="_blank" rel="noopener noreferrer">[AINews] TRACE Act tracks Open Weights Downloads</a></h3>
+  
+  
+  
+  <p class="article-meta">Latent Space · 12/12 09:57</p>
+  <p class="article-excerpt">December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Latent Space 报道 TRACE 法案，该法案对上传模型权重与下载模型权重的主体分别制定不同规则。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">Introducing GPT‑6.3 Astra</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/12 03:00</p>
+  <p class="article-excerpt">We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，面向最复杂的工作任务。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/" target="_blank" rel="noopener noreferrer">Why dim software factories are the way forward</a></h3>
+  
+  
+  
+  <p class="article-meta">MIT Tech Review AI · 12/12 02:23</p>
+  <p class="article-excerpt">In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> MIT 科技评论文章回顾 1980 年代汽车业以产量为先、末端返修的旧模式，并以 1992 年雷克萨斯为例，论证「暗软件工厂」是前进方向。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></h3>
+  
+  
+  
+  <p class="article-meta">OpenAI News · 12/11 08:00</p>
+  <p class="article-excerpt">Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Mozilla 在约三周测试中用 GPT-6 Cyber 发现 146 个 Firefox 漏洞，其浏览器工程师先行评估并审核修复方案，再推送给用户。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/blog/training-swarms-part-2" target="_blank" rel="noopener noreferrer">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</a></h3>
+  
+  
+  
+  <p class="article-meta">Hugging Face Blog · 12/11 08:00</p>
+  
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Hugging Face 博客文章探讨群体、独立个体与留言板、产物库等协作方式，分析在何种情况下让群体相互交流更有帮助。</p>
+</article>
+  </div>
+    </div>
+  </div></div>
+  </section>
+  <section class="panel" data-panel="politics">
+    <div class="sub-content active" data-sub-content="world" data-cat="politics">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="_merged" data-sub="world" data-cat="politics">
+    <article class="article">
+  <h3 class="article-title"><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit" target="_blank" rel="noopener noreferrer">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a></h3>
+  
+  
+  
+  <p class="article-meta">NYT World · 12/15 07:01</p>
+  <p class="article-excerpt">President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 特朗普在迈阿密附近的高尔夫度假村主持为期两天的G20峰会，普京在会上的讲话显示各国在乌克兰战争问题上存在分歧；特朗普将会晤中国领导人习近平，并与越南签署贸易协议。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador" target="_blank" rel="noopener noreferrer">Morocco appoints first ambassador to Israel to deepen ties</a></h3>
+  
+  
+  
+  <p class="article-meta">The Guardian · 12/15 06:54</p>
+  <p class="article-excerpt">Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ti</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 摩洛哥王室宣布，国王穆罕默德六世任命津娜布·本塔希拉为首任驻以色列大使，此举标志两国关系进一步升温，发生在以色列新政府宣誓就职数日之后。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered" target="_blank" rel="noopener noreferrer">Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered</a></h3>
+  
+  
+  
+  <p class="article-meta">The Guardian · 12/15 06:52</p>
+  <p class="article-excerpt">As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions to</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 澳大利亚最大连锁超市之一伍尔沃斯因网络攻击仍处于离线状态，造成损失已达1.8亿澳元，其他受影响企业陆续报告数据泄露，卫报记者就相关问题作出解答。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss" target="_blank" rel="noopener noreferrer">Qatar’s PM says country is committed to being an investor and mediator</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 06:30</p>
+  <p class="article-excerpt">At the G20 summit, Qatar&#39;s PM affirmed Qatar’s commitment to its role as an international investor and mediator.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 卡塔尔首相在G20峰会上表示，卡塔尔致力于继续承担国际投资者与调解人的角色。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html" target="_blank" rel="noopener noreferrer">Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died</a></h3>
+  
+  
+  
+  <p class="article-meta">NYT World · 12/15 06:29</p>
+  <p class="article-excerpt">Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 亚马孙原住民领袖拉奥尼·梅图克蒂雷逝世，享年94岁。他出生于卡亚波人与西方社会尚未常态接触的年代，曾推动全球保护原住民土地与文化。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Teenager pleads not guilty to murder of chef in New York subway attack</a></h3>
+  
+  
+  
+  <p class="article-meta">BBC World · 12/15 06:25</p>
+  <p class="article-excerpt">Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 纽约地铁袭击案中，一名青少年对谋杀厨师的指控作无罪答辩，被告奈扎亚·加迪斯特将按成年人身份在刑事法院受审，另两名13岁和15岁嫌疑人将在家事法庭应诉。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss" target="_blank" rel="noopener noreferrer">US lawmakers, advocates push for reforms to prevent military suicides</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 06:21</p>
+  <p class="article-excerpt">The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美国海军承认，自伊朗战争爆发以来已有124起自杀未遂事件，引发外界对军人心理健康保障的质疑；国会议员与倡议人士正推动改革以防止军人自杀。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Morocco appoints first ambassador to Israel after Eisenkot becomes PM</a></h3>
+  
+  
+  
+  <p class="article-meta">BBC World · 12/15 06:17</p>
+  <p class="article-excerpt">King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 摩洛哥国王穆罕默德六世任命首任驻以色列大使，并表示希望有摩洛哥犹太血统的以色列新总理艾森科特能改善以色列与阿拉伯世界的关系。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss" target="_blank" rel="noopener noreferrer">What are the powers of Israel’s new October 7 commission?</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 06:16</p>
+  <p class="article-excerpt">The inquiry announced by Prime Minister Gadi Eisenkot&#39;s government is due to have a broad scope and consequences.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 以色列总理艾森科特政府宣布成立10月7日事件调查委员会，该委员会被赋予广泛职权，调查范围与后续影响引发关注。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss" target="_blank" rel="noopener noreferrer">David Alston’s sister remembers him as a hero after deadly mosque shooting</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 05:58</p>
+  <p class="article-excerpt">‘He is my hero. That’s my baby brother.’ David Alston’s sister remembers the 21-year-old Milwaukee mosque victim.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美国密尔沃基清真寺枪击案中21岁遇难者戴维·阿尔斯通的姐姐称弟弟是英雄，并追忆这位「我的小弟」。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss" target="_blank" rel="noopener noreferrer">US and India announce trade deal at G20 summit</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 05:47</p>
+  <p class="article-excerpt">A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美国与印度在G20峰会上宣布达成贸易协议，该协议已酝酿数月，印度将在未来五年内购买价值5000亿美元的商品。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss" target="_blank" rel="noopener noreferrer">Lebanon judge acts on Beirut port blast: Who could be held responsible?</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 05:30</p>
+  <p class="article-excerpt">Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 黎巴嫩法官在贝鲁特港爆炸案发生六年后就这一高度敏感案件发出多份传票，外界关注可能被追责的对象。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss" target="_blank" rel="noopener noreferrer">EU’s Kallas headed to Israel for talks with new gov’t on potential reset</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 05:27</p>
+  <p class="article-excerpt">EU&#39;s chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank &#39;positive&#39;.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 欧盟外交与安全政策高级代表卡拉斯将访问以色列，与新政府商讨关系重置的可能，她称新政府在加沙和被占领西岸问题上的初步表态「积极」。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss" target="_blank" rel="noopener noreferrer">How do the Houthis keep attacking Saudi Arabia?</a></h3>
+  
+  
+  
+  <p class="article-meta">Al Jazeera · 12/15 05:26</p>
+  <p class="article-excerpt">Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 也门胡塞武装近期对沙特阿拉伯的袭击愈发频繁和猛烈，相关报道分析其如何持续发动攻击。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war" target="_blank" rel="noopener noreferrer">‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war</a></h3>
+  
+  
+  
+  <p class="article-meta">The Guardian · 12/15 05:23</p>
+  <p class="article-excerpt">Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email, free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 澳大利亚总理阿尔巴尼斯加入多位G20领导人的呼声，要求普京结束乌克兰战争，并对圣诞停火宣布表示欢迎，但强调希望停火是永久性的。</p>
+</article>
+  </div>
+    </div>
+  </div>
+  </section>
+</main>
+
+<!-- Conference Deadlines — MiMo Careers style -->
+<div class="deadlines-section">
+  <div class="section-label">即将截止的会议</div>
+  <a class="deadline-row" href="https://icml.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">
+  <span class="deadline-num">01</span>
+  <div class="deadline-info"><span class="deadline-name">ICML 2027</span></div>
+  <span class="deadline-meta">2027-01-31</span>
+  <span class="deadline-badge upcoming">48 天</span>
+  <span class="deadline-arrow" aria-hidden="true">→</span>
+</a>
+<a class="deadline-row" href="https://iccv2027.thecvf.com/" target="_blank" rel="noopener noreferrer">
+  <span class="deadline-num">02</span>
+  <div class="deadline-info"><span class="deadline-name">ICCV 2027</span></div>
+  <span class="deadline-meta">2027-03-08</span>
+  <span class="deadline-badge upcoming">84 天</span>
+  <span class="deadline-arrow" aria-hidden="true">→</span>
+</a>
+</div>
+
+<footer class="mimo-footer">
+  <span class="footer-logo">DailyBrief</span>
+  <div class="footer-right">
+    <span class="footer-disclaimer">内容均来自原媒体，本站仅作摘要整理与回链。</span>
+    <span class="footer-copy">© 2026 DailyBrief</span>
+  </div>
+</footer>
+<script>
+  function activateTab(target) {
+    document.querySelectorAll('.tabs > .tab').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.tab === target);
+    });
+    document.querySelectorAll('.panel').forEach(function (p) {
+      p.classList.toggle('active', p.dataset.panel === target);
+    });
+  }
+
+  function scrollToArxivDirection(dir) {
+    activateTab('tech');
+    var panel = document.querySelector('.panel[data-panel="tech"]');
+    if (!panel) return;
+    var subBtn = panel.querySelector('[data-sub="arxiv-papers"]');
+    if (subBtn) subBtn.click();
+    var srcId = 'arxiv-' + dir;
+    var dirBtn = panel.querySelector('[data-source="' + srcId + '"]');
+    if (dirBtn) dirBtn.click();
+    setTimeout(function () {
+      var el = document.getElementById(srcId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      else {
+        var main = document.getElementById('content');
+        if (main) main.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }, 100);
+  }
+
+  document.querySelectorAll('[data-arxiv-dir]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      scrollToArxivDirection(el.dataset.arxivDir);
+    });
+  });
+
+  document.querySelectorAll('[data-nav-tab]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      activateTab(link.dataset.navTab);
+      var main = document.getElementById('content');
+      if (main) main.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  document.querySelectorAll('.tabs > .tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activateTab(btn.dataset.tab);
+    });
+  });
+  document.querySelectorAll('.sub-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = btn.closest('.panel');
+      if (!panel) return;
+      var sub = btn.dataset.sub;
+      panel.querySelectorAll('.sub-tab').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      panel.querySelectorAll('.sub-content').forEach(function (p) {
+        p.classList.toggle('active', p.dataset.subContent === sub);
+      });
+    });
+  });
+  document.querySelectorAll('.source-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var subContent = btn.closest('.sub-content');
+      if (!subContent) return;
+      var src = btn.dataset.source;
+      subContent.querySelectorAll('.source-tab').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      subContent.querySelectorAll('.source-content').forEach(function (p) {
+        p.classList.toggle('active', p.dataset.sourceContent === src);
+      });
+    });
+  });
+</script>
+</body>
+</html>
