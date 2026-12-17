@@ -1,0 +1,74 @@
+{
+  "hero_headline": "AI 模型密集更新，机器人流量首超人类",
+  "daily_overview": "12月16日，AI 模型密集更新：DeepMind 推出 Gemini Live 1 与 Duplex 1、网络防御模型 Gemini Titanium 及音乐生成模型 Lyria 4；Hugging Face 发布 tokenizers v1.0.0。产业侧，Cloudflare 年度回顾显示机器人流量首次超过人类，企业 IT 开始重审「云优先」。时政方面，泽连斯基称愿以卸任换取停战，俄乌启动战争以来最大规模换俘；澳大利亚逾30家机构遭网络攻击；加拿大总理卡尼称不受单一国家牵制。",
+  "tech_briefs": [
+    {
+      "title": "Cloudflare：机器人流量首次超过人类",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review AI",
+      "summary": "Cloudflare 年度互联网回顾给出关键结论：机器人流量首次超过人类流量。整体流量创下新高，但真实人类在网络中的存在感相对下降，自动化流量已成为主导。",
+      "importance": 8
+    },
+    {
+      "title": "DeepMind 推出 Gemini Live 1 与 Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1，称两款模型用于推进自然对话能力的前沿；官方博客未披露具体技术细节与性能指标。",
+      "importance": 7
+    },
+    {
+      "title": "Hugging Face 发布 tokenizers v1.0.0",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face 发布分词库 tokenizers v1.0.0，官方称速度更快、结果更准确、兼顾各类运行环境。该库是多数大模型训练与推理的基础组件，但未给出具体基准数据。",
+      "importance": 7
+    },
+    {
+      "title": "OpenAI 开源插件仓库 plugins",
+      "url": "https://github.com/openai/plugins",
+      "source": "GitHub Trending",
+      "summary": "OpenAI 官方维护的 GitHub 仓库，收录插件规范与示例代码，供开发者为 ChatGPT 接入外部工具与数据。仓库说明较少，接口细节以官方文档为准，可作为观察智能体工具生态的参考。",
+      "importance": 6
+    },
+    {
+      "title": "论文提出 CertMem，改进智能体长期记忆",
+      "url": "https://huggingface.co/papers/2612.24625",
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对 LLM 智能体长期记忆默认冲突事实只有一个胜者的假设，论文提出 CertMem，基于 certain answers 显式保留相互冲突的事实版本，以提升数周级持续交互中的记忆可靠性。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "泽连斯基称愿卸任换停战，俄乌启动最大换俘",
+      "url": "https://www.dw.com/zh/泽连斯基称愿卸任换停战-特朗普相信普京想要达成协议/a-80243450?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "泽连斯基称若俄结束战争愿卸任、不寻求连任，特朗普回应「他就应该这么做」并称相信普京想达成协议。同期俄乌启动战争以来最大规模换俘，双方各释放1702人。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "澳大利亚逾30家机构遭网络攻击",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "source": "The Guardian",
+      "summary": "澳大利亚近期逾30家机构与政府部门遭网络攻击，Woolworths 线上购物停摆并将延续至2027年，其CEO希望复活节前恢复。政府呼吁民众「照常购物」。",
+      "importance": 7
+    },
+    {
+      "title": "卡尼称加拿大不受单一国家牵制",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+      "source": "NYT World",
+      "summary": "加拿大总理卡尼在 G20 峰会后回顾过去一年时表示「没有人能告诉我们该怎么做」，称正努力确保没有任何单一国家、尤其是美国，能对加拿大掌握「筹码」。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "模型发布节奏加快，落地效果仍待验证；同日里网络攻防与战场外交并行，技术节奏与地缘风险已相互嵌套。",
+  "keywords": [
+    "Gemini Live",
+    "tokenizers 1.0",
+    "机器人流量",
+    "AI 智能体记忆",
+    "云优先",
+    "俄乌换俘",
+    "澳大利亚网络攻击"
+  ]
+}
