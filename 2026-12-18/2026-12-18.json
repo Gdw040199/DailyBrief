@@ -1,0 +1,75 @@
+{
+  "hero_headline": "欧盟重罚TikTok，Anthropic公布生物AI发现",
+  "daily_overview": "12月18日，欧盟以「成瘾性设计」为由对TikTok开出约20亿美元罚单，要求取消无限滚动与自动播放；菲律宾副总统莎拉·杜特尔特被罢免并失去2028年参选资格；美国国会推翻特朗普对爱泼斯坦档案法案的否决。技术侧，Anthropic公布数百项由AI提出的生物学研究线索，并承诺最高1亿美元资助学界验证；DeepMind推出面向网络防御的Gemini Titanium；学界则关注让模型自主完成视觉工程，以及在消费级设备本地运行大模型的隐私方案。",
+  "tech_briefs": [
+    {
+      "title": "Anthropic公布数百项生物学AI发现",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "Anthropic公布数百项由AI提出的潜在生物学发现，并设最高1亿美元资助供科学家进一步验证；相关线索来自对约230万条AI生成假设的筛选与初步实验。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "DeepMind推出Gemini Titanium网络防御",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind发布Gemini Titanium，官方称其目标是推进「前沿网络防御」能力，属Gemini系列面向网络安全场景的新进展，具体技术细节尚未公开。",
+      "importance": 8
+    },
+    {
+      "title": "AutoCV-Bench：模型能否自主完成视觉工程",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "source": "HuggingFace Trending Papers",
+      "summary": "新基准不再让前沿模型直接做视觉预测，而是考察其能否自主搭建可部署的计算机视觉系统，针对高精度视觉任务上模型不可靠、规模化成本高的问题。",
+      "importance": 7
+    },
+    {
+      "title": "ESPA：让消费级设备本地跑万亿参数模型",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出ESPA，针对云推理的隐私顾虑与终端算力不足，通过切分输入token等手段提升笔记本与手机的有效推理容量，构建高效安全的本地个人助理。",
+      "importance": 7
+    },
+    {
+      "title": "AI编程代理技能仓库登上GitHub热门",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "summary": "GitHub Trending出现AI编程代理相关仓库：mattpocock/skills整理作者自用的Agent技能集，claude-code-best-practice收录从vibe coding转向代理工程的提示词与工作流经验。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "欧盟以成瘾性设计罚TikTok约20亿美元",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "source": "NPR World",
+      "summary": "欧盟数字监管机构对TikTok开出约20亿美元（19亿欧元）罚单，指其产品设计具「成瘾性」，并要求移除无限滚动与自动播放等功能。",
+      "importance": 8
+    },
+    {
+      "title": "莎拉·杜特尔特被罢免并禁选2028年总统",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "菲律宾副总统莎拉·杜特尔特被裁定罢免，并被取消参加2028年总统选举的资格，她表示接受裁决；此前她是该选举的领跑者。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "国会推翻否决，爱泼斯坦档案法案推进",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "美国国会在特朗普否决后推翻该否决，使爱泼斯坦档案相关透明度法案得以推进；特朗普称自己「没什么可隐瞒」，此前称法案危及受害者隐私。（多家报道）",
+      "importance": 8
+    }
+  ],
+  "editor_note": "当日主线是AI能力持续外溢到科研与网络安全，而监管与政治问责同步收紧，技术进展与制度回应正彼此追赶。",
+  "keywords": [
+    "Anthropic",
+    "欧盟罚款",
+    "TikTok",
+    "Gemini Titanium",
+    "AutoCV-Bench",
+    "本地大模型",
+    "菲律宾政局",
+    "爱泼斯坦档案"
+  ]
+}
