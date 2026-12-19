@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 上线全双工视频，Databricks 开源智能体上下文层",
+  "daily_overview": "技术侧，实时交互成为本周主线：OpenAI 推出带全双工视频的 GPT-Live-1.2，Google 与 Thinking Machines 也在三日内跟进，AI 从「问答」转向「持续在场」。企业层面，Databricks 开源 Unity Ontology，把本体与上下文层确立为智能体的竞争壁垒；OpenAI 则公开人类监督评测方法，回应代理式研究带来的可控性疑问。研究社区聚焦物理一致与生成质量：AMoMo 以未来为查询预测三维运动，JoDD 用联合离散扩散缓解少步生成退化；另有数据称机器人流量首次超过人类。时政方面，中美四次元首会晤后贸易僵局仍悬，亚洲邻国忧心格局重组；塞尔维亚 TNT 工厂爆炸被指涉俄间谍，孟加拉国抗议冲突致 5 死。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 推出 GPT-Live-1.2 全双工视频",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "summary": "GPT-Live-1.2 为 ChatGPT 与 OpenAI API 带来全双工视频，可边看用户分享内容边实时聆听与回应；同期 Google 与 Thinking Machines 也在三日内发布实时交互模型。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "Databricks 开源 Unity Ontology 上下文层",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "source": "Latent Space",
+      "summary": "Databricks 开源 Unity Ontology，作为其 Genie 企业智能体的上下文层，把语义与本体能力接入「数据 + AI」平台，被视为争夺企业级智能体上下文层的关键一步。",
+      "importance": 8
+    },
+    {
+      "title": "OpenAI 发布代理式 AI 研究的人类监督评测",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "summary": "OpenAI 测量 Codex 在设计实验时所做的决策，以及研究人员能识别这些决策的频率，为评估人类能否有效监督代理式 AI 研究提供量化方法。",
+      "importance": 8
+    },
+    {
+      "title": "数据显示机器人流量首次超过人类",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review AI",
+      "summary": "MIT 科技评论援引最新数据称，机器人流量已在互联网上首次超过人类；同批报道还回顾 2026 年 AI 被用于大规模网络攻击、攻克数学难题与自我改进等变化。",
+      "importance": 7
+    },
+    {
+      "title": "AMoMo：以未来为查询的世界运动模型",
+      "url": "https://huggingface.co/papers/2612.29449",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出 AMoMo，仅输入单张 RGB 图像与语言指令，一次前向即可预测接触点及后续度量级三维运动，把未来状态当作查询以提升物理一致性与可预测性。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "中美贸易仍紧绷，亚洲邻国关注格局重组",
+      "url": "https://www.dw.com/zh/中美贸易依然紧绷-亚洲邻国忧心忡忡/a-80266531?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "中美年内已举行四次元首会晤，但贸易争端能否真正化解仍悬而未决；对众多亚洲邻国而言，这已不止是关税问题，更关乎全球贸易格局重组中的自身定位。",
+      "importance": 8
+    },
+    {
+      "title": "塞尔维亚 TNT 工厂爆炸被指向俄间谍",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "source": "NYT World",
+      "summary": "塞尔维亚一家欧洲最大 TNT 生产商之一的工厂发生爆炸，至少16人死亡、1700余人受伤；美方据称将事件归咎于俄罗斯间谍，事故原因仍存争议。",
+      "importance": 8
+    },
+    {
+      "title": "孟加拉国抗议冲突致五死六十一伤",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "孟加拉国安全部队与遭罢黜领导人谢赫·哈西娜的支持者在抗议中发生冲突，造成5人死亡、61人受伤，局势仍待观察。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "今日主线是「持续在场的 AI」与「可监督的智能体」：能力竞赛之外，上下文层与人类监督正成为下一阶段的真正门槛。",
+  "keywords": [
+    "GPT-Live-1.2",
+    "全双工交互",
+    "AI 智能体",
+    "Unity Ontology",
+    "世界运动模型",
+    "人类监督",
+    "中美贸易",
+    "欧洲安全"
+  ]
+}
