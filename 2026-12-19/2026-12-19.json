@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 上线全双工视频，Databricks 开源智能体上下文层",
+  "daily_overview": "技术侧，OpenAI 同日发布 GPT-Live-1.2，为 ChatGPT 与 API 加入全双工视频能力，并公开 ChatGPT「智能界面」的响应格式与渲染架构；Databricks 开源 Unity Ontology，卡位企业智能体上下文层。AI 参与科研扩张，人类监督如何量化成新议题；MIT 科技评论盘点称机器人流量首次超过人类。时政方面，特朗普以撤军施压首尔削减对美顺差；德国联邦参议院表决成立工作组，评估取缔选择党法律依据。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 推出 GPT-Live-1.2，支持全双工视频",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "summary": "OpenAI 宣布 GPT-Live-1.2 上线 ChatGPT 与 OpenAI API，支持全双工视频：模型可在聆听并实时回应的同时查看用户共享的画面，交互从轮次式转向同步式。",
+      "importance": 9
+    },
+    {
+      "title": "OpenAI 披露 ChatGPT「智能界面」实现架构",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "summary": "OpenAI 介绍 ChatGPT 智能界面的构建路径，包括新的响应格式、服务端编译器、客户端运行时与平台原生渲染器，使回答可携带可交互组件而非纯文本。",
+      "importance": 7
+    },
+    {
+      "title": "AI 参与科研：人类监督量化与假设验证资助",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布研究，量化研究人员识别 Codex 实验设计决策的比例；同期 Anthropic 由 230 万条 AI 生成线索提炼假设，称最高 1 亿美元用于验证。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "Databricks 开源 Unity Ontology 上下文层",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "source": "Latent Space",
+      "summary": "Databricks 开源 Unity Ontology，作为其 Genie 企业级智能体依赖的上下文层，延续「数据 + AI」平台路线，意在把语义与业务定义统一为智能体可调用的底座。",
+      "importance": 7
+    },
+    {
+      "title": "免训练方法 Understudy 阻止生成受保护 IP",
+      "url": "https://arxiv.org/abs/2612.27258",
+      "source": "arXiv Papers",
+      "summary": "该论文提出免训练方法 Understudy：先识别「饱和提示词」，即几乎任意随机种子都会产出某受保护 IP；再以参考式早期审计与逐级升级修复进行干预，在保留用户其余请求的同时阻止生成受保护角色，无需重训模型。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "特朗普警告韩国：不削减顺差将撤出驻韩美军",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian",
+      "summary": "特朗普在海湖庄园会见韩国总统李在明时表示，若首尔不削减对美贸易逆差，美方将撤出驻韩美军；他同时称计划明年某个时候与金正恩会面。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "德国联邦参议院成立工作组评估取缔 AfD",
+      "url": "https://www.dw.com/zh/德国参议院表决：成立工作组评估取缔afd的依据/a-80263545?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "德国联邦参议院投票决定成立工作组，评估取缔极右翼政党德国选择党（AfD）或切断其公共资金来源的法律依据，评估结论尚待后续报告。",
+      "importance": 7
+    },
+    {
+      "title": "联合国秘书长古特雷斯发表告别讲话",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "source": "NPR World",
+      "summary": "即将卸任的联合国秘书长古特雷斯表示，虽对当今世界状况深感忧虑，但离任时仍「对多边主义的力量怀有坚定信念」。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "同一天里，模型能力更新与制度性约束并行：视频交互与智能体上下文层在提速，而人类监督、版权保护与地缘博弈正给这套系统加装刹车。",
+  "keywords": [
+    "GPT-Live-1.2",
+    "全双工视频",
+    "智能体上下文层",
+    "人类监督",
+    "AI 生成假设",
+    "驻韩美军",
+    "德国选择党",
+    "多边主义"
+  ]
+}
