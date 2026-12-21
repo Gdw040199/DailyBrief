@@ -1,0 +1,75 @@
+{
+  "hero_headline": "美众院通过AI芯片出口限制，联合国改设看守秘书长",
+  "daily_overview": "科技侧，OpenAI 推出面向企业与研究者的 Voyager 计划，并披露 GPT-Ada 在宇宙学建模和两周完成两款游戏上的应用；DeepMind 发布 Gemini Live 1、Duplex 1 以提升自然对话能力，并推出用于网络防御的 Gemini Titanium。研究前沿，PrimePCB 尝试让智能体完成电路板物理设计收敛。时政侧，美国众议院在英伟达风波后表决收紧对华 AI 芯片出口；联合国因英国与阿联酋争执被迫任命看守秘书长；德国央行称中国竞争令德国出口增长损失约两成。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 启动 Voyager 计划",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "summary": "OpenAI 宣布推出 Voyager 计划，为企业与研究人员提供接触下一代 AI 能力的机会，目标在于解决长期存在的问题并实现此前难以达成的结果。",
+      "importance": 8
+    },
+    {
+      "title": "DeepMind 发布 Gemini Live 1 与 Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 推出 Gemini Live 1 与 Gemini Live Duplex 1，聚焦更自然的实时对话体验，意在推进语音交互的流畅度与拟人程度。",
+      "importance": 8
+    },
+    {
+      "title": "GPT-Ada 协助物理建模并完成游戏开发",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "summary": "两篇预印本论文显示，GPT-Ada 帮助物理学家为加速膨胀的宇宙建模并推进标准模型实时模拟；OpenAI 另称用其在两周内开发两款游戏，含从零构建 Bite Size Town。",
+      "importance": 7
+    },
+    {
+      "title": "DeepMind 推出网络防御模型 Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 发布 Gemini Titanium，定位为提升前沿网络防御能力，具体能力细节与技术参数尚未在公告中展开。",
+      "importance": 7
+    },
+    {
+      "title": "PrimePCB：智能体能否完成电路板设计收敛",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "source": "HuggingFace Trending Papers",
+      "summary": "该论文提出 PrimePCB，考察自主智能体能否在多重约束下联合完成电路板的离散布局与连续拓扑布线，探索智能体从代码与符号推理迈向真实硬件物理设计。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美众院通过收紧对华 AI 芯片出口措施",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "美国众议院表决通过收紧对华 AI 芯片出口的措施，将赋予国会更大监督权，并要求企业追踪特定芯片流向，背景是近期英伟达相关风波与对华技术竞争关切。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "联合国被迫任命看守秘书长",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "source": "The Guardian",
+      "summary": "联合国安理会任命凯瑟琳·波拉德为看守秘书长，初步任期两个月；此前英国阻止阿联酋候选人拉娜·努赛贝，英阿争执加深，遴选过程漫长艰难。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "德国央行：中国竞争令德国出口增长损失约两成",
+      "url": "https://www.dw.com/zh/德国央行：来自中国的竞争显著拖累德国出口/a-80271548?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "德国联邦银行研究显示，来自中国的竞争显著抑制德国出口，令出口增长损失约两成；报告建议通过改善投资环境、促进创新、深化欧盟内部市场提升竞争力。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "同日新闻中，模型能力发布与出口管制、应急准备并行，AI 的竞争正从实验室延伸到政策与供应链环节。",
+  "keywords": [
+    "OpenAI Voyager",
+    "Gemini Live",
+    "GPT-Ada",
+    "AI 芯片出口管制",
+    "联合国看守秘书长",
+    "网络防御",
+    "德国出口",
+    "智能体"
+  ]
+}
