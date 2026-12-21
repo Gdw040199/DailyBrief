@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 推出全双工视频模型，美参院通过出口管制法案",
+  "daily_overview": "技术侧，实时交互成为焦点：OpenAI 发布 GPT-Live-1.2，为 ChatGPT 与 API 带来全双工视频，与 Google、Thinking Machines 三天内连发三款实时交互模型形成密集节奏；Google 开源参数化人体模型 GNM，Databricks 开源 Unity Ontology 争夺企业智能体上下文层；论文侧联合离散扩散 JoDD 试图解决并行采样在低步数下的质量崩塌。时政侧，美国参议院通过出口管制法案并送交众议院，进一步收紧对华先进芯片获取；克里米亚大桥再遭袭击致铁路停运；黎巴嫩真主党称近两年逾万人死亡，其支持者在贝鲁特大规模集会。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 发布 GPT-Live-1.2，支持全双工视频",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "summary": "OpenAI 为 ChatGPT 与 OpenAI API 引入全双工视频，模型可在实时聆听并回应的同时查看用户分享的画面；Google 与 Thinking Machines 三天内亦发布同类实时交互模型。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "Google 开源参数化人体模型 GNM",
+      "url": "https://github.com/google/GNM",
+      "source": "GitHub Trending",
+      "summary": "Google 开源参数化人体模型与感知栈生态，首个发布为 GNM Head 头部模型，提供可驱动的三维头部表示及配套感知管线，可用于虚拟形象、AR/VR 与 3D 人脸重建。",
+      "importance": 7
+    },
+    {
+      "title": "Databricks 开源 Unity Ontology 上下文层",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "source": "Latent Space",
+      "summary": "Databricks 开源 Unity Ontology，作为其 Genie 企业级智能体的上下文层，用于统一数据语义并支撑「数据+AI」平台，被视为企业智能体上下文层竞争的关键动作。",
+      "importance": 8
+    },
+    {
+      "title": "OpenAI 详解 ChatGPT 智能界面实现",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "summary": "OpenAI 介绍 ChatGPT 中 Intelligent UI 的架构：以新的响应格式配合服务端编译器、客户端运行时与平台原生渲染器，使回复可直接呈现交互式组件。",
+      "importance": 6
+    },
+    {
+      "title": "联合离散扩散 JoDD 改进并行 token 生成",
+      "url": "https://huggingface.co/papers/2612.29437",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出联合离散扩散 JoDD，对单步并行生成的多个 token 的联合分布建模，而非各自独立采样，以缓解低步数下的质量崩塌，同时保留离散扩散的并行生成效率。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美参议院通过出口管制法案，涉英伟达对华芯片",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian",
+      "summary": "美国参议院通过出口管制法案并送交众议院，此前要求限制中国获取美国先进芯片与敏感技术的压力上升，法案涉及英伟达等芯片企业。",
+      "importance": 9
+    },
+    {
+      "title": "乌方称克里米亚大桥再遭袭击，铁路停运",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "乌克兰方面称克里米亚大桥遭新一轮袭击，铁路交通因此中断，官员正在检查桥体受损情况，跨桥通行服务已暂停。",
+      "importance": 8
+    },
+    {
+      "title": "真主党称近两年逾万人死亡，贝鲁特爆发大规模集会",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "真主党领导人卡西姆称不到两年内已有1万人被杀、至少3万人受伤；数万名支持者在贝鲁特市中心集会，正值该武装与黎巴嫩政府关系紧张之际。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "实时交互模型三日三发，出口管制与技术节奏同步收紧，能力扩散与规则约束正相互追赶，落地效果仍待观察。",
+  "keywords": [
+    "全双工实时交互",
+    "GPT-Live-1.2",
+    "出口管制",
+    "开源生态",
+    "企业智能体",
+    "离散扩散",
+    "克里米亚大桥",
+    "黎巴嫩局势"
+  ]
+}
