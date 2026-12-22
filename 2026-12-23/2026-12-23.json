@@ -1,0 +1,75 @@
+{
+  "hero_headline": "Claude 5.6 系列降本，中美 AI 管制交锋升温",
+  "daily_overview": "技术侧，Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，称智能领先且推理成本降约九成；OpenAI 更新安全案例机制，并为金融服务版接入 GPT-6.3 Astra。开源与科研面，NVIDIA 开源可操作桌面、浏览器和终端的 NOCA 智能体，论文探索智能体团队自主分工。时政侧，中国警告若美方落实国会 AI 出口管制将反制，以色列新总理首次会晤特朗普聚焦伊朗，俄乌在圣诞停火前加大桥梁袭击。",
+  "tech_briefs": [
+    {
+      "title": "Claude 5.6 系列发布，推理成本降约九成",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "summary": "Anthropic 于 12 月 21 日发布 Claude Opus 5.6 与 Sonnet 5.6，称智能水平领先且推理成本下降约九成，同时开发者就其预训练安全措施提出争议。",
+      "importance": 10
+    },
+    {
+      "title": "OpenAI 说明安全案例机制与训练启停标准",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布说明称，安全案例用于判断是否启动或暂停一次模型训练，团队会评估对齐、封闭性与监控情况。",
+      "importance": 8
+    },
+    {
+      "title": "NVIDIA 开源计算机操作智能体 NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "GitHub Trending",
+      "summary": "NVIDIA 开源 NOCA，提供可操作桌面、浏览器与终端的计算机使用智能体及 CLI，目标是在隔离机器上安全执行真实图形界面和命令行任务，适用于自动化与智能体研究。",
+      "importance": 8
+    },
+    {
+      "title": "论文：智能体团队自主管理提升集体智能",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出让语言模型智能体团队自主决定分工与协调，而非依赖人工预设流程；作者认为团队智能既在于完成任务，也在于组织工作，力求在同等成本下获得集体表现。",
+      "importance": 8
+    },
+    {
+      "title": "OpenAI 金融服务版接入 GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "OpenAI 更新金融服务版 ChatGPT，接入 GPT-6.3 Astra，强化金融推理与检索，新增公司筛选工具并扩充金融数据来源。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "中国警告若美落实 AI 出口管制将反制",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "source": "NPR World",
+      "summary": "中国警告称，若美国落实国会推动的 AI 出口管制，将采取反制措施；分析人士认为这可能延迟中国 AI 开发商的新模型发布。",
+      "importance": 9
+    },
+    {
+      "title": "以色列新总理首次会晤特朗普，聚焦伊朗",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "source": "The Guardian",
+      "summary": "美国总统特朗普在海湖庄园会见以色列新任总理艾森科特，议题包括阻止伊朗获得核武器；前总理内塔尼亚胡则在国内外推动推翻新政府。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "俄乌在首个圣诞停火前加大桥梁袭击",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "在首个圣诞停火之前，俄乌双方加大了对桥梁的袭击力度；乌克兰表示已成功试射一枚国产弹道导弹。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "模型能力与成本同步跃迁，安全评估与出口管制正成为竞争边界，政策落地值得持续观察。",
+  "keywords": [
+    "Claude 5.6",
+    "OpenAI 安全案例",
+    "AI 出口管制",
+    "NVIDIA NOCA",
+    "智能体协作",
+    "GPT-6.3 Astra",
+    "以色列政局",
+    "俄乌停火"
+  ]
+}
