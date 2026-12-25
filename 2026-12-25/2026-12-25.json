@@ -1,0 +1,75 @@
+{
+  "hero_headline": "AI 智能体监督升温，荷兰叫停 Meta 智能眼镜销售",
+  "daily_overview": "12月24日的技术信号集中在「给智能体加约束」：OpenAI、DeepMind 与 Thinking Machines 同期披露各自的智能体监督与安全评估进展，学术界则以 WebsiteBench、EverMem 检验代理的网页重建与长视频世界状态维护能力；GitHub 上出现把界面设计规范、产品操作能力封装为 Agent Skills 的开源项目。时政层面，荷兰法院以隐私风险为由下令停售 Meta 智能眼镜，俄乌互指违反圣诞停火，中国国家副主席与防长分别会晤沙特国防大臣，美国平安夜风暴造成航班混乱与沿海洪水预警。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI、DeepMind 等披露智能体监督方案",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "summary": "OpenAI 研究 EIM-1 项目里智能体团队出现的意外创造性与社交行为，探讨其对对齐与控制的意义；DeepMind 对内置安全监督智能体给出早期评估，Thinking Machines 等实验室也在摸索如何监督协助研发的代理。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "WebsiteBench：智能体能否靠浏览器重建整站",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "source": "HuggingFace Trending Papers",
+      "summary": "基准收录 70 个由专家搭建并审核的全栈网站，每项任务要求智能体在 16 小时内仅靠浏览器探索参考站点，再复刻出外观与行为一致的离线站点，用以检验其通过交互理解结构的能力。",
+      "importance": 8
+    },
+    {
+      "title": "EverMem：为长视频生成维护持续演化世界状态",
+      "url": "https://arxiv.org/abs/2612.37775",
+      "source": "arXiv Papers",
+      "summary": "长视频要求已经发生的画面改变被保留、未被观测的动态过程继续演化。EverMem 用可在线更新的记忆机制追踪场景状态，弥补关键帧记忆等方案在长期一致性上的不足。",
+      "importance": 7
+    },
+    {
+      "title": "开源 AI Skill 为编码代理注入 UI/UX 设计能力",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub Trending",
+      "summary": "该项目把多平台的界面设计规范封装成 AI Skill，让 Claude Code 等编码代理在生成网页与移动端界面时遵循统一设计准则，减少人工反复调样式，适合作为代理工作流的设计层插件。",
+      "importance": 7
+    },
+    {
+      "title": "ChatGPT 金融服务版接入 GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "OpenAI 更新面向金融服务的 ChatGPT，搭载 GPT-6.3 Astra，强化金融推理与金融搜索能力，新增公司筛选工具并扩充金融数据覆盖范围。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "荷兰法院裁定停售 Meta 智能眼镜",
+      "url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "荷兰一家法院认定 Meta 配备摄像头的智能眼镜可能导致大规模、系统性侵犯个人隐私，下令立即停止在荷兰销售该产品，Meta 表示将提起上诉。",
+      "importance": 8
+    },
+    {
+      "title": "俄乌互指对方违反圣诞停火",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "source": "NPR World",
+      "summary": "俄乌双方互相指责对方违反为期两天的圣诞停火。这是计划中三次 48 小时节日暂停的第一次，新年与东正教圣诞节期间还将各有一次。",
+      "importance": 8
+    },
+    {
+      "title": "中国国家副主席、防长分别会见沙特国防大臣",
+      "url": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "中国国家副主席与防长董军分别会晤到访的沙特国防大臣哈立德亲王。董军提出推动两军关系提质增效，沙方表示愿加强战略沟通，双方未公开提及也门胡塞武装相关敏感议题。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "能力与监督正在同一周推进，「谁来盯着代理」已从论文议题变成产品与监管议程。",
+  "keywords": [
+    "AI 智能体监督",
+    "安全对齐",
+    "WebsiteBench",
+    "长视频生成",
+    "Agent Skills",
+    "Meta 智能眼镜",
+    "俄乌停火",
+    "中沙防长会晤"
+  ]
+}
