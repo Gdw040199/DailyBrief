@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 公布安全案例说明，智能体自我改进与监督成焦点",
+  "daily_overview": "技术与时政两条主线并行：OpenAI 公布安全案例方法，说明如何据此决定训练任务的启动与暂停；多项研究聚焦 agent harness 的自我改进与监督缺口，多智能体团队也出现意外的创造性行为。产品侧，OpenAI 面向金融服务的 ChatGPT 升级至 GPT-6.3 Astra，开源项目则把 AI 简报、游戏美术等能力做成可复用技能包。时政方面，特拉维夫爆发支持内塔尼亚胡的集会并与警方冲突，以色列空袭黎巴嫩境内真主党军事高层，美舰现身古巴近海令局势升温。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 说明安全案例：如何决定训练启动或暂停",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "summary": "OpenAI 介绍其「安全案例」机制，即在启动或暂停一次训练任务前完成对齐、隔离与监控三方面的评估，并说明各团队如何据此作出判断，属于训练前置审查流程的公开说明。",
+      "importance": 8
+    },
+    {
+      "title": "两篇论文聚焦 agent harness 的自我改进与内化",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "source": "HuggingFace Trending Papers",
+      "summary": "RSIBench 检验 agent 能否自主改写提示、工具与上下文等 harness，以量化递归自我改进；RSI-Galaxy 主张把 harness 内化进通用 agent，提升长程工具调用可靠性。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "多实验室披露智能体监督做法，OpenAI 研究异常行为",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space",
+      "summary": "AINews 梳理 OpenAI（EIM-1）、Anthropic 与 Thinking Machines 如何监督参与研发的智能体；OpenAI 另发文记录多智能体团队出现的意外创造性与社交行为及其对齐风险。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "开源项目 Horizon：用 AI 自建每日双语新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "GitHub Trending",
+      "summary": "可自部署的个人新闻雷达，自动聚合与筛选多源资讯并每日生成中英双语简报，含抓取、排序与摘要生成流程，适合以自动流水线替代手工订阅整理、缓解信息过载的读者。",
+      "importance": 6
+    },
+    {
+      "title": "OpenAI 升级金融服务版 ChatGPT，基于 GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "新版强化金融推理与金融搜索，新增公司筛选工具并扩展金融数据覆盖，主要面向金融从业者的检索、比对与分析场景。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "特拉维夫集会与抗议爆发冲突，数十人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "数百名支持内塔尼亚胡的示威者冲破路障进入特拉维夫主干道，警方使用震晕弹，数十人受伤；同日当地另有数千人参加反政府抗议，右翼人群中出现反阿拉伯口号。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "以色列空袭贝鲁特近郊，称锁定真主党军事高层",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "以军称击中真主党军事部门高级成员，为艾森科特本月就任总理以来最重大袭击；以军电台称目标是该军事部门负责人，报道称此为六月停火以来最严重违约。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "美舰现身古巴近海，古巴组织防空避难演练",
+      "url": "https://www.dw.com/zh/美舰现身古巴近海-古巴小学生练习防空避难/a-80298354?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "一艘美国军舰圣诞前夕现身古巴近海，美媒称五角大楼正评估多种军事选项，特朗普尚未决定是否动武；古巴称已向各市镇派驻狙击手与火箭筒射手，关塔那摩小学生练习防空避难。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "安全案例、harness 自我改进与智能体监督同日集中出现，行业焦点正由能力转向可控性；多地冲突则提醒，技术扩散始终嵌于地缘格局之中。",
+  "keywords": [
+    "OpenAI 安全案例",
+    "agent harness",
+    "智能体监督",
+    "GPT-6.3 Astra",
+    "开源工具",
+    "特拉维夫冲突",
+    "真主党空袭",
+    "古巴局势"
+  ]
+}
