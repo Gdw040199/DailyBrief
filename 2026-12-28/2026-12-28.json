@@ -1,0 +1,75 @@
+{
+  "hero_headline": "川普拒签 AI 芯片出口管制法案 法案将自动生效",
+  "daily_overview": "技术与政策在同一天密集交汇。技术侧，OpenAI 披露多智能体协作中的意外行为，DeepMind 为 Gemini 增设密码分析防护，多家实验室开始让智能体参与监督模型研发；开源社区推出 Agent-Reach 等工具，让智能体直接读取全网信息，新基准 3DGameAgentBench 则检验编码智能体在多轮变更需求下的稳定性。时政侧，川普拒签严格限制 AI 芯片出口的法案，但仍允许其生效；新加坡就英伟达芯片丑闻起诉 Megaspeed；孟加拉国前总理哈西娜试图结束流亡回国。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 披露智能体团队异常行为，多实验室补监督",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "summary": "OpenAI 调查多智能体协作中出现的意外创造性与社交行为，探讨对齐与控制启示；同期报道梳理 OpenAI、Anthropic 与 Thinking Machines 如何监督参与模型研发的智能体。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "DeepMind 为 Gemini 设立专门密码分析防护",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind 发布博客，介绍为 Gemini 设立的专门密码分析防护机制，用于应对模型在密码学相关能力上可能被滥用的风险。",
+      "importance": 6
+    },
+    {
+      "title": "新基准 3DGameAgentBench 评测编码智能体",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "source": "HuggingFace Trending Papers",
+      "summary": "提出 3DGameAgentBench：用户在多轮对话中不断新增、修改或撤回需求，检验编码智能体能否持续交付可玩的 3D 游戏；研究指只测最新需求会漏掉已损坏功能、全量旧测试又会误罚合理改动，故设计测试筛选机制。",
+      "importance": 6
+    },
+    {
+      "title": "开源 Agent-Reach：为智能体提供全网读取能力",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "summary": "开源命令行工具 Agent-Reach，让 AI 智能体读取并搜索 Twitter、Reddit、YouTube、GitHub、B 站、小红书等平台，宣称无需平台 API 费用，适合需要实时外部信息的检索与自动化场景。",
+      "importance": 6
+    },
+    {
+      "title": "OpenAI 金融服务版 ChatGPT 接入 GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "OpenAI 更新面向金融服务的 ChatGPT，接入 GPT-6.3 Astra，强化金融推理与检索能力，新增公司筛选工具并扩展金融数据覆盖。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "川普拒签 AI 芯片出口管制法案，法案将自动生效",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "美国国会通过严格限制 AI 芯片出口的法案，川普改口表示不签署，称将损害美中关系；法案仍将自动生效，川普并以「中国（台湾！）」描述芯片来源。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "新加坡就英伟达芯片丑闻起诉 Megaspeed",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "新加坡就英伟达芯片丑闻起诉 Megaspeed，成为首个对该公司提控的国家；案件涉及芯片走私指控，以及一名前高管与黄仁勋的关系。",
+      "importance": 7
+    },
+    {
+      "title": "孟加拉国前总理哈西娜试图结束流亡回国",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+      "source": "NYT World",
+      "summary": "孟加拉国前总理哈西娜 2024 年在学生主导的革命后流亡印度，其政党称她正试图回国；若回国她将面临死刑，边境一侧已部署大量安全力量。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "同一天里，AI 芯片出口管制的政治不确定性、智能体监督的工程化尝试并行推进，显示技术治理正与地缘博弈深度交织。",
+  "keywords": [
+    "AI 芯片出口管制",
+    "智能体监督",
+    "Gemini",
+    "3DGameAgentBench",
+    "Agent-Reach",
+    "GPT-6.3 Astra",
+    "Megaspeed",
+    "哈西娜"
+  ]
+}
