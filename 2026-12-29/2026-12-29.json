@@ -1,0 +1,75 @@
+{
+  "hero_headline": "美军打击古巴军事设施，古巴宣布对美断交",
+  "daily_overview": "12月28日至29日，美国对哈瓦那附近一处军事设施发动打击，特朗普援引门罗主义为行动辩护，并指责古巴资助抗议活动；古巴宣布与美国断交，德国政府对打击合法性提出疑问。技术侧，OpenAI 预览面向艺术家的可编辑 AI 动画流程，并更新用于决定训练启停的安全案例机制；研究界聚焦智能体的「脚手架」，RSIBench 与 RSI-Galaxy 探索 harness 的自我改进，3DGameAgentBench 评测多轮变更需求下的 3D 游戏生成能力。GitHub 上可一句话生成 2D 美术的 Agent 技能包走热。外交方面，澳大利亚与欧盟历时八年谈判，计划在 2027 年敲定自贸协定。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 预览可由艺术家编辑的 AI 动画流程",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发布「Animating Worlds」深入预览，展示艺术家如何用 AI 创建并反复修改可完全编辑的动画内容，重点在于让生成结果进入既有制作流程。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "RSIBench 与 RSI-Galaxy：智能体能否自改 harness",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "source": "HuggingFace Trending Papers",
+      "summary": "RSIBench 评测智能体能否改进自身 harness，即决定模型如何使用提示、工具、记忆与反馈的脚手架，被视为最现实的递归自我改进路径；同期的 RSI-Galaxy 通过演化并内化 harness 提升通用智能体表现。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "3DGameAgentBench：需求变更下的游戏生成评测",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "source": "HuggingFace Trending Papers",
+      "summary": "该基准评测编码智能体在多轮对话中按不断变化的需求构建可玩 3D 游戏的能力，并指出只测最新请求会漏掉被改坏的旧功能，复用全部旧测试又会误罚用户主动要求的改动，需动态维护测试集。",
+      "importance": 7
+    },
+    {
+      "title": "开源 Agent 技能包：一句话生成 2D 游戏美术",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "summary": "agent-sprite-forge 以 Agent 技能包形式，把一句需求转为 2D 游戏美术素材：角色、动作、地图，乃至可在浏览器直接游玩的完整小游戏，适合独立开发者在原型阶段降低美术绘制与玩法验证成本。",
+      "importance": 6
+    },
+    {
+      "title": "OpenAI 更新「安全案例」方法，规范训练启停",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "summary": "OpenAI 说明其如何用「安全案例」决定是否开始或暂停一次模型训练，并介绍团队在对齐、遏制与监控三方面的评估方式。",
+      "importance": 8
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美军打击古巴军事设施，古巴宣布对美断交",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "source": "NYT World",
+      "summary": "美国对古巴一处军事设施发动打击，特朗普称美方受到「直接」威胁并警告古巴领导层；古巴宣布与美国断交，德国政府对打击合法性提出疑问，古巴称不构成威胁并誓言捍卫主权。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "特朗普援引门罗主义辩护，并指责古巴资助抗议",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "source": "NPR World",
+      "summary": "特朗普援引门罗主义为对古巴动武辩护，并指责古巴资助「黑人的命也是命」抗议与明尼苏达州骚乱；相关报道同时梳理该政策的历史渊源与历次干预先例。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "澳大利亚与欧盟计划 2027 年敲定自贸协定",
+      "url": "https://thediplomat.com/2026/12/australia-to-settle-free-trade-deal-with-eu-in-2027/",
+      "source": "The Diplomat",
+      "summary": "该协定历经八年谈判，预计 2027 年完成，澳方预期每年为澳大利亚经济带来约 100 亿美元的增量。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "军事升级与智能体自我改进同日登榜：前者考验盟友间的协调，后者考验评测体系与治理能力。",
+  "keywords": [
+    "古巴断交",
+    "美军打击",
+    "门罗主义",
+    "AI 动画",
+    "智能体 harness",
+    "递归自我改进",
+    "AI 安全",
+    "澳欧自贸"
+  ]
+}
