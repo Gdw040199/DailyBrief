@@ -1,0 +1,75 @@
+{
+  "hero_headline": "谷歌尖端AI代码被窃，美古在联合国交锋",
+  "daily_overview": "当日核心信号集中在安全与地缘两线：谷歌承认圣诞节期间尖端AI代码被窃，并被指与先进AI系统兴起后的一波网络攻击相关；联合国会议上美古就哈瓦那打击行动正面交锋，国际谴责升温。俄方承认导弹误入芬兰领空系技术故障，也门胡塞武装宣称袭击沙特能源设施。技术侧，开发者对 Anthropic 情绪降至新低，OpenAI 将 GPT-6.3 Astra 引入金融版 ChatGPT，开源全双工语音模型 LLaDA3.0-Live 与面向游戏美术、红队渗透的 Agent 项目登上热榜。",
+  "tech_briefs": [
+    {
+      "title": "谷歌称圣诞假期遭入侵，尖端AI代码被窃",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "谷歌表示圣诞节期间遭黑客入侵，尖端人工智能代码被窃取。报道称此次事件属于近期与先进AI系统兴起相关的一系列网络攻击之一。",
+      "importance": 8
+    },
+    {
+      "title": "开发者对 Anthropic 的不满升温，$ANT 市值破两万亿",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "source": "Latent Space",
+      "summary": "开发者对 Anthropic 的情绪降至新低：工程师 Gergely Orosz 卸载 Claude Desktop，Hacker News 前四条热帖三条涉及该公司，同期「$ANT」市值突破2万亿美元。",
+      "importance": 7
+    },
+    {
+      "title": "开源全双工语音模型 LLaDA3.0-Live 发布",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "source": "HuggingFace Trending Papers",
+      "summary": "开源全双工语音到语音模型：流式音频编码器加 7.9B MoE 语言主干 Thinker（激活1.3B）与流式解码器 Talker，支持边说边听与实时任务委派。",
+      "importance": 7
+    },
+    {
+      "title": "OpenAI 金融版 ChatGPT 接入 GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "OpenAI 更新面向金融服务的 ChatGPT，接入 GPT-6.3 Astra，强化金融推理与检索，新增公司筛选工具并扩充金融数据覆盖范围。",
+      "importance": 6
+    },
+    {
+      "title": "GitHub 热榜：一句话需求直出 2D 游戏美术",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "summary": "Agent 技能集把一句需求直接转成 2D 游戏美术：角色、动作、地图乃至浏览器里可直接玩的完整小游戏，帮助独立开发者快速产出素材、验证玩法原型。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "联大会议上美古就哈瓦那打击行动交锋",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "source": "NYT World",
+      "summary": "联合国会议上美古正面交锋：美国大使为在国际上遭谴责的对哈瓦那打击行动辩护，古巴代表称本国是和平国家；哈瓦那、迈阿密与华盛顿的评价截然不同。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "普京承认俄导弹误入芬兰领空系技术故障",
+      "url": "https://www.dw.com/zh/普京称俄导弹-误入-芬兰领空且事件系-意外/a-80316499?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "普京承认上周一枚俄巡航导弹进入芬兰领空，称是技术故障造成的「意外」，俄方并证实一架军用运输机短暂侵犯芬兰领空；分析认为罕见认错意在避免与北约紧张升级。",
+      "importance": 7
+    },
+    {
+      "title": "胡塞武装称袭击沙特能源设施并警告红海港口",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "也门胡塞武装宣称袭击沙特能源设施并警告红海港口；沙特领导的联军表示已打击胡塞武装在也门境内的弹道导弹与无人机作坊。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "AI 能力正外溢到金融、游戏与安全攻防，随之而来的是代码被窃与开发者信任波动——能力越强，治理与信任成本越高。",
+  "keywords": [
+    "谷歌AI代码窃案",
+    "美古关系",
+    "Anthropic",
+    "LLaDA3.0-Live",
+    "GPT-6.3 Astra",
+    "全双工语音",
+    "Agent",
+    "芬兰领空"
+  ]
+}
