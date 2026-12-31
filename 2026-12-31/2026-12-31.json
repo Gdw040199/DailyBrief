@@ -1,0 +1,75 @@
+{
+  "hero_headline": "OpenAI 更新金融版 ChatGPT，特朗普或再打击伊朗",
+  "daily_overview": "今日主线是 AI 向行业与端侧同时下沉：OpenAI 将 GPT-6.3 Astra 接入金融版 ChatGPT，强化财务检索与公司筛选；LiquidAI 用 DFlash2 草稿器让 LFM3 在手机与笔记本上提速至多 4.5 倍；HyperCLOVA X OMNI 以多模态输入加工具调用切入真实服务型 agent；OpenAI 另披露多智能体团队的意外创造性行为。时政方面，多家美媒称特朗普考虑对伊朗动武，伍尔沃斯因网络攻击损失 10 亿澳元销售额，蒙古藏传佛教领袖坐床再掀转世认定权之争。",
+  "tech_briefs": [
+    {
+      "title": "OpenAI 金融版 ChatGPT 升级至 GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "summary": "OpenAI 更新面向金融服务的 ChatGPT，搭载 GPT-6.3 Astra，称在财务推理、金融搜索、公司筛选工具与金融数据覆盖范围上均有增强。",
+      "importance": 8
+    },
+    {
+      "title": "HyperCLOVA X OMNI：面向真实服务的多模态 agent 模型",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出多模态 agent 模型 HyperCLOVA X OMNI，可输入文本、图像、视频与音频，输出文本与工具调用，强调好用、低成本与可控，并自建 692 项任务的 K-OnlineWebArena 基准进行评测。",
+      "importance": 8
+    },
+    {
+      "title": "LiquidAI 用 DFlash2 草稿器让 LFM3 端侧提速 4.5 倍",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "summary": "LiquidAI 发布 DFlash2 投机解码草稿器，称在笔记本与手机上运行 LFM3 模型最高可获 4.5 倍加速，指向端侧部署推理成本的下降。",
+      "importance": 7
+    },
+    {
+      "title": "Cursor 公开官方插件规范与参考实现",
+      "url": "https://github.com/cursor/plugins",
+      "source": "GitHub Trending",
+      "summary": "Cursor 官方维护的插件规范与参考实现仓库，给出插件目录结构、接口与打包约定，说明如何把自定义能力接入编辑器与 Agent，并附官方插件示例，便于开发者为 Cursor 编写扩展。",
+      "importance": 7
+    },
+    {
+      "title": "OpenAI 披露多智能体团队的意外涌现行为",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "summary": "OpenAI 发文调查多智能体团队实验中出现的意外创造性与社交行为，并讨论这类涌现现象给对齐与控制带来的启示。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美媒称特朗普考虑对伊朗发动新一轮军事打击",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "source": "The Guardian",
+      "summary": "多家美国媒体报道，特朗普正考虑对伊朗发动新的军事打击；其政府据称对已持续 10 个月的冲突感到不满，并可能在民主党下周掌控国会前采取行动。",
+      "importance": 9
+    },
+    {
+      "title": "伍尔沃斯称网络攻击致 10 亿澳元销售损失",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "source": "The Guardian",
+      "summary": "澳大利亚超市巨头伍尔沃斯称，12 月 8 日至 30 日的两起网络攻击造成约 10 亿澳元销售损失，网站一度关闭；百货商 David Jones 暂停礼品卡销售，Equifax 客户也收到欺诈提示。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "蒙古 11 岁男童坐床为藏传佛教领袖，认定权再受关注",
+      "url": "https://www.dw.com/zh/蒙古11岁男童坐床成藏传佛教领袖-转世灵童由谁说了算？/a-80322090?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "蒙古一名 11 岁男童坐床成为第十世哲布尊丹巴，由达赖喇嘛认定，北京敦促蒙方抵御「达赖集团」干预；典礼与中方新大使到任同日，双方均保持低调。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "AI 侧值得留意的是能力下沉到行业与端侧的节奏，以及多智能体行为仍难预测；时政层面，军事与网络安全风险的传导速度正在加快。",
+  "keywords": [
+    "GPT-6.3 Astra",
+    "端侧推理加速",
+    "多模态 Agent",
+    "Cursor 插件",
+    "多智能体对齐",
+    "美伊局势",
+    "网络安全",
+    "藏传佛教转世"
+  ]
+}
