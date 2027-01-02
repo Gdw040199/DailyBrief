@@ -1,0 +1,75 @@
+{
+  "hero_headline": "美以空袭伊朗重启冲突，Grok 5 登顶 AI 榜单",
+  "daily_overview": "2027 年开年，AI 竞争与地缘冲突同步升温。技术上，Grok 5 登顶 FrontierRSI，并在知识工作与 AI 研究类别中排名第一；阿里发布 Qwen Image 3.5 与 Qwen Audio 4，却转向闭源。安全议题受到更多关注：DeepMind 为智能体加装实时监督，OpenAI 与谷歌也同期讨论智能体异常行为及密码分析防护。时政上，美以对伊朗重启空袭，中方就美国汽车禁令表示将采取反制措施，中美在汽车与芯片上的僵持缓和局面面临考验。",
+  "tech_briefs": [
+    {
+      "title": "Grok 5 登顶 FrontierRSI，知识工作类居首",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source": "Latent Space",
+      "summary": "Grok 5 在 FrontierRSI 榜单升至第一，在知识工作与 AI 研究类别中居首，并被认为使 SpaceXSI 重回前沿；同期多份简报也聚焦其测试版表现。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "阿里发布 Qwen Image 3.5 与 Audio 4，转为闭源",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "source": "Latent Space",
+      "summary": "12 月 30 日，阿里巴巴发布 Qwen Image 3.5 与 Qwen Audio 4：前者在图像模型中排名第三，后者在语音合成模型中排名第一，但两者均不再开源，引发对其开源路线的讨论。",
+      "importance": 8
+    },
+    {
+      "title": "DeepMind 为 AI 智能体引入实时安全监督",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind Blog",
+      "summary": "谷歌 DeepMind 公布内置安全监督智能体的早期评估，为 AI 智能体提供实时安全监督，可在任务运行中识别并干预越权或危险操作。",
+      "importance": 7
+    },
+    {
+      "title": "Firecrawl：为智能体打通网页与资料库",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "summary": "Firecrawl 把 AI 智能体连接到网页，并接入其名为 Alexandria 的资料库，输出干净、结构化的外部信息；它针对的是智能体联网检索与网页抓取质量差的问题，适合构建 RAG 与自动化调研。",
+      "importance": 6
+    },
+    {
+      "title": "DreamOne：以纯视频「做梦」提升机器人泛化",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "source": "HuggingFace Trending Papers",
+      "summary": "DreamOne 提出让 world-action 模型通过纯视频「做梦」，想象任务的成功执行过程，再把视频中的物理交互与语言 grounding 知识迁移到机器人动作，从而提升对未见任务的泛化能力。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美以重启对伊朗空袭，德黑兰等地发生爆炸",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian",
+      "summary": "美以对伊朗发动新一轮空袭，特朗普称美方实施导弹、空中与无人机袭击，伊朗报告德黑兰与马什哈德发生爆炸；美媒称打击目标包括伊朗最高领袖，以总理警告战事或长期化。（多家报道）",
+      "importance": 10
+    },
+    {
+      "title": "中国商务部：对美汽车禁令将适时反制",
+      "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "中国商务部称美国禁止中国汽车的法案「性质极其恶劣」，将坚决采取反制措施，但未透露具体措施，并称将在「适时公布」；在汽车之外，芯片出口限制也令中国仍高度依赖国外设备与技术。",
+      "importance": 7
+    },
+    {
+      "title": "风暴埃里克袭击法国，55 万户断电",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "被称作「前所未有」的风暴埃里克袭击法国，约 55 万户家庭断电，3 人受伤，其中 2 人伤势严重；强风、暴雨与降雪正席卷法国多地。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "同一天里，模型榜单更迭与中东战火并行；技术叙事愈发围绕安全与可控展开，而产业竞争已难与出口管制、地缘政治分开看。",
+  "keywords": [
+    "Grok 5",
+    "Qwen Image 3.5",
+    "AI 智能体安全",
+    "美以空袭伊朗",
+    "中美贸易",
+    "开源与闭源",
+    "Firecrawl",
+    "半导体"
+  ]
+}
